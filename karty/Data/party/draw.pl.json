@@ -1,0 +1,654 @@
+{
+  "prompts": [
+    {
+      "id": "drw_1_01_dzik_bankomat",
+      "category": "polska",
+      "text": "Dzik wypłacający dwie dychy z bankomatu pod Żabką"
+    },
+    {
+      "id": "drw_1_02_bocian_inpost",
+      "category": "polska",
+      "text": "Bocian wrzucający zamiast dziecka paczkę do żółtego paczkomatu"
+    },
+    {
+      "id": "drw_1_03_sasiad_wiertarka",
+      "category": "polska",
+      "text": "Sąsiad w szlafroku wiercący dziurę w ścianie o szóstej rano"
+    },
+    {
+      "id": "drw_1_04_karp_wanna",
+      "category": "polska",
+      "text": "Karp z nożem w płetwie rządzący całą wanną"
+    },
+    {
+      "id": "drw_1_05_dziadek_dziura",
+      "category": "polska",
+      "text": "Dziadek łowiący ryby z zalanej dziury w asfalcie"
+    },
+    {
+      "id": "drw_1_06_mewa_gofr",
+      "category": "polska",
+      "text": "Mewa kradnąca całego gofra płaczącemu bachorowi na plaży"
+    },
+    {
+      "id": "drw_1_07_straznik_rowerek",
+      "category": "polska",
+      "text": "Strażnik miejski zakładający żółtą blokadę na dziecięcy rowerek"
+    },
+    {
+      "id": "drw_1_08_kumpel_wycieraczka",
+      "category": "domowka",
+      "text": "Kumpel śpi na podłodze przykryty wycieraczką spod drzwi"
+    },
+    {
+      "id": "drw_1_09_lodowka_klodka",
+      "category": "domowka",
+      "text": "Gospodarz zakłada kłódkę na lodówkę na oczach głodnych gości"
+    },
+    {
+      "id": "drw_1_10_kot_przedluzacz",
+      "category": "domowka",
+      "text": "Kot zrzucający pełną butelkę piwa na iskrzący przedłużacz"
+    },
+    {
+      "id": "drw_1_11_mikrofala_lyzka",
+      "category": "domowka",
+      "text": "Geniusz imprezy wsadza metalową łyżkę do włączonej mikrofalówki"
+    },
+    {
+      "id": "drw_1_12_makaron_syf",
+      "category": "domowka",
+      "text": "Kumpel jedzący zimny makaron rękami z garnka w kuchennym syfie"
+    },
+    {
+      "id": "drw_1_13_sasiad_miotla",
+      "category": "domowka",
+      "text": "Sąsiad z dołu wali miotłą w sufit, bo na górze skacze cała impreza"
+    },
+    {
+      "id": "drw_1_14_kibel_szczoteczka",
+      "category": "domowka",
+      "text": "Najebany kumpel próbuje odetkać kibel cudzą szczoteczką do zębów"
+    },
+    {
+      "id": "drw_1_15_kasa_lidl",
+      "category": "sklep",
+      "text": "Wkurwiona baba kopie kasę samoobsługową w Lidlu, bo znowu wzywa asystenta"
+    },
+    {
+      "id": "drw_1_16_paleta_biedronka",
+      "category": "sklep",
+      "text": "Klient robiący szpagat nad paletą wody w Biedronce"
+    },
+    {
+      "id": "drw_1_17_babki_kurczaki",
+      "category": "sklep",
+      "text": "Dwie babki walczące na parasole o przecenione kurczaki"
+    },
+    {
+      "id": "drw_1_18_wozek_zab",
+      "category": "sklep",
+      "text": "Facet wciskający własny ząb do wózka zamiast dwuzłotówki"
+    },
+    {
+      "id": "drw_1_19_paragon_mumia",
+      "category": "sklep",
+      "text": "Paragon z Lidla owijający klienta jak mumię aż po drzwi"
+    },
+    {
+      "id": "drw_1_20_waga_dziecko",
+      "category": "sklep",
+      "text": "Ojciec ważący na sklepowej wadze własne dziecko obok kartofli"
+    },
+    {
+      "id": "drw_1_21_zus_przerwa",
+      "category": "urzad",
+      "text": "Tabliczka z przerwą zasłaniająca śpiącą urzędniczkę w okienku ZUS"
+    },
+    {
+      "id": "drw_1_22_szkielet_numerek",
+      "category": "urzad",
+      "text": "Szkielet trzymający numerek do okienka w urzędzie skarbowym"
+    },
+    {
+      "id": "drw_1_23_pieczatka_czolo",
+      "category": "urzad",
+      "text": "Urzędnik przybijający wielką czerwoną pieczątkę na czoło petenta"
+    },
+    {
+      "id": "drw_1_24_poczta_awizo",
+      "category": "urzad",
+      "text": "Listonosz uciekający z paczką i zostawiający płonące awizo na wycieraczce"
+    },
+    {
+      "id": "drw_1_25_lawina_segregatorow",
+      "category": "urzad",
+      "text": "Petent przygnieciony lawiną segregatorów przed okienkiem urzędu"
+    },
+    {
+      "id": "drw_1_26_dlugopis_lancuch",
+      "category": "urzad",
+      "text": "Urzędniczka podająca petentowi długopis przypięty grubym łańcuchem do biurka"
+    },
+    {
+      "id": "drw_1_27_szef_pizza",
+      "category": "praca",
+      "text": "Szef płaci za nadgodziny jednym smętnym kawałkiem zimnej pizzy"
+    },
+    {
+      "id": "drw_1_28_programista_serwer",
+      "category": "praca",
+      "text": "Programista gasi płonący serwer resztką zimnej kawy"
+    },
+    {
+      "id": "drw_1_29_kierownik_trytytka",
+      "category": "praca",
+      "text": "Kierownik przypinający pracownika trytytką do biurka równo o siedemnastej"
+    },
+    {
+      "id": "drw_1_30_betoniarka_zupa",
+      "category": "praca",
+      "text": "Robotnik mieszający zupę chińską łopatą w pracującej betoniarce"
+    },
+    {
+      "id": "drw_1_31_pkp_babcia",
+      "category": "transport",
+      "text": "Babcia z balkonikiem wyprzedzająca dymiący pociąg PKP"
+    },
+    {
+      "id": "drw_1_32_kanar_ninja",
+      "category": "transport",
+      "text": "Kanar wyskakujący zza siedzenia jak ninja na przerażonego studenta"
+    },
+    {
+      "id": "drw_1_33_hulajnoga_drzewo",
+      "category": "transport",
+      "text": "Hulajnoga elektryczna idealnie zaparkowana na czubku drzewa"
+    },
+    {
+      "id": "drw_1_34_bmw_plac",
+      "category": "transport",
+      "text": "Czarne BMW zaparkowane w poprzek piaskownicy na placu zabaw"
+    },
+    {
+      "id": "drw_1_35_autobus_nos",
+      "category": "transport",
+      "text": "Kierowca autobusu zamykający drzwi prosto na nos biegnącego chłopa"
+    },
+    {
+      "id": "drw_1_36_pralka_tramwaj",
+      "category": "transport",
+      "text": "Pasażer wnoszący starą pralkę do zapchanego tramwaju w szczycie"
+    },
+    {
+      "id": "drw_1_37_wujek_krzeslo",
+      "category": "wesele",
+      "text": "Pijany wujek tańczący samotnie z krzesłem na środku parkietu"
+    },
+    {
+      "id": "drw_1_38_rosol_slizg",
+      "category": "wesele",
+      "text": "Panna młoda leci jak długa na rozlanym rosole prosto pod stół"
+    },
+    {
+      "id": "drw_1_39_schabowy_kieszen",
+      "category": "wesele",
+      "text": "Szwagier pakujący gorącego kotleta schabowego do kieszeni marynarki"
+    },
+    {
+      "id": "drw_1_40_swiadek_zyrandol",
+      "category": "wesele",
+      "text": "Świadek wiszący na żyrandolu w krawacie zawiązanym na czole"
+    },
+    {
+      "id": "drw_1_41_tort_ksiadz",
+      "category": "wesele",
+      "text": "Kelner upuszczający trzypiętrowy tort na białe buty księdza"
+    },
+    {
+      "id": "drw_1_42_mlody_kosiarka",
+      "category": "wesele",
+      "text": "Pan młody zwiewający z wesela na ryczącej kosiarce spalinowej"
+    },
+    {
+      "id": "drw_1_43_ciotka_salatka",
+      "category": "wesele",
+      "text": "Ciotka śpiąca z twarzą w szklanej misce sałatki jarzynowej"
+    },
+    {
+      "id": "drw_1_44_grill_benzyna",
+      "category": "grill",
+      "text": "Wujek lejący wiadro benzyny do płonącego grilla"
+    },
+    {
+      "id": "drw_1_45_pies_szaszlyk",
+      "category": "grill",
+      "text": "Pies kradnący półmetrowy szaszłyk prosto z rozgrzanego rusztu"
+    },
+    {
+      "id": "drw_1_46_klapek_dym",
+      "category": "grill",
+      "text": "Teść wachlujący dymiącego grilla niebieskim klapkiem Kubota"
+    },
+    {
+      "id": "drw_1_47_patelnia_komar",
+      "category": "grill",
+      "text": "Chłop walący się patelnią po czole przez jednego komara"
+    },
+    {
+      "id": "drw_1_48_wentylator_plot",
+      "category": "grill",
+      "text": "Sąsiadka stawia na płocie wielki wentylator i odsyła dym z grilla nadawcy"
+    },
+    {
+      "id": "drw_1_49_spalona_karkowka",
+      "category": "grill",
+      "text": "Gość łamie sobie ząb na karkówce spalonej na węgiel"
+    },
+    {
+      "id": "drw_1_50_plaster_noga",
+      "category": "lekarz",
+      "text": "Lekarz przyklejający mały plasterek na złamaną w pół nogę"
+    },
+    {
+      "id": "drw_1_51_okulista_ulica",
+      "category": "lekarz",
+      "text": "Okulista każący przeczytać mikroskopijną literę z drugiego końca ulicy"
+    },
+    {
+      "id": "drw_1_52_recepta_lupa",
+      "category": "lekarz",
+      "text": "Pacjent rozszyfrowuje receptę przez lupę jak hieroglify"
+    },
+    {
+      "id": "drw_1_53_zab_fiat",
+      "category": "lekarz",
+      "text": "Dentysta wyrywający ząb sznurkiem przywiązanym do odjeżdżającego fiata"
+    },
+    {
+      "id": "drw_1_54_apteka_taczka",
+      "category": "lekarz",
+      "text": "Gość ciągnący z apteki pełną taczkę leków na katar"
+    },
+    {
+      "id": "drw_1_55_strzykawka_gasnica",
+      "category": "lekarz",
+      "text": "Pielęgniarka goniąca dorosłego chłopa ze strzykawką wielkości gaśnicy"
+    },
+    {
+      "id": "drw_1_56_zderzak_tasma",
+      "category": "majsterkowanie",
+      "text": "Kierowca przykleja urwany zderzak szarą taśmą i uznaje temat za zamknięty"
+    },
+    {
+      "id": "drw_1_57_stos_krzesel",
+      "category": "majsterkowanie",
+      "text": "Kuzyn balansuje na piramidzie chwiejnych krzeseł, żeby wkręcić żarówkę"
+    },
+    {
+      "id": "drw_1_58_rura_fontanna",
+      "category": "majsterkowanie",
+      "text": "Chłop dostający fontanną wody w pysk przy naprawie zlewu"
+    },
+    {
+      "id": "drw_1_59_ikea_deski",
+      "category": "majsterkowanie",
+      "text": "Facet płaczący nad instrukcją z Ikei wśród sterty desek"
+    },
+    {
+      "id": "drw_1_60_poziomica_kufel",
+      "category": "majsterkowanie",
+      "text": "Najebany majster przykłada kufel piwa do krzywej ściany zamiast poziomicy"
+    },
+    {
+      "id": "drw_1_61_bobr_stol",
+      "category": "chaos",
+      "text": "Bóbr wpierdala nogę od stołu w mieszkaniu na ósmym piętrze"
+    },
+    {
+      "id": "drw_1_62_golab_silownia",
+      "category": "chaos",
+      "text": "Napakowany gołąb wyciskający na siłowni dwa ciężkie bochenki chleba"
+    },
+    {
+      "id": "drw_1_63_kosmita_schabowy",
+      "category": "chaos",
+      "text": "Kosmita zamawiający w barze mlecznym schabowego i dwa kompoty"
+    },
+    {
+      "id": "drw_1_64_zaba_energetyk",
+      "category": "chaos",
+      "text": "Żaba w dresie pijąca energetyka na ławce pod blokiem"
+    },
+    {
+      "id": "drw_1_65_duch_odkurzacz",
+      "category": "chaos",
+      "text": "Duch uciekający w panice przed babką z włączonym odkurzaczem"
+    },
+    {
+      "id": "drw_2_01_golab_katalizator",
+      "category": "zwierzeta",
+      "text": "Gołąb wycina szlifierką katalizator spod auta"
+    },
+    {
+      "id": "drw_2_02_szop_alkomat",
+      "category": "zwierzeta",
+      "text": "Szop w kamizelce odblaskowej dmucha z płaczem w alkomat"
+    },
+    {
+      "id": "drw_2_03_los_rower",
+      "category": "zwierzeta",
+      "text": "Łoś w kominiarce targa kradziony rower po schodach"
+    },
+    {
+      "id": "drw_2_04_dzik_bagaznik",
+      "category": "zwierzeta",
+      "text": "Dzik włamuje się łomem do bagażnika zaparkowanego auta"
+    },
+    {
+      "id": "drw_2_05_kaczka_lapowka",
+      "category": "zwierzeta",
+      "text": "Kaczka w kapeluszu przekupuje policjanta walizką pełną chleba"
+    },
+    {
+      "id": "drw_2_06_wiewiorka_bimber",
+      "category": "zwierzeta",
+      "text": "Wiewiórka pędzi bimber w dziupli przez miedzianą rurkę"
+    },
+    {
+      "id": "drw_2_07_bocian_paczka",
+      "category": "zwierzeta",
+      "text": "Bocian zrzuca ze spadochronu podejrzany pakunek owinięty taśmą"
+    },
+    {
+      "id": "drw_2_08_jez_opony",
+      "category": "zwierzeta",
+      "text": "Jeż przebija opony radiowozu własnymi kolcami dla zabawy"
+    },
+    {
+      "id": "drw_2_09_kot_kabel",
+      "category": "zwierzeta",
+      "text": "Wkurwiony kot przecina nożyczkami kabel od internetu w bloku"
+    },
+    {
+      "id": "drw_2_10_bunkier_karton",
+      "category": "apokalipsa",
+      "text": "Typ chowa się przed zagładą w bunkrze z kartonów po bananach i taśmy"
+    },
+    {
+      "id": "drw_2_11_zombie_cukier",
+      "category": "apokalipsa",
+      "text": "Zombie naparzają się wózkami o ostatnią paczkę cukru w promocji"
+    },
+    {
+      "id": "drw_2_12_dziadek_parawan",
+      "category": "apokalipsa",
+      "text": "Dziadek z parawanem osłania koc plażowy przed spadającym meteorytem"
+    },
+    {
+      "id": "drw_2_13_jezdzcy_hulajnoga",
+      "category": "apokalipsa",
+      "text": "Czterej jeźdźcy apokalipsy cisną na jednej rozładowanej hulajnodze"
+    },
+    {
+      "id": "drw_2_14_szkielet_kaszanka",
+      "category": "apokalipsa",
+      "text": "Szkielet w klapkach piecze kaszankę nad płonącym śmietnikiem"
+    },
+    {
+      "id": "drw_2_15_sasiad_tsunami",
+      "category": "apokalipsa",
+      "text": "Sąsiad wybiera wielką falę tsunami plastikowym wiaderkiem z balkonu"
+    },
+    {
+      "id": "drw_2_16_maska_durszlak",
+      "category": "apokalipsa",
+      "text": "Typ ucieka przed chmurą gazu w masce z durszlaka"
+    },
+    {
+      "id": "drw_2_17_babcia_pranie",
+      "category": "apokalipsa",
+      "text": "Za oknem wybucha grzyb atomowy, a babcia wiesza pranie"
+    },
+    {
+      "id": "drw_2_18_ufo_blokada",
+      "category": "kosmos",
+      "text": "Straż miejska wlepia mandat i zakłada blokadę na źle zaparkowane UFO"
+    },
+    {
+      "id": "drw_2_19_kosmita_poczekalnia",
+      "category": "kosmos",
+      "text": "Kosmita cały w pajęczynach czeka z numerkiem w przychodni na NFZ"
+    },
+    {
+      "id": "drw_2_20_rolnik_ufo",
+      "category": "kosmos",
+      "text": "Rolnik tłucze UFO widłami, bo spłoszyło kury na podwórku"
+    },
+    {
+      "id": "drw_2_21_kosmita_wesele",
+      "category": "kosmos",
+      "text": "Kosmita wynosi z wesela dwie flaszki i blachę sernika"
+    },
+    {
+      "id": "drw_2_22_kosmita_bloto",
+      "category": "kosmos",
+      "text": "Kosmita w kaloszach wypycha rozjebane UFO z błota"
+    },
+    {
+      "id": "drw_2_23_zlomiarze_ufo",
+      "category": "kosmos",
+      "text": "Złomiarze pakują świecące UFO na wózek i wiozą prosto do skupu"
+    },
+    {
+      "id": "drw_2_24_kosmita_pierog",
+      "category": "kosmos",
+      "text": "Kosmita rzuca laserem w kąt, bo sparzył się pierogiem"
+    },
+    {
+      "id": "drw_2_25_kosmita_kable",
+      "category": "kosmos",
+      "text": "Kosmita odpala zamarznięte UFO kablami rozruchowymi od malucha"
+    },
+    {
+      "id": "drw_2_26_rycerz_paczkomat",
+      "category": "historia",
+      "text": "Rycerz w pełnej zbroi napierdala mieczem w zacięty paczkomat"
+    },
+    {
+      "id": "drw_2_27_jaskiniowiec_mikrofala",
+      "category": "historia",
+      "text": "Jaskiniowiec z maczugą grozi kręcącej się mikrofalówce"
+    },
+    {
+      "id": "drw_2_28_faraon_wiertarka",
+      "category": "historia",
+      "text": "Faraon z wiertarką wiesza krzywą półkę na swojej piramidzie"
+    },
+    {
+      "id": "drw_2_29_napoleon_deskorolka",
+      "category": "historia",
+      "text": "Napoleon na deskorolce zjeżdża ze schodów prosto w fontannę"
+    },
+    {
+      "id": "drw_2_30_husarz_pizza",
+      "category": "historia",
+      "text": "Husarz na koniu rozwozi pizzę w żółtym plecaku kuriera"
+    },
+    {
+      "id": "drw_2_31_wiking_instrukcja",
+      "category": "historia",
+      "text": "Wiking w hełmie klnie nad instrukcją składania szafy, bo zostały mu trzy śrubki"
+    },
+    {
+      "id": "drw_2_32_cezar_taksowka",
+      "category": "historia",
+      "text": "Juliusz Cezar ze sztyletami w plecach zamawia taksówkę w aplikacji"
+    },
+    {
+      "id": "drw_2_33_kopernik_globus",
+      "category": "historia",
+      "text": "Kopernik rzuca globusem w łeb płaskoziemcy"
+    },
+    {
+      "id": "drw_2_34_demon_wiertarka",
+      "category": "surreal",
+      "text": "Demon wyskakuje z piekła i wierci w ścianie w niedzielę o siódmej"
+    },
+    {
+      "id": "drw_2_35_potwor_opony",
+      "category": "surreal",
+      "text": "Włochaty potwór z piwnicy broni starych opon jak skarbu"
+    },
+    {
+      "id": "drw_2_36_wampir_klatka",
+      "category": "surreal",
+      "text": "Wampir w dresie kuca na ciemnej klatce schodowej z reklamówką z Biedronki"
+    },
+    {
+      "id": "drw_2_37_osmiornica_pralka",
+      "category": "surreal",
+      "text": "Ośmiornica siedzi w pralce i kradnie po jednej skarpetce z każdej pary"
+    },
+    {
+      "id": "drw_2_38_smok_balkon",
+      "category": "surreal",
+      "text": "Smok z czwartego piętra jara szlugi na balkonie i puszcza dym w okno sąsiadowi"
+    },
+    {
+      "id": "drw_2_39_yeti_piwnica",
+      "category": "surreal",
+      "text": "Yeti z latarką szuka sanek w piwnicy zawalonej gratami"
+    },
+    {
+      "id": "drw_2_40_pajak_domofon",
+      "category": "surreal",
+      "text": "Ogromny pająk w nocy wciska wszystkie guziki domofonu naraz"
+    },
+    {
+      "id": "drw_2_41_wilkolak_latarnia",
+      "category": "surreal",
+      "text": "Wilkołak na osiedlu wyje w nocy do zepsutej latarni"
+    },
+    {
+      "id": "drw_2_42_garnek_macki",
+      "category": "kuchnia",
+      "text": "Przypalony garnek z mackami ucieka ze zlewu przed druciakiem"
+    },
+    {
+      "id": "drw_2_43_kucharz_gasnica",
+      "category": "kuchnia",
+      "text": "Kucharz przez przypadek gasi gaśnicą własną gębę zamiast jajecznicy"
+    },
+    {
+      "id": "drw_2_44_cebula_kucharz",
+      "category": "kuchnia",
+      "text": "Gigantyczna cebula szatkuje płaczącego kucharza"
+    },
+    {
+      "id": "drw_2_45_karp_wanna",
+      "category": "kuchnia",
+      "text": "Karp w wannie wciąga pod wodę teściową, która chciała go oskrobać"
+    },
+    {
+      "id": "drw_2_46_jogurt_widelec",
+      "category": "kuchnia",
+      "text": "Przeterminowany jogurt z tyłu lodówki otwiera wieczko i grozi ci widelcem"
+    },
+    {
+      "id": "drw_2_47_toster_rakiety",
+      "category": "kuchnia",
+      "text": "Zepsuty toster wystrzeliwuje czarne grzanki jak z wyrzutni rakiet"
+    },
+    {
+      "id": "drw_2_48_mikrofala_chujnia",
+      "category": "kuchnia",
+      "text": "Mikrofalówka eksploduje od słoika z bigosem i tapetuje sufit kapustą"
+    },
+    {
+      "id": "drw_2_49_schabowy_mlot",
+      "category": "kuchnia",
+      "text": "Kucharz rozbija twardego schabowego młotem pneumatycznym na podłodze"
+    },
+    {
+      "id": "drw_2_50_bramkarz_kebab",
+      "category": "sport",
+      "text": "Bramkarz wcina kebaba, gdy piłka przelatuje prosto do bramki"
+    },
+    {
+      "id": "drw_2_51_biegacz_gazeta",
+      "category": "sport",
+      "text": "Biegacz po pięćdziesięciu metrach leży na chodniku przykryty gazetą jak trup"
+    },
+    {
+      "id": "drw_2_52_silownia_hantla",
+      "category": "sport",
+      "text": "Chudzielec umiera pod dwukilową hantlą"
+    },
+    {
+      "id": "drw_2_53_sedzia_slupek",
+      "category": "sport",
+      "text": "Ślepy sędzia z białą laską pokazuje czerwoną kartkę słupkowi"
+    },
+    {
+      "id": "drw_2_54_plywak_kaczka",
+      "category": "sport",
+      "text": "Olimpijski pływak tonie, choć ma dmuchane kółko z kaczką"
+    },
+    {
+      "id": "drw_2_55_pilkarz_trawa",
+      "category": "sport",
+      "text": "Piłkarz drze mordę w agonii, bo potknął się o trawę"
+    },
+    {
+      "id": "drw_2_56_narciarz_lopata",
+      "category": "sport",
+      "text": "Narciarz pędzi ze stoku siedząc tyłem na połamanej łopacie"
+    },
+    {
+      "id": "drw_2_57_szachista_chomik",
+      "category": "sport",
+      "text": "Szachista wywraca ze złości stolik, bo przegrał z chomikiem"
+    },
+    {
+      "id": "drw_2_58_korposzczur_drukarka",
+      "category": "korpo",
+      "text": "Wkurwiony korposzczur okłada krzesłem dymiącą drukarkę na korytarzu"
+    },
+    {
+      "id": "drw_2_59_szef_pizza",
+      "category": "korpo",
+      "text": "Szef mierzy linijką jedną małą pizzę, żeby starczyła na dwadzieścia osób"
+    },
+    {
+      "id": "drw_2_60_szkielet_call",
+      "category": "korpo",
+      "text": "Szkielet w krawacie dalej siedzi i potakuje na trzygodzinnym callu o niczym"
+    },
+    {
+      "id": "drw_2_61_kroplowka_kawa",
+      "category": "korpo",
+      "text": "Pracownik korpo podłącza sobie kroplówkę prosto do biurowego ekspresu"
+    },
+    {
+      "id": "drw_2_62_wideorozmowa_pozar",
+      "category": "korpo",
+      "text": "Stażysta uśmiecha się na kamerce, gdy za nim płonie kuchnia"
+    },
+    {
+      "id": "drw_2_63_manager_kibel",
+      "category": "korpo",
+      "text": "Manager ze stoperem pilnuje drzwi kibla"
+    },
+    {
+      "id": "drw_2_64_krawaciarz_niszczarka",
+      "category": "korpo",
+      "text": "Krawaciarz z uśmiechem mieli podanie o urlop w niszczarce"
+    },
+    {
+      "id": "drw_2_65_kierownik_lasso",
+      "category": "korpo",
+      "text": "Kierownik łapie pracownika na lasso przed zamknięciem drzwi windy"
+    }
+  ]
+}

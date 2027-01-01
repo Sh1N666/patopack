@@ -1,0 +1,42 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "karty/1.0.0": {
+        "dependencies": {
+          "Net.Codecrete.QrCodeGenerator": "3.2.1"
+        },
+        "runtime": {
+          "karty.dll": {}
+        }
+      },
+      "Net.Codecrete.QrCodeGenerator/3.2.1": {
+        "runtime": {
+          "lib/net6.0/QrCodeGenerator.dll": {
+            "assemblyVersion": "3.2.1.0",
+            "fileVersion": "3.2.1.0",
+            "localPath": "QrCodeGenerator.dll"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "karty/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Net.Codecrete.QrCodeGenerator/3.2.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-MLseDo4x2T8+7gbXDt5vLjC4b6v4SavtrwoM+adKjlicnTHAqII4zAWy8VL5D94oB3VA8qz7bvMyOxfVLJnARg==",
+      "path": "net.codecrete.qrcodegenerator/3.2.1",
+      "hashPath": "net.codecrete.qrcodegenerator.3.2.1.nupkg.sha512"
+    }
+  }
+}

@@ -1,0 +1,1656 @@
+{
+  "generalPrompts": [
+    {
+      "id": "rst_g1_01_owocowe_czwartki",
+      "category": "praca",
+      "prompt": "Prawdziwa historia owoców z firmowego owocowego czwartku",
+      "botAnswers": [
+        "To są odrzuty z Biedronki, które nawet muszki owocówki olały.",
+        "Prezes szabruje je u teściowej i wrzuca w koszty reprezentacji.",
+        "Zostały z wtorkowego szkolenia BHP, tylko szef wytarł banany rękawem."
+      ]
+    },
+    {
+      "id": "rst_g1_02_benefity_januszex",
+      "category": "praca",
+      "prompt": "Benefit z ogłoszenia o pracę w Januszexie, który brzmi jak groźba",
+      "botAnswers": [
+        "Terminowa wypłata do dziesiątego, ale bez określenia miesiąca.",
+        "Darmowa woda z kranu i możliwość zjedzenia kanapki na stojąco.",
+        "Młody dynamiczny zespół złożony z szefa i jego szwagra po wyroku."
+      ]
+    },
+    {
+      "id": "rst_g1_03_teams_kamera",
+      "category": "praca",
+      "prompt": "Co korpoludki robią natychmiast po wyłączeniu kamerki na daily",
+      "botAnswers": [
+        "Siedzą w samych gaciach i szukają nowej roboty na Pracuj.pl.",
+        "Smażą schabowe, a co pięć minut wrzucają do czatu samo 'potwierdzam'.",
+        "Patrzą w ścianę i liczą, czy opłaca się skoczyć z parteru na L4."
+      ]
+    },
+    {
+      "id": "rst_g1_04_scrum_master",
+      "category": "praca",
+      "prompt": "Co robi Scrum Master przez osiem godzin w robocie",
+      "botAnswers": [
+        "Przesuwa prostokąciki w Jirze i bierze za to siedemnaście koła.",
+        "Rozpisuje na tablicy, czemu projekt znowu zdechł, ale po angielsku, żeby mniej bolało.",
+        "Zadaje pytanie 'jak się dzisiaj czujecie z tym sprintem' i idzie po matchę."
+      ]
+    },
+    {
+      "id": "rst_g1_05_szef_bmw_wyplata",
+      "category": "praca",
+      "prompt": "Powód, dla którego szef w leasingowanym BMW spóźnił się z wypłatą",
+      "botAnswers": [
+        "Księgowa podobno zachorowała akurat w dniu przelewu, jak co miesiąc od roku.",
+        "Musiał dopłacić za zimówki do Porsche żony, bo śnieg go zaskoczył.",
+        "Urząd skarbowy mu konto zajął, ale mówi że to przejściowe problemy z bankiem."
+      ]
+    },
+    {
+      "id": "rst_g1_06_jak_rodzina",
+      "category": "praca",
+      "prompt": "Kiedy rekruter mówi 'u nas jesteśmy jak rodzina', to znaczy:",
+      "botAnswers": [
+        "Nie zapłacą za nadgodziny, ale będą się drzeć na ciebie w święta.",
+        "Każdy obrabia każdemu tyłek w kuchni, a przy stole udajecie miłość.",
+        "W piątek o 16:55 dostaniesz pilny Excel od pijanego wujka z zarządu."
+      ]
+    },
+    {
+      "id": "rst_g1_07_mail_z_wykrzyknikiem",
+      "category": "praca",
+      "prompt": "Co znaczy zdanie 'proszę o komentarz' w mailu z czerwonym wykrzyknikiem",
+      "botAnswers": [
+        "Zrobiłeś syf i zaraz lądujesz na dywaniku w dziale prawnym.",
+        "Nie chciało mi się czytać tego PDF-a, więc udaję że ty coś spieprzyłeś.",
+        "Zaczynaj pakować kubek, bo HR już otworzył szablon wypowiedzenia."
+      ]
+    },
+    {
+      "id": "rst_g1_08_przerwa_na_fajke",
+      "category": "praca",
+      "prompt": "Temat rozmowy, na którym zawsze kończy się korpo fajka",
+      "botAnswers": [
+        "Czy ten nowy stażysta serio jest synem dyrektora, czy tylko takim debilem.",
+        "Kto złożył wypowiedzenie, zanim reszta zdążyła się ewakuować z tonącego statku.",
+        "Który idiota znowu zajebał czyjś jogurt ze wspólnej lodówki."
+      ]
+    },
+    {
+      "id": "rst_g1_09_awaria_ekspresu",
+      "category": "praca",
+      "prompt": "Kiedy w biurze psuje się ekspres do kawy, po godzinie zaczyna się:",
+      "botAnswers": [
+        "Polowanie na gościa z IT, jakby to on zapchał wężyk kamieniem.",
+        "Szaber rozpuszczalnej z szafki sprzątaczki i walka o ostatni wrzątek.",
+        "Trzech kierowników patrzy na migającą diodę i proponuje powołanie task force."
+      ]
+    },
+    {
+      "id": "rst_g1_10_wigilia_firmowa",
+      "category": "praca",
+      "prompt": "Prezent na firmowe mikołajki do 50 zł, po którym od razu aktualizujesz CV",
+      "botAnswers": [
+        "Kubek z logo firmy, który dostałeś już na onboardingu w 2021.",
+        "Zestaw tanich herbat z datą ważności kończącą się w sylwestra.",
+        "Książka o tym, jak wstawać o piątej rano i dziękować za minimalną."
+      ]
+    },
+    {
+      "id": "rst_g1_11_nadgodziny_kierownik",
+      "category": "praca",
+      "prompt": "Tekst kierownika po tym, jak wrzucisz L4 na piątek",
+      "botAnswers": [
+        "Młody jesteś, ja z zapaleniem płuc sam wnosiłem palety w 2004.",
+        "Jak masz gorączkę, to chociaż odpisuj na Teamsach, bo klient się wścieka.",
+        "Rozumiem, zdrowie ważne, tylko pamiętaj że premię oceniamy za zaangażowanie."
+      ]
+    },
+    {
+      "id": "rst_g1_12_recepta_lekarza",
+      "category": "urzad",
+      "prompt": "Co naprawdę napisał lekarz na recepcie zamiast leku",
+      "botAnswers": [
+        "Niech ten hipochondryk wyjdzie z gabinetu, bo stygnie mi kawa.",
+        "Przepiszę mu najdroższy syrop z prowizji, i tak nie rozczyta.",
+        "Jeśli farmaceuta to rozszyfruje, ma u mnie pół litra."
+      ]
+    },
+    {
+      "id": "rst_g1_13_okienko_zus",
+      "category": "urzad",
+      "prompt": "Dlaczego w ZUS-ie zawsze działa tylko jedno okienko na dwanaście",
+      "botAnswers": [
+        "Pozostałe jedenaście prowadzi grupowe dochodzenie, gdzie zginęła twoja pieczątka sprzed dekady.",
+        "Jak otworzą drugie, to system wywali błąd i zniknie cały fundusz emerytalny.",
+        "Reszta załogi siedzi na zapleczu, bo któraś ma imieniny i trzeba dojeść sernik."
+      ]
+    },
+    {
+      "id": "rst_g1_14_termin_nfz",
+      "category": "urzad",
+      "prompt": "SMS z NFZ-u, który dostajesz dzień przed wyczekaną wizytą",
+      "botAnswers": [
+        "Doktor poszedł na emeryturę w 2023, prosimy ustawić się w kolejce od zera.",
+        "Przeniesiono termin na wrzesień 2029, proszę potwierdzić czy jeszcze pan żyje.",
+        "Aparat do badania właśnie się spalił, ale może pan zapisać się prywatnie u tego samego gościa."
+      ]
+    },
+    {
+      "id": "rst_g1_15_brak_pieczatki",
+      "category": "urzad",
+      "prompt": "W urzędzie wszystko było dobrze, aż pani w okienku powiedziała:",
+      "botAnswers": [
+        "Wszystko się zgadza, tylko od wczoraj obowiązuje nowy druk, w którym zmienili czcionkę.",
+        "Brakuje parafy kierownika, a on przyjmuje tylko w parzyste wtorki między 10:00 a 10:15.",
+        "Proszę to wydrukować jeszcze raz, bo podpis wyszedł o dwa milimetry poza ramkę."
+      ]
+    },
+    {
+      "id": "rst_g1_16_bilet_numerek",
+      "category": "urzad",
+      "prompt": "Co dzieje się w poczekalni, kiedy wyskakuje numerek, którego właściciel wyszedł do kibla",
+      "botAnswers": [
+        "Pięciu emerytów w sekundę wymienia spojrzenia, jakby właśnie ogłaszali licytację.",
+        "Pani z okienka z satysfakcją klika 'dalej' w rekordowym czasie 0,4 sekundy.",
+        "Jak wróci za pół minuty, ma lincz w poczekalni i bierze numerek od nowa."
+      ]
+    },
+    {
+      "id": "rst_g1_17_epuap_blad",
+      "category": "urzad",
+      "prompt": "Komunikat błędu, jaki wreszcie uczciwie powinien wyświetlać ePUAP",
+      "botAnswers": [
+        "Wysłaliśmy twoje dane w kosmos, zadzwoń do urzędu i zapytaj, czy wylądowały.",
+        "Profil zaufany dzisiaj nie ufa nikomu, spróbuj po majówce.",
+        "Sesja wygasła dokładnie wtedy, gdy wpisywałeś ostatnią cyfrę PESEL-u, nara."
+      ]
+    },
+    {
+      "id": "rst_g1_18_lekarz_rodzinny",
+      "category": "urzad",
+      "prompt": "Diagnoza polskiego lekarza POZ, zanim w ogóle się rozbierzesz",
+      "botAnswers": [
+        "To na pewno od siedzenia przy komputerze i złej diety, proszę pić dużo wody.",
+        "W tym wieku ma prawo boleć, przyjdzie pan jak zacznie odpadać.",
+        "Weźmie pan dwa paracetamole i wyśpi się, kolejka czeka."
+      ]
+    },
+    {
+      "id": "rst_g1_19_skarga_urzedowa",
+      "category": "urzad",
+      "prompt": "Co dzieje się z twoją skargą na urząd po wyjściu z okienka",
+      "botAnswers": [
+        "Kierownik czyta ją na głos w kuchni przy herbacie, a potem wrzuca do niszczarki.",
+        "Zostaje wysłana do tego samego okienka, żeby pani sama oceniła, czy była chamska.",
+        "Po trzydziestu dniach dostajesz odpowiedź, że wina była po stronie interesanta."
+      ]
+    },
+    {
+      "id": "rst_g1_20_emerytura_zus",
+      "category": "urzad",
+      "prompt": "Co dostaniesz w kopercie z ZUS-u, jak już dożyjesz emerytury",
+      "botAnswers": [
+        "Gratulacje, kalkulator obliczył że musisz im jeszcze dopłacić za papier.",
+        "Równowartość dwóch bułek i listę darmowych przystanków, gdzie można się ogrzać.",
+        "Zaproszenie na szkolenie z przekwalifikowania się na ochroniarza w Biedronce."
+      ]
+    },
+    {
+      "id": "rst_g1_21_poczta_awizo",
+      "category": "urzad",
+      "prompt": "Kiedy listonosz faktycznie zostawia awizo w skrzynce",
+      "botAnswers": [
+        "Przechodzi pod bramką z gotowym świstkiem, bo nie będzie wchodził po schodach za te grosze.",
+        "Jak słyszy, że jesteś w domu, to specjalnie cicho wsuwa kartkę i spieprza.",
+        "Paczka nawet nie wyjechała z sortowni, tylko system już wydrukował, że cię nie było."
+      ]
+    },
+    {
+      "id": "rst_g1_22_policja_wigilia",
+      "category": "rodzina",
+      "prompt": "Najgorszy powód, dla którego ktoś zadzwonił na policję w wigilię",
+      "botAnswers": [
+        "Wujek uznał, że karp z wanny ma za mało miejsca i wypuścił go w fontannie.",
+        "Babcia zgłosiła kradzież pierogów, a potem wyszło, że zjadł je szwagier w kiblu.",
+        "Kuzyn odpalił debatę o spadku po dziadku zanim jeszcze przełamali się opłatkiem."
+      ]
+    },
+    {
+      "id": "rst_g1_23_pytanie_przy_stole",
+      "category": "rodzina",
+      "prompt": "Pytanie ciotki przy wielkanocnym stole, po którym od razu sięgasz po karafkę",
+      "botAnswers": [
+        "No i kiedy wreszcie jakaś normalna robota, bo z tego siedzenia przy laptopie to emerytury nie będzie.",
+        "Jeszcze nie kupiłeś mieszkania, czy czekasz aż ciotka wreszcie kopnie w kalendarz?",
+        "Widzę, że trochę się zaokrągliłeś, dobrze ci tam w tym mieście płacą za nicnierobienie."
+      ]
+    },
+    {
+      "id": "rst_g1_24_wujek_polityka",
+      "category": "rodzina",
+      "prompt": "Kiedy wujek przy wigilijnym stole zaczyna 'ja nie jestem za nikim, ale...'",
+      "botAnswers": [
+        "Za cztery minuty wyjebie bezpieczniki od krzyku na całą klatkę.",
+        "Od razu chowasz noże do zmywarki i sprawdzasz, czy ma jeszcze pół litra w kurtce.",
+        "Pies wychodzi z pokoju pierwszy, bo zna tę przemowę od 2015."
+      ]
+    },
+    {
+      "id": "rst_g1_25_salatka_jarzynowa",
+      "category": "rodzina",
+      "prompt": "Jak rozpoznać, że sałatka jarzynowa ma już swój czwarty dzień",
+      "botAnswers": [
+        "Majonez zaczyna oddzielać się w osobną kałużę i wygląda jak paliwo do diesla.",
+        "Mama wciąż mówi, że jest świeża, ale na brzegu miski pojawił się biały kożuch.",
+        "Groszek twardnieje na tyle, że można z niego strzelać z procy w kuzynów."
+      ]
+    },
+    {
+      "id": "rst_g1_26_krol_wesela",
+      "category": "rodzina",
+      "prompt": "Ruch, po którym wiadomo, że wujek na weselu oficjalnie przekroczył granicę",
+      "botAnswers": [
+        "Rozpina koszulę, wiąże krawat na czole i wymusza na zespole Barkę o 2:00 w nocy.",
+        "Zabiera mikrofon zespołowi, żeby przez pięć minut dziękować samemu sobie za obecność.",
+        "Zaczyna tłumaczyć szesnastolatkom, jak kupił pierwszego Poloneza za jedną pensję."
+      ]
+    },
+    {
+      "id": "rst_g1_27_spadek_babci",
+      "category": "rodzina",
+      "prompt": "Co rodzina robi dokładnie trzy minuty po wyjściu z cmentarza po pogrzebie dziadka",
+      "botAnswers": [
+        "Mierzy miarką ścianę w jego salonie, sprawdzając, czy wejdzie tam nowa rogówka.",
+        "Ciotka z Warszawy cichaczem chowa kryształy do reklamówki, 'na pamiątkę'.",
+        "Dwóch braci właśnie obraziło się na siebie na dwadzieścia lat o garaż blaszak."
+      ]
+    },
+    {
+      "id": "rst_g1_28_klamstwa_rodzicow",
+      "category": "rodzina",
+      "prompt": "Kłamstwo rodziców z dzieciństwa, za które do dziś masz lekki żal",
+      "botAnswers": [
+        "Daj mi pieniądze z komunii, schowam je dla ciebie na koncie, na pewno nie wydam na kafelki.",
+        "Jak zjesz pestkę z arbuza, to ci wyrośnie drzewo w brzuchu.",
+        "Nie kupimy psa, bo nie będzie miał kto wychodzić, a teraz tata robi mu domowe rosoły."
+      ]
+    },
+    {
+      "id": "rst_g1_29_pakowanie_jedzenia",
+      "category": "rodzina",
+      "prompt": "Co rodzice wciskają ci do plecaka przy wyjściu z domu w niedzielę wieczorem",
+      "botAnswers": [
+        "Trzy słoiki bigosu odkręcające się samoistnie na laptopie w pociągu.",
+        "Pół bochenka chleba, który mógłby służyć jako cegła na budowie.",
+        "Reklamówkę innych reklamówek, bo w dużym mieście pewnie kosztują po pięć złotych."
+      ]
+    },
+    {
+      "id": "rst_g1_30_grupa_rodzinna",
+      "category": "rodzina",
+      "prompt": "Co codziennie o 6:15 wrzuca ciotka na rodzinny czat na WhatsAppie",
+      "botAnswers": [
+        "Obrazek z aniołkiem, brokatowym napisem 'MIŁEGO DNIA' i rozdzielczością 140p.",
+        "Łańcuszek, że jak nie prześlesz pięciu osobom, to zniknie ci kasa z konta.",
+        "Zdjęcie swojego psa z dopiskiem 'Kubuś też się modli o twoją podwyżkę'."
+      ]
+    },
+    {
+      "id": "rst_g1_31_rozmowa_o_zdrowiu",
+      "category": "rodzina",
+      "prompt": "Jak kończy się każda rozmowa telefoniczna z babcią po piątej minucie",
+      "botAnswers": [
+        "Wymienieniem czterech sąsiadów z bloku, którzy właśnie zmarli w tym tygodniu.",
+        "Instrukcją, żebyś ubrał podkoszulek, bo w wiadomościach mówili, że wieje w Krakowie.",
+        "Stwierdzeniem 'ja już niedługo', po czym idzie sama wnosić dwadzieścia kilo ziemniaków."
+      ]
+    },
+    {
+      "id": "rst_g1_32_wiertarka_sobota",
+      "category": "sasiedzi",
+      "prompt": "Po co sąsiad z góry wierci udarem w sobotę o 7:01 rano",
+      "botAnswers": [
+        "Sprawdza, ile brakuje do przewiercenia zbrojenia i zajrzenia ci do zupy.",
+        "Wiesza półkę na jeden kwiatek i musi zrobić do tego trzydzieści otworów.",
+        "Zemsta za to, że o 22:14 spuściłeś wodę w toalecie bez pozwolenia."
+      ]
+    },
+    {
+      "id": "rst_g1_33_kartka_winda",
+      "category": "sasiedzi",
+      "prompt": "Kartka przyklejona na drzwiach windy, od której pachnie pozwem sądowym",
+      "botAnswers": [
+        "Szanowny właścicielu białego owczarka, proszę sprzątać gówno albo sam pan to zje pod drzwiami.",
+        "W tej klatce nie rzucamy petów z balkonu, pozdrawia mieszkanie 14 i kamera w wizjerze.",
+        "Kto znowu zostawił wór przed zsypem: jak jutro jeszcze tu będzie, znajdziesz go na wycieraczce."
+      ]
+    },
+    {
+      "id": "rst_g1_34_grupa_osiedlowa",
+      "category": "sasiedzi",
+      "prompt": "Post, który rozpętał wojnę na 400 komentarzy na grupie osiedlowej",
+      "botAnswers": [
+        "Czy ten pan w niebieskiej kurtce, co wszedł za mną do klatki, to złodziej czy kurier.",
+        "Dlaczego znowu nie ma miejsc pod blokiem, skoro ja tu mieszkam od 2012 roku.",
+        "Ktoś zostawił butelkę po piwie przy śmietniku, w tym kraju nigdy nie będzie normalnie."
+      ]
+    },
+    {
+      "id": "rst_g1_35_zebranie_wspolnoty",
+      "category": "sasiedzi",
+      "prompt": "Temat, przez który zebranie wspólnoty mieszkaniowej trwa cztery godziny",
+      "botAnswers": [
+        "Czy krzak przy śmietniku ma zostać, czy zasłania pani Krystynie widok na parking.",
+        "Czemu zaliczka na wodę wzrosła o cztery złote i który lokator kradnie prąd na korytarzu.",
+        "Zarządca przedstawia fakturę za odśnieżanie w lipcu i udaje, że to koszt rezerwowy."
+      ]
+    },
+    {
+      "id": "rst_g1_36_zapachy_klatka",
+      "category": "sasiedzi",
+      "prompt": "Mieszanka zapachów na polskiej klatce schodowej w niedzielę o 13:00",
+      "botAnswers": [
+        "Smażona cebula, mokry pies i fajki palone przez uchylone drzwi od parteru.",
+        "Kalafior gotowany bez okapu, który wżera się w kurtkę do następnej środy.",
+        "Schabowy tłuczony w ścianę nośną i pot sąsiada po porannej kłótni z żoną."
+      ]
+    },
+    {
+      "id": "rst_g1_37_sasiad_sufit_noc",
+      "category": "sasiedzi",
+      "prompt": "Co w nocy o 2:00 spada na podłogę u sąsiada nad tobą",
+      "botAnswers": [
+        "Ołowiana kula do kręgli, którą potem powoli toczy od salonu do łazienki.",
+        "Szafa trzydrzwiowa, którą właśnie przesuwa po parkiecie, żeby odkurzyć.",
+        "Dwadzieścia kilo żelaza rzucone prosto na panele, po czym zapada cisza jak w kostnicy."
+      ]
+    },
+    {
+      "id": "rst_g1_38_parking_mistrz",
+      "category": "sasiedzi",
+      "prompt": "Co zostawiasz za wycieraczką kolesiowi, który zaparkował na dwóch miejscach",
+      "botAnswers": [
+        "Karnego za parkowanie, który schodzi dopiero razem z kawałkiem szyby.",
+        "Kartkę 'przepraszam za rysę, nikt nie widział', bez żadnej rysy, żeby szukał godzinę.",
+        "Stary paragon z Lidla i napis, żeby uważał na lusterka przy takim talencie."
+      ]
+    },
+    {
+      "id": "rst_g1_39_domofon_wymowka",
+      "category": "sasiedzi",
+      "prompt": "Tekst przez domofon, po którym nawet akwizytor od razu odpuszcza",
+      "botAnswers": [
+        "Nikt tu nie mieszka, poprzedni lokator wyprowadził się z długami.",
+        "Ulotki? Super, wrzuć do śmietnika za mnie, oszczędzisz nam obu czasu.",
+        "Zaraz schodzę, tylko wyłączę gaz i wypuszczę rottweilera na klatkę."
+      ]
+    },
+    {
+      "id": "rst_g1_40_stare_rzeczy_klatka",
+      "category": "sasiedzi",
+      "prompt": "Co stoi na korytarzu przy drzwiach sąsiada od 2018 roku 'bo na razie nie ma gdzie schować'",
+      "botAnswers": [
+        "Rozjebany rower bez siodełka i słoiki po ogórkach sprzed dwóch dekad.",
+        "Stare opony zimowe, które śmierdzą gumą w promieniu trzech pięter.",
+        "Szafka pod telewizor z PRL-u, w której podobno kiedyś mieszkały myszy."
+      ]
+    },
+    {
+      "id": "rst_g1_41_olx_targowanie",
+      "category": "internet",
+      "prompt": "Wiadomość na OLX przy ogłoszeniu za 800 zł, po której chcesz usunąć konto",
+      "botAnswers": [
+        "Dam 150 i jestem za pół godziny, tylko proszę podwieźć pod mój blok na drugim końcu miasta.",
+        "Wezmę za darmo, bo mam chore dziecko i pan pewnie i tak tego nie używa.",
+        "Czy odda pan za dwie paczki kawy i stary monitor CRT, bo w sklepie widziałem taniej."
+      ]
+    },
+    {
+      "id": "rst_g1_42_elektroda_odpowiedz",
+      "category": "internet",
+      "prompt": "Jak kończy się każde pytanie zadane przez nowicjusza na Elektrodzie",
+      "botAnswers": [
+        "Zasilacz z czarnej listy, temat wałkowany tysiąc razy, zamykam i leci ostrzeżenie.",
+        "Jak nie umiesz tego sam policzyć miernikiem, to wezwij elektryka i nie zawracaj dupy.",
+        "Zapomniałeś podać średnicy kabla i fazy księżyca, przenoszę do kosza."
+      ]
+    },
+    {
+      "id": "rst_g1_43_olx_aktualne",
+      "category": "internet",
+      "prompt": "Co robi człowiek, który wysyła 'Czy aktualne?' na OLX o 23:47",
+      "botAnswers": [
+        "Wyłącza telefon na zawsze dokładnie sekundę po tym, jak odpiszesz 'tak'.",
+        "Leży w łóżku z piwem i kolekcjonuje odpowiedzi 'tak', bo lubi czuć, że ktoś na niego czeka.",
+        "Sprawdza, czy żyjesz, a jak odpiszesz, to i tak kupi drożej gdzie indziej."
+      ]
+    },
+    {
+      "id": "rst_g1_44_vinted_opis",
+      "category": "internet",
+      "prompt": "Tłumaczenie frazy 'stan idealny, założone raz' z języka Vinted na polski",
+      "botAnswers": [
+        "Przeszedłem w tych butach pół Polski, ale przetarłem podeszwę chusteczką do ekranu.",
+        "Plama pod pachą nie zeszła nawet po wybielaczu, ale na zdjęciu zasłoniłem ją palcem.",
+        "Kupiłem za małe, rozprułem szew przy pierwszym przysiadzie i udaję, że to taki fason."
+      ]
+    },
+    {
+      "id": "rst_g1_45_komentarze_onet",
+      "category": "internet",
+      "prompt": "Typ komentarza pod dowolnym artykułem o pogodzie na polskim portalu",
+      "botAnswers": [
+        "Kiedyś też było zimno i nikt nie płakał, tylko teraz młodzież z miękkiej gliny.",
+        "Ciekawe, ile za ten artykuł zapłacili Niemcy, żebyśmy nie kupowali węgla.",
+        "W moim mieście nie padało, więc redaktor znowu zmyśla za nasze podatki."
+      ]
+    },
+    {
+      "id": "rst_g1_46_google_opinie",
+      "category": "internet",
+      "prompt": "Jednogwiazdkowa opinia o pizzerii w Google Maps, która brzmi wiarygodnie",
+      "botAnswers": [
+        "Pizza dojechała po dwóch godzinach, wyglądała jakby kierowca na niej siedział, ale chociaż ciepła nie była.",
+        "Dostawca zadzwonił, że nie wejdzie na drugie piętro bez windy i rzucił pudełko w krzaki.",
+        "Ciasto twardsze niż cegła z rozbiórki, a sos czosnkowy miał konsystencję farby gruntującej."
+      ]
+    },
+    {
+      "id": "rst_g1_47_grupa_fb_porada",
+      "category": "internet",
+      "prompt": "Gdy na Facebooku pytasz, czy iść z bólem w klatce do lekarza, komentarze mówią:",
+      "botAnswers": [
+        "Zamiast truć się chemią z apteki, zrób okład z liścia kapusty i octu.",
+        "Moja szwagierka miała tak samo i przeszło po odstawieniu chleba z glutenem.",
+        "To na pewno od szczepionek sąsiada, wejdź w mój link na grupę o witaminie C."
+      ]
+    },
+    {
+      "id": "rst_g1_48_inpost_paczka",
+      "category": "internet",
+      "prompt": "Powiadomienie z aplikacji InPost w piątek o 19:00, które psuje ci cały weekend",
+      "botAnswers": [
+        "Twój paczkomat jest pełny, więc przekierowaliśmy paczkę na pole ziemniaków dwanaście kilometrów dalej.",
+        "Odbierz zamówienie w sklepie mięsnym obok, czynnym od 9:00 do 14:00 w parzyste wtorki.",
+        "Paczka leży w skrytce, ale ekran dotykowy zamarzł na amen i otworzy się na wiosnę."
+      ]
+    },
+    {
+      "id": "rst_g1_49_sprzedam_opla",
+      "category": "internet",
+      "prompt": "Co kryje się za zdaniem 'sprzedaję z bólem serca, bez wkładu finansowego' w ogłoszeniu auta",
+      "botAnswers": [
+        "Podłoga trzyma się tylko na dywanikach i trzech warstwach taśmy z Castoramy.",
+        "Silnik pije więcej oleju niż ja piwa w majówkę, a klima działa tylko jak otworzysz oba okna.",
+        "Poprzedni właściciel składał go z trzech rozbitków i przy stówce ściąga na pobocze."
+      ]
+    },
+    {
+      "id": "rst_g1_50_pkp_opoznienie",
+      "category": "transport",
+      "prompt": "Komunikat z głośnika w PKP Intercity, który oznacza, że nie dojedziesz dzisiaj",
+      "botAnswers": [
+        "Opóźnienie pociągu wzrosło z piętnastu minut do dwustu; przyczyna nieznana, wagon restauracyjny zamknięty.",
+        "Czekamy na maszynistę, który utknął w korku jadąc innym pociągiem.",
+        "Kable ukradli pod Kutnem, ale konduktor mówi, że to normalna usterka techniczna."
+      ]
+    },
+    {
+      "id": "rst_g1_51_wars_menu",
+      "category": "transport",
+      "prompt": "Uczucie, które towarzyszy płaceniu 48 zł za schabowego w WARS-ie",
+      "botAnswers": [
+        "Jakby cię okradli bez kominiarki, a w dodatku mięso jest cieńsze niż bilet.",
+        "Jakby ktoś ci jeszcze doliczył za widok na krzaki pod Rawiczem i ciepłe piwo za dwie dychy.",
+        "Płacisz głównie za doświadczenie, jak kotlet tańczy po talerzu na zakręcie."
+      ]
+    },
+    {
+      "id": "rst_g1_52_przedzial_pkp",
+      "category": "transport",
+      "prompt": "Pasażer w przedziale PKP, przy którym rozważasz wyskoczenie w biegu",
+      "botAnswers": [
+        "Typ, który po pięciu minutach zdejmuje buty i kładzie skarpetki na twoim podłokietniku.",
+        "Babka, która przez cztery godziny prowadzi na głośnomówiącym naradę o żylakach szwagra.",
+        "Gość wyciągający jajka na twardo i kiełbasę czosnkową dokładnie po wyjeździe z Warszawy."
+      ]
+    },
+    {
+      "id": "rst_g1_53_mpk_kanar",
+      "category": "transport",
+      "prompt": "Wymówka rzucona kontrolerowi w MPK, kiedy naprawdę nie masz biletu",
+      "botAnswers": [
+        "Aplikacja w telefonie się ładuje, przysięgam że klikałem kup, tylko neta nie ma na tym rondzie.",
+        "Wysiadam na następnym przystanku, nie będę przecież płacił za dwie minuty jazdy.",
+        "'Sorry, no Polish, tourist', powtarzasz tak długo, aż nie wyjmie terminala i nie pokaże kwoty."
+      ]
+    },
+    {
+      "id": "rst_g1_54_kierowca_audi_pas",
+      "category": "transport",
+      "prompt": "O czym myśli kierowca dwudziestoletniego Audi, który siedzi ci centymetr na zderzaku",
+      "botAnswers": [
+        "Na pewno zdążę wyprzedzić na podwójnej ciągłej pod górę, najwyżej ktoś ucieknie do rowu.",
+        "Ten gość przede mną jedzie równo 120 na ograniczeniu 90, co za zjeb na lewym pasie.",
+        "Jak jeszcze raz mrugnę długimi, to jego skoda sama się rozpuści w powietrzu."
+      ]
+    },
+    {
+      "id": "rst_g1_55_klima_mpk",
+      "category": "transport",
+      "prompt": "Jak działa klimatyzacja w miejskim autobusie, kiedy jest 35 stopni na dworze",
+      "botAnswers": [
+        "Włącza się ogrzewanie na maksa, bo kierowcy wieje po kolanach z otwartego okna.",
+        "Chłodzi wyłącznie szoferkę, a z tyłu robi się taki syf i sauna, że okna parują od samego oddychania.",
+        "Przykleja się naklejkę 'pojazd klimatyzowany' i każe ludziom otwierać te małe lufciki."
+      ]
+    },
+    {
+      "id": "rst_g1_56_szeryf_lewego_pasa",
+      "category": "transport",
+      "prompt": "Co najbardziej wkurwia polskiego kierowcę w niedzielne popołudnie",
+      "botAnswers": [
+        "Dziadek w kapeluszu jadący 65 lewym pasem, który przyspiesza dokładnie jak go wyprzedzasz.",
+        "Dwa tiry ścigające się pod górę na autostradzie przez piętnaście kilometrów.",
+        "Żółte światło, przed którym typ z przodu zamiast docisnąć, staje jak wryty."
+      ]
+    },
+    {
+      "id": "rst_g1_57_brak_kierunkowskazu",
+      "category": "transport",
+      "prompt": "Dlaczego w Polsce nikt nie używa kierunkowskazu przed zmianą pasa",
+      "botAnswers": [
+        "Bo wróg z tyłu nie może poznać twojego kolejnego ruchu, a jeszcze specjalnie przyspieszy.",
+        "Żarówka się zużywa, a mechanik bierze sto złotych za wymianę.",
+        "Jedna ręka na kierownicy, a druga zajęta telefonem i e-papierosem."
+      ]
+    },
+    {
+      "id": "rst_g1_58_kebab_3_rano",
+      "category": "chaos",
+      "prompt": "Składnik kebaba kupionego o 3:15 w nocy przy dworcu, którego nie ma w menu",
+      "botAnswers": [
+        "Kawałek tektury po frytkach, pół kilo kapusty i tyle sosu, żeby ukryć smak mięsa.",
+        "Ostatnie skrawki z wczorajszego rożna, które rano dostaną nową nazwę 'szef poleca'.",
+        "Taki ostry sos, że jutro na kiblu będziesz pisał testament na kafelkach."
+      ]
+    },
+    {
+      "id": "rst_g1_59_powrot_z_imprezy",
+      "category": "chaos",
+      "prompt": "Pomysł na powrót z imprezy o 3:30 w nocy, który zawsze kończy się wizytą na SOR-ze",
+      "botAnswers": [
+        "Sprawdzę, czy pamiętam, jak się jeździ na hulajnodze po kostce brukowej w ulewie.",
+        "Przejdę przez las na skróty bez latarki, bo mam cztery procent baterii i zmysł orientacji.",
+        "Przeskoczę ten płot na skróty zamiast iść dwieście metrów do furtki."
+      ]
+    },
+    {
+      "id": "rst_g1_60_sms_po_alkoholu",
+      "category": "chaos",
+      "prompt": "Wiadomość wysłana o 3:40 po czterech drinkach, której rano nie chcesz odczytać",
+      "botAnswers": [
+        "Wiesz co, szanuję cię jako człowieka, ale w poniedziałek nie przychodzę, bo mam dość tej firmy.",
+        "Do szefa: mam genialny pomysł na firmę, zadzwoń o szóstej to ci wytłumaczę.",
+        "Właśnie zamówiłem dziesięć pudełek pierogów na adres kumpla i nie mam już hajsu na taksę."
+      ]
+    },
+    {
+      "id": "rst_g1_61_zgubiony_klucz",
+      "category": "chaos",
+      "prompt": "Jak kończy się próba otwarcia drzwi mieszkania o 3:00 w nocy po sześciu piwach",
+      "botAnswers": [
+        "Pięć minut walczysz kluczem od skrzynki pocztowej i wyzywasz zamek od złodziei.",
+        "Zaczynasz pukać sąsiadowi piętro niżej, bo wszystkie piętra w tym bloku wyglądają tak samo.",
+        "Budzisz cały korytarz, po czym okazuje się, że drzwi w ogóle nie były zamknięte."
+      ]
+    },
+    {
+      "id": "rst_g1_62_nocny_zestaw_kac",
+      "category": "chaos",
+      "prompt": "Zestaw ratunkowy kupiony w nocy w całodobowym, który zdradza, że nie planujesz jutra",
+      "botAnswers": [
+        "Zimne parówki w bułce, dwa energole, magnez i najtańsze fajki na czarną godzinę.",
+        "Cztery mrożone pizze i sos czosnkowy, choć wiesz że zjesz jedną zimną prosto z pudła.",
+        "Mały jogurt do picia 'na żołądek', a obok dwulitrowe piwo w plastiku."
+      ]
+    },
+    {
+      "id": "rst_g1_63_taksowkarz_noc",
+      "category": "chaos",
+      "prompt": "Zdanie taksówkarza o 3:20 w nocy, po którym żałujesz, że nie poszedłeś pieszo",
+      "botAnswers": [
+        "Panie, ten cały Uber to spisek, zaraz panu przez całą drogę wytłumaczę.",
+        "Podkręcę ogrzewanie na dwadzieścia siedem i dam głośniej disco polo, żeby się nie przysypiało.",
+        "Spokojnie, przed panem wiozłem rzygającego studenta, tylko z rogu jeszcze trochę zalatuje."
+      ]
+    },
+    {
+      "id": "rst_g1_64_poranek_kac",
+      "category": "chaos",
+      "prompt": "Odkrycie o 11:00 rano dzień po domówce, od którego chcesz zniknąć z kraju",
+      "botAnswers": [
+        "Brak trzech stów z konta, cztery nieodebrane od mamy i zimna pizza na klawiaturze.",
+        "Ja pierdolę, w kieszeni kurtki leży cudzy pilot od telewizora i nie masz pojęcia czyj.",
+        "Ktoś ci zmienił hasło do Netflixa na jakieś przekleństwo i poszedł bez jednej skarpetki."
+      ]
+    },
+    {
+      "id": "rst_g1_65_kuchnia_nocny_gastro",
+      "category": "chaos",
+      "prompt": "Danie, które powstaje w kuchni o 3:45 w nocy i wtedy smakuje jak z restauracji Michelin",
+      "botAnswers": [
+        "Kromka chleba z żółtym serem, ketchupem i ogórkiem kiszonym grzana minutę w mikrofali.",
+        "Zimny rosół pity prosto ze słoika nad zlewem przy otwartych drzwiach lodówki.",
+        "Resztka makaronu zmieszana z musztardą i tuńczykiem, bo tylko to zostało na półce."
+      ]
+    },
+    {
+      "id": "rst_g2_01_parawan_wojna",
+      "category": "wakacje",
+      "prompt": "Nowy sport narodowy nad Bałtykiem zamiast parawaningu o 5 rano:",
+      "botAnswers": [
+        "Kto szybciej wykopie dołek i wciśnie tam leżak sąsiada",
+        "Synchronizowane narzekanie, że woda ma 14 stopni, ale skoro zapłacone, to trzeba się kąpać",
+        "Sprint z ręcznikiem i gumowym młotkiem na plażę o 4:59"
+      ]
+    },
+    {
+      "id": "rst_g2_02_allinc_bufet",
+      "category": "wakacje",
+      "prompt": "Co najbardziej zdradza Polaka przy hotelowym bufecie All Inclusive w Egipcie:",
+      "botAnswers": [
+        "Piramida z ośmiu mini-pączków i dwóch plasterków arbuza na jednym talerzu",
+        "Pytanie po polsku czy to na pewno za darmo, trzeci raz tego samego ranka",
+        "Dwie plastikowe butelki napełniane sokiem pod stołem na drogę do Kairu"
+      ]
+    },
+    {
+      "id": "rst_g2_03_zakopane_rachunek",
+      "category": "wakacje",
+      "prompt": "Najbardziej pojebana pozycja na paragonie grozy z Krupówek:",
+      "botAnswers": [
+        "Spojrzenie na Giewont z ogródka: 45 zł od osoby",
+        "Zimny oscypek z mikrofali podpisany jako deska degustacyjna z gór",
+        "Wypożyczenie powietrza z lekkim dymem z węgla: 18 zł"
+      ]
+    },
+    {
+      "id": "rst_g2_04_morskie_oko",
+      "category": "wakacje",
+      "prompt": "Hasło reklamowe przekonujące turystę, żeby wszedł nad Morskie Oko na własnych nogach:",
+      "botAnswers": [
+        "Oszczędzisz stówę, a kolana i tak były już do wymiany",
+        "Przynajmniej nie siedzisz w korku na zakopiance z wkurwionym szwagrem",
+        "Bezpłatna refleksja, czy koń z wozu miał w życiu gorzej od ciebie"
+      ]
+    },
+    {
+      "id": "rst_g2_05_wakacje_rodzina",
+      "category": "wakacje",
+      "prompt": "Najgorsze zdanie, jakie można usłyszeć pierwszego dnia urlopu z rodziną:",
+      "botAnswers": [
+        "Zrobiłem nam Excela na każdy dzień od 6:30 do 21:00",
+        "Pogoda ma się poprawić dopiero jak będziemy już w pociągu powrotnym",
+        "Bagażnik był za mały, więc wziąłem tylko 3 kg kabanosów"
+      ]
+    },
+    {
+      "id": "rst_g2_06_bagaz_ryanair",
+      "category": "wakacje",
+      "prompt": "Jedyny legalny sposób, żeby zmieścić wszystko do bagażu podręcznego 40x20x25:",
+      "botAnswers": [
+        "Założyć na siebie cztery bluzy, dwie pary butów i suszarkę do włosów",
+        "Zjeść połowę zapasów już na bramce i udawać, że nie było kanapek",
+        "Upchnąć skarpety do poszewki od poduszki i modlić się o ślepego pracownika"
+      ]
+    },
+    {
+      "id": "rst_g2_07_hotel_rezydent",
+      "category": "wakacje",
+      "prompt": "Jaką ściemę na pewno wciśnie ci rezydent w biurze podróży jeszcze w autokarze:",
+      "botAnswers": [
+        "Te pięćset metrów do plaży mierzone jest z lotu ptaka nad przepaścią",
+        "Remont pod oknem kończy się jutro, tylko jeszcze nie wiadomo którego roku",
+        "Wycieczka do fabryki skóry to czysta kultura i nikt niczego nie wciska"
+      ]
+    },
+    {
+      "id": "rst_g2_08_wesele_oczepiny",
+      "category": "wesela",
+      "prompt": "Nowa zabawa weselna o 2 w nocy, po której rodzina przestaje się odzywać na 5 lat:",
+      "botAnswers": [
+        "Publiczny odczyt, kto wrzucił pustą kopertę, a kto pięćdziesiąt złotych",
+        "Zgaduj-zgadula, czyj wujek ma największą zaległość w ZUS-ie",
+        "Wariograf dla pana młodego obsługiwany przez wujka po czterech głębszych"
+      ]
+    },
+    {
+      "id": "rst_g2_09_koperta_wesele",
+      "category": "wesela",
+      "prompt": "Bezczelny prezent, jaki gość wkłada do weselnej koperty zamiast kasy:",
+      "botAnswers": [
+        "Zdrapkę za 2 zł i notatkę: trzymam kciuki za wygraną",
+        "Wydruk z banku z dopiskiem, że dojdzie jak urząd skarbowy odda nadpłatę",
+        "Kupon rabatowy do Leroy Merlin ważny do przedwczoraj"
+      ]
+    },
+    {
+      "id": "rst_g2_10_stypa_rozmowa",
+      "category": "wesela",
+      "prompt": "Tekst, który wujek na 100% rzuci na stypie jeszcze przed drugim daniem:",
+      "botAnswers": [
+        "Dobry rosół, ale u Heńka trzy lata temu był jednak bardziej tłusty",
+        "Wszystko pięknie, tylko ciekawe kto teraz ten cały gruz na działce posprząta",
+        "Ładnie wyglądał w trumnie, lepiej niż w robocie przez ostatnie dekady"
+      ]
+    },
+    {
+      "id": "rst_g2_11_dj_wesele",
+      "category": "wesela",
+      "prompt": "Po czym natychmiast poznasz, że DJ na weselu bierze 1500 zł i gra z pendrive'a szwagra:",
+      "botAnswers": [
+        "W połowie piosenki wciska klakson i drze się, żeby ręce były w górze",
+        "Przejście między Białym Misiem a techno z 2004 brzmi jak zderzenie tramwajów",
+        "Włącza składankę z YouTube'a razem z reklamą tabletek na stawy"
+      ]
+    },
+    {
+      "id": "rst_g2_12_stolik_wesele",
+      "category": "wesela",
+      "prompt": "Najgorsza możliwa ekipa przy jednym stole weselnym:",
+      "botAnswers": [
+        "Trzech wujków ekspertów od geopolityki i jeden gość, co nie pije i wszystko nagrywa",
+        "Dwie skłócone ciotki, komornik w delegacji i para rozmawiająca przez prawnika",
+        "Znajomi panny młodej z gimnazjum, których zaprosiła czysto z litości"
+      ]
+    },
+    {
+      "id": "rst_g2_13_podziekowania_rodzice",
+      "category": "wesela",
+      "prompt": "Co młodzi naprawdę powinni powiedzieć rodzicom w trakcie oficjalnych podziękowań:",
+      "botAnswers": [
+        "Dziękujemy za sponsoring, za pół godziny możecie wrócić do kłótni o menu",
+        "Doceniamy, że jeszcze nie wprowadziliście się do nas na stałe",
+        "Dzięki za ten cyrk, oby goście nie wynieśli całej wędliny przed północą"
+      ]
+    },
+    {
+      "id": "rst_g2_14_poprawiny",
+      "category": "wesela",
+      "prompt": "Jedna rzecz, która zawsze pojawia się na poprawinach i nikt nie wie skąd się wzięła:",
+      "botAnswers": [
+        "Ciotka z innego wesela, która weszła przez pomyłkę i została na bigos",
+        "Słoik z ogórkami małosolnymi stojący obok resztek tortu",
+        "Kuzyn z gitarą grający te same dwie zwrotki Dżemu od godziny 11"
+      ]
+    },
+    {
+      "id": "rst_g2_15_mikrokawalerka",
+      "category": "wynajem",
+      "prompt": "Jak flipper opisze na OLX klitkę 11 m² bez okna i z prysznicem nad kuchenką:",
+      "botAnswers": [
+        "Kompaktowy loft w stylu paryskim dla świadomego minimalisty",
+        "Sprytne połączenie strefy wellness i kącika kulinarnego bez strat metrażu",
+        "Przytulne gniazdko z oświetleniem LED i szybkim dostępem do korytarza"
+      ]
+    },
+    {
+      "id": "rst_g2_16_kaucja_wlasciciel",
+      "category": "wynajem",
+      "prompt": "Wymówka właściciela mieszkania, żeby zatrzymać całą kaucję 4000 zł przy wyprowadzce:",
+      "botAnswers": [
+        "Płytki w łazience wyblakły, bo chyba myłeś je niewłaściwą gąbką",
+        "Klamka od szafy obraca się o dwa stopnie inaczej niż na zdjęciach z 2016 roku",
+        "W powietrzu czuć smażoną cebulę, więc trzeba skuć tynk do cegły"
+      ]
+    },
+    {
+      "id": "rst_g2_17_deweloper_widok",
+      "category": "wynajem",
+      "prompt": "Ulubiona ściema z folderu nowego osiedla na obrzeżach miasta:",
+      "botAnswers": [
+        "10 minut do centrum, jeśli lecisz helikopterem w niedzielę o 4 rano",
+        "Widok na zieleń, bo jeszcze do jesieni nie zdążą zalać tego parku betonem",
+        "Strefa relaksu dla mieszkańców: jedna ławka między śmietnikiem a trafostacją"
+      ]
+    },
+    {
+      "id": "rst_g2_18_szkolenie_flipper",
+      "category": "wynajem",
+      "prompt": "Złota rada z kursu za 9999 zł o tym, jak zostać milionerem na flipach bez wkładu:",
+      "botAnswers": [
+        "Pożycz pół bańki od bogatych rodziców i wmawiaj innym, że to kwestia nastawienia",
+        "Zamaluj grzyba grubą warstwą białej farby i nazwij to efektem strukturalnym",
+        "Kup mieszkanie od babci poniżej ceny, a w necie opowiadaj o twardym biznesie"
+      ]
+    },
+    {
+      "id": "rst_g2_19_wspollokator",
+      "category": "wynajem",
+      "prompt": "Co na bank zostawi współlokator, który w ogłoszeniu wpisał: spokojny i czysty:",
+      "botAnswers": [
+        "Patelnię namaczaną od października, w której powstała nowa cywilizacja",
+        "Trzynaście pustych kartonów po mleku owsianym ułożonych w piramidę na balkonie",
+        "Karteczkę na lodówce: kto mi wziął trzy oliwki, to jest kurwa kradzież"
+      ]
+    },
+    {
+      "id": "rst_g2_20_sasiad_wiertarka",
+      "category": "wynajem",
+      "prompt": "Jedyna rzecz, jakiej na pewno nie dowiesz się od właściciela przed podpisaniem umowy najmu:",
+      "botAnswers": [
+        "Że nad sypialnią mieszka rodzina hodująca dwa dogi niemieckie na panelach",
+        "Że okap w kuchni dmucha prosto w pokój sąsiada spod czwórki",
+        "Że kaloryfery grzeją tylko od 3:00 do 4:30 i jak stukniesz w nie kluczem"
+      ]
+    },
+    {
+      "id": "rst_g2_21_trudne_sprawy",
+      "category": "patotv",
+      "prompt": "Idealny tytuł kolejnego odcinka Trudnych Spraw albo Ukrytej Prawdy:",
+      "botAnswers": [
+        "Syn kupił air fryera na kredyt i teraz cała rodzina mieszka w altance",
+        "Myślała, że mąż jest agentem CBA, a on kradł katalizatory w Radomiu",
+        "Zaczęła podejrzewać męża o zdradę, bo nagle zaczął myć zęby również w niedziele"
+      ]
+    },
+    {
+      "id": "rst_g2_22_sprawa_dla_reportera",
+      "category": "patotv",
+      "prompt": "Co zawsze wydarzy się w ostatnich pięciu minutach Sprawy dla Reportera:",
+      "botAnswers": [
+        "Lokalny zespół disco polo wbija z akordeonem prosto obok płaczącej rodziny",
+        "Ekspert w garniturze rzuca łaciną i kończy zdaniem, że trzeba czekać na wyrok",
+        "Prowadząca patrzy w sufit pod takim kątem, jakby wyzywała komornika na solówkę"
+      ]
+    },
+    {
+      "id": "rst_g2_23_freak_fight",
+      "category": "patotv",
+      "prompt": "Walka wieczoru na następnej gali freak fightów:",
+      "botAnswers": [
+        "Były wójt spod Kielc kontra typ, który dwa lata udawał prawnika na TikToku",
+        "Księgowy po trzech kawach kontra własna depresja bez limitu rund",
+        "Influencer od diet sokowych kontra emerytowany listonosz z psem w narożniku"
+      ]
+    },
+    {
+      "id": "rst_g2_24_tiktok_live",
+      "category": "patotv",
+      "prompt": "Na jaki totalnie żenujący cel leci zbiórka na nocnym live na TikToku:",
+      "botAnswers": [
+        "Wpłacajcie róże, jak wpadnie pięć koła, to spłacę mandat za brak biletu z 2021",
+        "Picie wody z ogórków na czas, żeby uzbierać na plombę w czwórce",
+        "Zbieram na paliwo do matki, bo nie mam jak wrócić z sąsiedniego osiedla"
+      ]
+    },
+    {
+      "id": "rst_g2_25_telezakupy",
+      "category": "patotv",
+      "prompt": "Jedyny produkt z telezakupów o 3 w nocy, który kusi nawet na trzeźwo:",
+      "botAnswers": [
+        "Pas wibrujący mający rzeźbić brzuch, kiedy ty żresz makaron z garnka",
+        "Nóż przecinający cegłę i pomidora, choć w domu masz tylko pękniętą deskę",
+        "Mop parowy usuwający wszystkie błędy życiowe od matury wzwyż"
+      ]
+    },
+    {
+      "id": "rst_g2_26_kanal_komentarz",
+      "category": "patotv",
+      "prompt": "Tytuł filmu na polskim YouTube commentary o dramie dwóch zupełnie nieznanych ludzi:",
+      "botAnswers": [
+        "Upadek króla kebaba z TikToka. Czy to już koniec internetu?",
+        "Przełomowe dowody w sprawie pożyczonego głośnika JBL (MAM ZRZUTY)",
+        "Obejrzałem 4 godziny krzyków na live, żebyście wy nie musieli [ZDEMASKOWANY]"
+      ]
+    },
+    {
+      "id": "rst_g2_27_dostawca_spozniony",
+      "category": "dostawy",
+      "prompt": "Wiadomość od kuriera w aplikacji, po której już wiesz, że pizza będzie zimna jak luty:",
+      "botAnswers": [
+        "Zbliżam się, tylko jeszcze oddam bratu akumulator pod blokiem obok",
+        "Na mapie jestem w innym mieście, bo GPS miał słabszy dzień, sory szefie",
+        "Nie było gdzie zaparkować, więc zostawiłem pudełko na koszu, smacznego"
+      ]
+    },
+    {
+      "id": "rst_g2_28_paragon_dostawa",
+      "category": "dostawy",
+      "prompt": "Nowa opłata dodatkowa wymyślona przez aplikację do zamawiania jedzenia:",
+      "botAnswers": [
+        "Opłata za to, że nie chciało ci się zejść po schodach: 11,99 zł",
+        "Dopłata za smutne spojrzenie kucharza przy smażeniu frytek w niedzielę: 4,50 zł",
+        "Opłata pogodowa, bo w Suwałkach kropi i aplikacja solidaryzuje się z regionem"
+      ]
+    },
+    {
+      "id": "rst_g2_29_kebab_o_3",
+      "category": "dostawy",
+      "prompt": "Po czym o 11:00 rano orientujesz się, że w nocy jednak zamówiłeś kebaba na dowóz:",
+      "botAnswers": [
+        "Na podłodze leży sama kapusta pekińska ułożona w kształt drogi do łóżka",
+        "Kurier ma u ciebie trzy nieodebrane połączenia i SMS-a: śpisz?",
+        "Poduszka pachnie sosem czosnkowym, a z konta zniknęły ostatnie cztery dychy"
+      ]
+    },
+    {
+      "id": "rst_g2_30_zabka_niedziela",
+      "category": "dostawy",
+      "prompt": "Zestaw zakupowy o 22:55 w Żabce, po którym kasjer już wie, że masz ciężki tydzień:",
+      "botAnswers": [
+        "Czteropak najtańszego lagera, kabanosy na wagę i zapalniczka w kształcie ryby",
+        "Mrożona zapiekanka, syrop na kaszel i sos czosnkowy kupiony luzem",
+        "Kajzerka z wczoraj, mały energetyk i pięć biletów na autobus w zapasie"
+      ]
+    },
+    {
+      "id": "rst_g2_31_dieta_pudelkowa",
+      "category": "dostawy",
+      "prompt": "Co naprawdę zawiera pudełko Fit Detox 1500 kcal za 90 zł dziennie:",
+      "botAnswers": [
+        "Trzy plasterki buraka, smutny kawałek kurczaka i bardzo drogą naklejkę",
+        "Tyle kapusty pekińskiej, że wieczorem czujesz się jak wkurzony królik",
+        "Pięć orzechów i motywację, żeby o północy wyżreć cały dżem ze słoika"
+      ]
+    },
+    {
+      "id": "rst_g2_32_opinia_pyszne",
+      "category": "dostawy",
+      "prompt": "Klasyczna polska opinia 1/5 pod burgerownią w aplikacji:",
+      "botAnswers": [
+        "Zamówiłem bez cebuli, była z cebulą, zjadłem dwie, ale niesmak został",
+        "Burger pyszny, frytki ciepłe, ale dostawca nie życzył miłego wieczoru",
+        "Porcja ogromna, nie dałem rady dojeść, więc gwiazdka za marnowanie jedzenia"
+      ]
+    },
+    {
+      "id": "rst_g2_33_hobby_30",
+      "category": "hobby",
+      "prompt": "Nowe hobby, na które 30-latek wydaje 6000 zł w pierwszym tygodniu, a potem przez rok kurzy się w szafie:",
+      "botAnswers": [
+        "Domowe palenie kawy z miernikiem wilgotności i dzienniczkiem degustacji",
+        "Rower szosowy w cenie małego auta, użyty dwa razy po 4 km do sklepu",
+        "Drukarka 3D pracująca tylko na uchwyty do własnych kabli"
+      ]
+    },
+    {
+      "id": "rst_g2_34_biegacz_5km",
+      "category": "hobby",
+      "prompt": "Jak poznać, że kolega właśnie zaczął biegać i już nie ma z nim o czym gadać:",
+      "botAnswers": [
+        "Na urodzinach pije elektrolity i opowiada o swoim tempie w strefie drugiej",
+        "Dodaje na Stravę nawet spacer po bułki, żeby przypadkiem nie stracić passy",
+        "Kupił zegarek za 3500 zł, żeby dokładnie mierzyć, jak bardzo wkurwia go poniedziałek"
+      ]
+    },
+    {
+      "id": "rst_g2_35_morsowanie",
+      "category": "hobby",
+      "prompt": "Co naprawdę motywuje ludzi do morsowania w listopadzie o 7 rano:",
+      "botAnswers": [
+        "Możliwość wrzucenia zdjęcia z czerwoną gębą i hasztagiem o walce ze sobą",
+        "Szansa na pokazanie w pracy nowej czapki z napisem ZIMNA WODA",
+        "Zimno przynajmniej na pięć minut zagłusza myśl, że jutro trzeba odpalić Teamsy"
+      ]
+    },
+    {
+      "id": "rst_g2_36_kombucha_zakwas",
+      "category": "hobby",
+      "prompt": "Dziwne hobby kulinarne, przez które cała kuchnia pachnie jak piwnica u wuja:",
+      "botAnswers": [
+        "Hodowanie zakwasu z własnym imieniem, który ma więcej praw niż lokatorzy",
+        "Domowa kombucha wyglądająca jak meduza z filmu przyrodniczego",
+        "Kiszenie wszystkiego w słoikach po ogórkach, łącznie z melonem i szyszkami"
+      ]
+    },
+    {
+      "id": "rst_g2_37_kolekcja_dziwna",
+      "category": "hobby",
+      "prompt": "Dziwna kolekcja, jaką ktoś z dumą pokazuje na pierwszym spotkaniu i od razu psuje klimat:",
+      "botAnswers": [
+        "Trzy półki posortowanych kolorystycznie opakowań po tabletkach przeciwbólowych",
+        "Kompletny zbiór biletów PKP ze wszystkich opóźnień powyżej dwóch godzin",
+        "Magnesy z miejscowości, w których dostał mandat za złe parkowanie"
+      ]
+    },
+    {
+      "id": "rst_g2_38_wykrywacz_metali",
+      "category": "hobby",
+      "prompt": "Najlepsze znalezisko polskiego poszukiwacza z wykrywaczem metali po całym dniu w lesie:",
+      "botAnswers": [
+        "Kapsel z 1998 roku i przekonanie, że w przyszłą niedzielę będzie skarb",
+        "Zardzewiała łopata, którą zgubił tydzień temu w tym samym miejscu",
+        "Puszka po konserwie turystycznej z teorią, że tu obozowali Rzymianie"
+      ]
+    },
+    {
+      "id": "rst_g2_39_krypto_znawca",
+      "category": "finanse",
+      "prompt": "Zdanie kumpla, który właśnie utopił 20 tysięcy w kryptowalucie z psem w logo:",
+      "botAnswers": [
+        "Spokojnie, dopóki nie sprzedam, dalej jestem inwestorem na poziomie mentalnym",
+        "Kupuję doświadczenie, bo w szkołach i tak nikt nie uczy prawdziwej ekonomii",
+        "Jak spadnie jeszcze o 90 procent, to uśrednię i w grudniu biorę garaż"
+      ]
+    },
+    {
+      "id": "rst_g2_40_blik_pozyczka",
+      "category": "finanse",
+      "prompt": "Kreatywna wymówka, czemu ktoś akurat dzisiaj nie może oddać Blika:",
+      "botAnswers": [
+        "Bank zablokował mi aplikację, bo wykrył podejrzanie uczciwą transakcję",
+        "Telefon aktualizuje się do poniedziałku, wtedy na pewno się rozliczymy",
+        "Wysłałem już rano w myślach, pewnie przez chmury jeszcze nie doszło"
+      ]
+    },
+    {
+      "id": "rst_g2_41_szkolenie_biznes",
+      "category": "finanse",
+      "prompt": "Czego naprawdę nauczysz się na webinarze Zarabiaj 30 tys. bez wstawania z łóżka:",
+      "botAnswers": [
+        "Że najlepszy biznes to sprzedawanie naiwnym zjebom kolejnego webinaru",
+        "Jak wynająć sportowe auto na 20 minut pod rolkę przed zamkniętym salonem",
+        "Że bieda siedzi w głowie, a na końcu wpada oferta na cztery raty po tysiąc"
+      ]
+    },
+    {
+      "id": "rst_g2_42_paypo_raty",
+      "category": "finanse",
+      "prompt": "Moment, w którym dociera do ciebie, że zakupy z odroczoną płatnością wymknęły się spod kontroli:",
+      "botAnswers": [
+        "Rozkładasz na trzy raty pizzę mrożoną i kabel do ładowarki",
+        "Masz więcej aktywnych harmonogramów spłat niż znajomych w telefonie",
+        "Dostajesz powiadomienie z PayPo o treści: no kurwa, już czas"
+      ]
+    },
+    {
+      "id": "rst_g2_43_zus_emerytura",
+      "category": "finanse",
+      "prompt": "Na co wystarczy twoja przyszła emerytura z ZUS-u według dzisiejszych prognoz:",
+      "botAnswers": [
+        "Na bilet MPK w jedną stronę i małą świeczkę, żeby poświecić sobie w nocy",
+        "Na połowę czynszu za miejsce parkingowe, jak się zrzucisz z sąsiadem",
+        "Na podstawowy pakiet tlenu bez dostępu do weekendów"
+      ]
+    },
+    {
+      "id": "rst_g2_44_komornik_puka",
+      "category": "finanse",
+      "prompt": "Co najbardziej zaskakuje komornika, kiedy wchodzi do mieszkania 29-latka z kredytem na konsolę:",
+      "botAnswers": [
+        "Że najcenniejsza rzecz w salonie to pełny worek puszek do zwrotu",
+        "Że obok trzech pism sądowych stoi ekspres do kawy za sześć koła",
+        "Że dłużnik prosi go, żeby wyniósł śmieci, skoro i tak idzie na dół"
+      ]
+    },
+    {
+      "id": "rst_g2_45_alert_rcb",
+      "category": "spiski",
+      "prompt": "Alert RCB o 6 rano, po którym pół kraju od razu dzwoni po urlop:",
+      "botAnswers": [
+        "Uwaga! Dziś nie działa żaden bankomat ani kasa samoobsługowa w Biedronce",
+        "Z powodu awarii paczkomatów prosimy o osobistą rozmowę z ludźmi na poczcie",
+        "Dzisiejszy poniedziałek został przedłużony do czwartku. Zachowajcie spokój"
+      ]
+    },
+    {
+      "id": "rst_g2_46_bunkier_preppers",
+      "category": "spiski",
+      "prompt": "Co polski preppers na 100% zapomniał wrzucić do swojego bunkra na koniec świata:",
+      "botAnswers": [
+        "Otwieracz do dwustu puszek mielonki zbieranych na promocji przez siedem lat",
+        "Prawdziwy filtr do wody, bo zamiast niego spakował dwa kartony smakowej wódki",
+        "Kod do kłódki od schowka z latarką i apteczką"
+      ]
+    },
+    {
+      "id": "rst_g2_47_spisek_sasiad",
+      "category": "spiski",
+      "prompt": "Teoria spiskowa, w którą polski taksówkarz potrafi uwierzyć w 4 minuty jazdy:",
+      "botAnswers": [
+        "Ronda budują specjalnie, żeby kierowcy kręcili się w kółko i spalali więcej paliwa",
+        "Pogodę na majówkę ustala w tajemnicy lobby sprzedawców węgla drzewnego",
+        "Ptaki w parku siedzą tylko na kablach od 5G, żeby ładować baterie"
+      ]
+    },
+    {
+      "id": "rst_g2_48_apokalipsa_bloki",
+      "category": "spiski",
+      "prompt": "Gdyby jutro wybuchła apokalipsa zombie, co zrobią Polacy w ciągu pierwszej godziny:",
+      "botAnswers": [
+        "Wykupią cały papier toaletowy, drożdże i makaron z piętnastu okolicznych dyskontów",
+        "Założą grupę na Facebooku: Zombie na osiedlu, uwaga, kto widział?",
+        "Pokłócą się na zebraniu wspólnoty, czy barykada na klatce nie psuje estetyki"
+      ]
+    },
+    {
+      "id": "rst_g2_49_chemtrails",
+      "category": "spiski",
+      "prompt": "Jaki jest prawdziwy cel białych smug za samolotami nad polskim niebem:",
+      "botAnswers": [
+        "Testowanie nawozu przyspieszającego chęć zrobienia remontu przed świętami",
+        "Zrzut substancji obniżających cierpliwość w kolejce do lekarza rodzinnego",
+        "Pilot kręci kółka nad Radomiem, bo na lotnisku dalej czekają na pierwszy lot"
+      ]
+    },
+    {
+      "id": "rst_g2_50_kosmici_polska",
+      "category": "spiski",
+      "prompt": "Dlaczego kosmici odlecieli po pięciu minutach obserwowania Polski:",
+      "botAnswers": [
+        "Zobaczyli kolejkę do SOR-u i uznali, że tu i tak już pozamiatane",
+        "Chcieli wylądować pod Warszawą, ale utknęli na zwężeniu na S8 i zawrócili",
+        "Przechwycili kłótnię z grupki osiedlowej o psie kupy i odwołali inwazję"
+      ]
+    }
+  ],
+  "playerPrompts": [
+    {
+      "id": "rst_p_01_netflix_areszt",
+      "category": "charakter",
+      "prompt": "Tytuł dokumentu na Netflixie o tym, jak {PLAYER} w końcu trafia do aresztu:",
+      "botAnswers": [
+        "Zły zakład o pięć dych i jeden głupi filmik z monitoringu",
+        "Nie było mnie tam, a w ogóle to policjant zaczął pierwszy",
+        "Miało być tylko jedno piwo: 6 odcinków czystej żenady"
+      ]
+    },
+    {
+      "id": "rst_p_02_supermoc_bezuzyteczna",
+      "category": "charakter",
+      "prompt": "Całkowicie bezużyteczna supermoc, jaką już teraz posiada {PLAYER}:",
+      "botAnswers": [
+        "Natychmiastowe wyczuwanie, gdzie leży ostatni darmowy kawałek ciasta",
+        "Zdolność zamienienia rozmowy o pogodzie w 40-minutowy spór o nic",
+        "Trafianie do najwolniejszej kolejki w sklepie z dokładnością do sekundy"
+      ]
+    },
+    {
+      "id": "rst_p_03_nie_zepsuje",
+      "category": "charakter",
+      "prompt": "Jedyna rzecz, której {PLAYER} nie umie zepsuć, bo jeszcze nie ma do niej dostępu:",
+      "botAnswers": [
+        "Sytuacja finansowa całego osiedla i budżet gminy",
+        "Czerwony guzik od rakiet i hasło do firmowego konta",
+        "Spokój sąsiadów, którzy wyprowadzili się pół roku temu"
+      ]
+    },
+    {
+      "id": "rst_p_04_ostrzegawczy_napis",
+      "category": "charakter",
+      "prompt": "Jaki napis ostrzegawczy powinna mieć koszulka, którą nosi {PLAYER}:",
+      "botAnswers": [
+        "Uwaga: wierzy w swoje rady, choć żadna jeszcze nie zadziałała",
+        "Nie karmić po 22:00 i nie pożyczać wiertarki",
+        "Gwarancja dobrego humoru wygasa po dwóch kieliszkach"
+      ]
+    },
+    {
+      "id": "rst_p_05_klamstwo_etat",
+      "category": "charakter",
+      "prompt": "Kłamstwo, które {PLAYER} powtarza sobie codziennie rano przed lustrem:",
+      "botAnswers": [
+        "Od poniedziałku w końcu zacznę odkładać hajs i chodzić spać przed północą",
+        "Kawa na pusty żołądek to w pełni zbilansowane śniadanie",
+        "Ja pierdolę, jak dobrze, że jestem tu jedynym głosem rozsądku"
+      ]
+    },
+    {
+      "id": "rst_p_06_spowiedz",
+      "category": "charakter",
+      "prompt": "Jaki grzech sprawi, że ksiądz przerwie spowiedź, kiedy do konfesjonału podejdzie {PLAYER}:",
+      "botAnswers": [
+        "Oddanie zepsutego tostera na reklamację i udawanie, że sam wybuchł",
+        "Tłumaczenie przez 20 minut, czemu sąsiad zasłużył na rysę na błotniku",
+        "Pytanie, czy da się rozbić pokutę na trzy równe raty"
+      ]
+    },
+    {
+      "id": "rst_p_07_apokalipsa_rola",
+      "category": "charakter",
+      "prompt": "Czym zajmie się {PLAYER} w pierwszym tygodniu po upadku cywilizacji:",
+      "botAnswers": [
+        "Gadanie o wielkim planie, kiedy reszta nosi ciężkie worki z wodą",
+        "Zniknięcie z ostatnią butelką wody i powrót z bajką o ataku stada dzików",
+        "Wymiana ostatniej działającej baterii na zepsuty głośnik do radia"
+      ]
+    },
+    {
+      "id": "rst_p_08_praca_cv",
+      "category": "charakter",
+      "prompt": "Prawdziwa umiejętność, którą {PLAYER} ukrywa między wierszami w swoim CV:",
+      "botAnswers": [
+        "Mistrzowskie udawanie, że klikanie w pustego Excela to praca strategiczna",
+        "Wysyłanie maila o 17:59 z nadzieją, że wszyscy już wyłączyli laptopa",
+        "Zniknięcie na cztery godziny akurat wtedy, kiedy trzeba wynieść kartony"
+      ]
+    },
+    {
+      "id": "rst_p_09_pomnik_opis",
+      "category": "charakter",
+      "prompt": "Co wyryją na pamiątkowej tabliczce obok ławki, na której przesiaduje {PLAYER}:",
+      "botAnswers": [
+        "Stałe miejsce tłumaczenia wszystkim, jak szybko się dorobi na małym biznesie",
+        "Jedyny człowiek w powiecie, który zawsze zaraz będzie na miejscu",
+        "Tu zostało więcej pustych obietnic niż butelek po energetykach"
+      ]
+    },
+    {
+      "id": "rst_p_10_psycholog_notatka",
+      "category": "charakter",
+      "prompt": "Pierwsze zdanie w notatkach psychologa, gdy {PLAYER} wreszcie wyjdzie z gabinetu:",
+      "botAnswers": [
+        "Pacjent twierdzi, że wszystko pod kontrolą, ściskając dwa kubki zimnej kawy",
+        "Jeśli jeszcze raz padnie 'ja po prostu tak mam', rzucam tę robotę",
+        "Zalecam przynajmniej tydzień bez kupowania gówna o drugiej w nocy"
+      ]
+    },
+    {
+      "id": "rst_p_11_piwnica_sekret",
+      "category": "nawyki",
+      "prompt": "Co {PLAYER} na pewno chowa w piwnicy i udaje, że tego nie ma:",
+      "botAnswers": [
+        "Sześć kartonów kabli do telefonów z 2009 roku, bo się kiedyś przydadzą",
+        "Rower z przebitą dętką kupiony w przypływie formy w kwietniu",
+        "Czterdzieści słoików po majonezie czekających na hipotetyczne przetwory"
+      ]
+    },
+    {
+      "id": "rst_p_12_kradziez_dlugopis",
+      "category": "nawyki",
+      "prompt": "Jaka wymówka pada, kiedy {PLAYER} wychodzi z pracy z torbą pełną firmowych długopisów i herbaty:",
+      "botAnswers": [
+        "Przecież płacą za mało, więc to zwykła dopłata w naturze",
+        "Biorę do domu sprawdzić, czy te długopisy dobrze piszą po godzinach",
+        "Leżało na korytarzu, jak nikt nie patrzył, więc technicznie było bezpańskie"
+      ]
+    },
+    {
+      "id": "rst_p_13_telefon_historia",
+      "category": "nawyki",
+      "prompt": "Wpis w historii wyszukiwania, który od razu zdradza, co w nocy kombinuje {PLAYER}:",
+      "botAnswers": [
+        "Czy można zamrozić otwartą puszkę kukurydzy razem z łyżką",
+        "Ile kilometrów można przejechać na rezerwie zanim auto zacznie kląć",
+        "Jak odkręcić słoik bez siły i bez proszenia sąsiada o pomoc"
+      ]
+    },
+    {
+      "id": "rst_p_14_lodowka_stan",
+      "category": "nawyki",
+      "prompt": "Co na pewno gnije teraz w lodówce, którą otwiera {PLAYER}:",
+      "botAnswers": [
+        "Pół cytryny twardej jak kamień, musztarda i pusta butelka po keczupie",
+        "Sos bez etykiety z datą ważności sprzed ostatnich wyborów",
+        "Jeden jogurt naturalny jako dowód dla sumienia, że była próba diety"
+      ]
+    },
+    {
+      "id": "rst_p_15_spoznienie_wymowka",
+      "category": "nawyki",
+      "prompt": "Typowa wymówka, którą {PLAYER} wysyła SMS-em przy spóźnieniu o 35 minut:",
+      "botAnswers": [
+        "Już stoję pod blokiem, tylko winda ma dziś jakiś dramat osobisty",
+        "Złapały mnie wszystkie czerwone światła na trasie, nawet te dla pieszych",
+        "Zaraz będę, jeszcze tylko sprawdzę, w które spodnie wejdę po wczoraj"
+      ]
+    },
+    {
+      "id": "rst_p_16_piec_minut",
+      "category": "nawyki",
+      "prompt": "Co naprawdę dzieje się, kiedy {PLAYER} pisze: będę za pięć minut?",
+      "botAnswers": [
+        "Dopiero otwiera oczy i zastanawia się, gdzie w ogóle rzucić spodnie",
+        "Sprawdza w lustrze, czy czapka zakryje całą katastrofę po nocy",
+        "Pięć minut to raczej luźny styl życia, zero związku z zegarkiem"
+      ]
+    },
+    {
+      "id": "rst_p_17_grupa_znajomi",
+      "category": "nawyki",
+      "prompt": "Co {PLAYER} zawsze robi na grupowym czacie znajomych, choć wszystkich to wkurwia:",
+      "botAnswers": [
+        "Wysyła głosówkę na 6 minut z komentarzem do mema sprzed dwóch tygodni",
+        "Czyta wszystko na bieżąco i odpowiada w czwartek jednym kciukiem",
+        "Rzuca ankietę o wyjście na piątek, po czym od razu pisze, że jednak nie da rady"
+      ]
+    },
+    {
+      "id": "rst_p_18_sprzatanie",
+      "category": "nawyki",
+      "prompt": "Jak wygląda generalne sprzątanie mieszkania, za które zabiera się {PLAYER}:",
+      "botAnswers": [
+        "Wszystko z krzesła ląduje w szafie, a pranie z fotela przechodzi na łóżko",
+        "Umycie dwóch szklanek i dumna przerwa na film do końca tygodnia",
+        "Zgaszenie górnego światła, bo przy lampce nie widać tego całego syfu"
+      ]
+    },
+    {
+      "id": "rst_p_19_zakupy_nocne",
+      "category": "nawyki",
+      "prompt": "Najgłupszy impulsowy zakup, jaki robi {PLAYER} o 2 w nocy przed wypłatą:",
+      "botAnswers": [
+        "Mini-gofrownica w kształcie żaby, użyta zero razy przez półtora roku",
+        "Lampa imitująca zachód słońca przy wiecznie spuszczonych roletach",
+        "Kurs wstawania o 5 rano kupiony w połowie drzemki o 13"
+      ]
+    },
+    {
+      "id": "rst_p_20_picie_sygnal",
+      "category": "nawyki",
+      "prompt": "Po czym po 15 minutach imprezy wiadomo, że {PLAYER} ma już trochę za dużo w czubie:",
+      "botAnswers": [
+        "Zaczyna z pełną powagą opowiadać o genialnym pomyśle na food trucka",
+        "Ściska rękę tej samej osobie trzeci raz i pyta, co słychać w podstawówce",
+        "Podbija do głośnika z miną kompozytora i puszcza największe gówno z 2008 roku"
+      ]
+    },
+    {
+      "id": "rst_p_21_bank_wiadomosc",
+      "category": "kasa",
+      "prompt": "Jaki komunikat wysyła aplikacja bankowa, kiedy {PLAYER} znowu próbuje zapłacić kartą:",
+      "botAnswers": [
+        "Odmowa. Może zamiast tego napij się wody i idź do domu",
+        "Serio trzecia kawa na stacji w tym tygodniu przy tym stanie konta?",
+        "Saldo: 1,47 zł. Z litości nawet nie naliczamy prowizji za próbę"
+      ]
+    },
+    {
+      "id": "rst_p_22_bieda_patent",
+      "category": "kasa",
+      "prompt": "Desperacki patent oszczędnościowy, jaki odpala {PLAYER} pod koniec miesiąca:",
+      "botAnswers": [
+        "Dolewanie wody do płynu do naczyń, aż zostaje samo wspomnienie zapachu",
+        "Wchodzenie do marketu tylko na darmowe próbki serów dwa razy dziennie",
+        "Przeszukiwanie kieszeni zimowej kurtki w poszukiwaniu monet z zeszłego roku"
+      ]
+    },
+    {
+      "id": "rst_p_23_pozyczka_zwrot",
+      "category": "kasa",
+      "prompt": "Co się prędzej wydarzy niż moment, w którym {PLAYER} odda ci pożyczone sto złotych:",
+      "botAnswers": [
+        "PKP Intercity przyjedzie przed czasem bez żadnego komunikatu",
+        "Na OLX ktoś kupi rzecz za cenę z ogłoszenia bez targowania o połowę",
+        "Sąsiad przeprosi za wiercenie o świcie i przyniesie ciepłe drożdżówki"
+      ]
+    },
+    {
+      "id": "rst_p_24_inwestycja_zycia",
+      "category": "kasa",
+      "prompt": "Na jaki pewny biznes {PLAYER} wpakuje ostatnie oszczędności bez chwili namysłu:",
+      "botAnswers": [
+        "Samoobsługowa myjnia dla psów w wiosce z jednym blokiem",
+        "Kryptowaluta nazwana od polskiego pieczywa z gwarancją zysku",
+        "Skup starych rowerów z planem sprzedaży ich jako styl vintage"
+      ]
+    },
+    {
+      "id": "rst_p_25_milion_pierwsza_rzecz",
+      "category": "kasa",
+      "prompt": "Co {PLAYER} robi w pierwszej godzinie po wygraniu miliona na loterii:",
+      "botAnswers": [
+        "Kupuje górę głupich gadżetów z reklam i zapomina opłacić czynsz",
+        "Stawia kolejkę całemu lokalowi, a za dwa tygodnie nie ma na taksówkę",
+        "Zatrudnia kumpla jako doradcę, choć ten w zeszłym roku zgubił dowód w autobusie"
+      ]
+    },
+    {
+      "id": "rst_p_26_olx_negocjacje",
+      "category": "kasa",
+      "prompt": "Jaką wiadomość wysyła {PLAYER} na OLX, gdy ktoś wystawia używaną mikrofalówkę za 200 zł:",
+      "botAnswers": [
+        "Dam trzy dychy i przyjadę w nocy, tylko pan to jeszcze zapakuje na prezent",
+        "Czy odda pan za darmo, bo mam trudny rok od 2017?",
+        "Wymieni się pan za lekko pęknięty czajnik i dwa kupony do KFC?"
+      ]
+    },
+    {
+      "id": "rst_p_27_wyplata_znika",
+      "category": "kasa",
+      "prompt": "Gdzie dokładnie znika wypłata, którą {PLAYER} dostaje dziesiątego każdego miesiąca:",
+      "botAnswers": [
+        "W dostawy jedzenia z prowizją większą niż burger i przejazdy Uberem",
+        "W zakupy po 35 zł w Żabce, których nikt nigdy potem nie widział",
+        "W zapomniane subskrypcje aplikacji usuwanych z telefonu rok temu"
+      ]
+    },
+    {
+      "id": "rst_p_28_paragon_wstyd",
+      "category": "kasa",
+      "prompt": "Produkt z koszyka, który {PLAYER} zawsze kasuje na samoobsługowej z pełną konspiracją:",
+      "botAnswers": [
+        "Najtańszy pasztet z puszki, bo marka własna krzyczy o stanie konta",
+        "Cztery kremy na zmarszczki i jeden baton na pocieszenie",
+        "Cztery gorące kubki z promocji i jeden baton białkowy na uspokojenie sumienia"
+      ]
+    },
+    {
+      "id": "rst_p_29_spadek_wujek",
+      "category": "kasa",
+      "prompt": "Dlaczego bogaty wujek z zagranicy celowo wykreśla {PLAYER} z testamentu w ostatniej chwili:",
+      "botAnswers": [
+        "Wie, że cały spadek poszedłby w tydzień na stare auto z przekręconym licznikiem",
+        "Przeczytał na grupie rodzinnej o planie kupna pięciu palet zwrotów ze sklepu",
+        "Zobaczył stan jednej rośliny w doniczce i stracił resztki zaufania"
+      ]
+    },
+    {
+      "id": "rst_p_30_karta_multi",
+      "category": "kasa",
+      "prompt": "Cwany sposób na wyciśnięcie benefitów z pracy, z którego słynie {PLAYER}:",
+      "botAnswers": [
+        "Karta sportowa używana wyłącznie do siedzenia w saunie raz w miesiącu",
+        "Wyniesienie zapasu cukru w saszetkach dla domowych gości",
+        "Pakowanie darmowych owoców z czwartku do reklamówki jako diety do niedzieli"
+      ]
+    },
+    {
+      "id": "rst_p_31_komisariat_zdjecie",
+      "category": "przypal",
+      "prompt": "Co dziwi nawet doświadczonego policjanta, kiedy {PLAYER} trafia na dołek za głupi wybryk:",
+      "botAnswers": [
+        "Największe zmartwienie to bateria w telefonie, a nie zarzuty",
+        "Próba negocjacji zniżki za miłe zachowanie na korytarzu",
+        "Prośba o powtórzenie zdjęcia, bo mrugnięcie psuje profil"
+      ]
+    },
+    {
+      "id": "rst_p_32_taksowkarz_ocena",
+      "category": "przypal",
+      "prompt": "Powód, dla którego taksówkarz daje 1 gwiazdkę, gdy z auta wysiada {PLAYER}:",
+      "botAnswers": [
+        "Przez całą trasę udziela rad, którędy szybciej jechać, bez prawa jazdy",
+        "Zostawia okruchy z kebaba w trzech kątach i chwali jego jakość",
+        "Chce targować się o cenę z aplikacji, jakby to był bazar pod stadionem"
+      ]
+    },
+    {
+      "id": "rst_p_33_wesele_incydent",
+      "category": "przypal",
+      "prompt": "Jaki numer odwala {PLAYER} na rodzinnym weselu, że potem nikt o tym nie mówi przy obiedzie:",
+      "botAnswers": [
+        "W trakcie życzeń daje młodym rady finansowe na bazie własnych długów",
+        "Zasypia przy głośniku z telefonem w ręce i na godzinę blokuje playlistę",
+        "Pakuje pół stołu słodkiego do plastikowego pudełka jeszcze przed północą"
+      ]
+    },
+    {
+      "id": "rst_p_34_lotnisko_kontrola",
+      "category": "przypal",
+      "prompt": "Czego celnicy boją się najbardziej, gdy {PLAYER} kładzie torbę na taśmie na lotnisku:",
+      "botAnswers": [
+        "Słoika z bigosem owiniętego w gazetę i ręcznik, bo to przecież jedzenie stałe",
+        "Trzynastu ładowarek splątanych w jedną podejrzaną kulę",
+        "Pliku niezapłaconych mandatów i trzech skamieniałych kajzerek"
+      ]
+    },
+    {
+      "id": "rst_p_35_mandat_hit",
+      "category": "przypal",
+      "prompt": "Najgłupszy powód, dla którego {PLAYER} dostaje mandat od straży miejskiej:",
+      "botAnswers": [
+        "Kłótnia, że zakaz parkowania nie działa przez pięć minut na awaryjnych",
+        "Przejście przez puste pasy na czerwonym i machanie do kamery z uśmiechem",
+        "Postawienie hulajnogi elektrycznej idealnie w poprzek wyjazdu dla karetki"
+      ]
+    },
+    {
+      "id": "rst_p_36_sasiad_donos",
+      "category": "przypal",
+      "prompt": "O co sąsiedzi wieszają kartki w windzie, kiedy na piętrze mieszka {PLAYER}:",
+      "botAnswers": [
+        "O 2 w nocy słychać składanie szafki z Ikei przy użyciu patelni",
+        "Worek ze śmieciami stoi przed drzwiami tak długo, aż zapuścił korzenie",
+        "Przez wentylację idzie zapach kolejnej porażki ze spalonym serem"
+      ]
+    },
+    {
+      "id": "rst_p_37_wakacje_przypal",
+      "category": "przypal",
+      "prompt": "Jaką akcję z wakacji {PLAYER} zawsze przemilcza przy opowiadaniu o super urlopie:",
+      "botAnswers": [
+        "Utrata klucza do pokoju i dwie godziny drzemki na ławce obok recepcji",
+        "Kłótnia z automatem do biletów przegrana na oczach całej kolejki",
+        "Cały pierwszy dzień w kiblu po sprawdzeniu, czy kranówka w Egipcie serio szkodzi"
+      ]
+    },
+    {
+      "id": "rst_p_38_egzamin_prawo_jazdy",
+      "category": "przypal",
+      "prompt": "Po czym egzaminator od razu wie, że {PLAYER} nie wyjedzie dziś z miasta:",
+      "botAnswers": [
+        "Gdy przy wyjeździe z placu pada pytanie, które lusterko jest najważniejsze",
+        "Kiedy na środku ronda włącza się wsteczny z pełnym spokojem",
+        "Gdy ustawia radio przed zapięciem pasów i pyta, którędy będzie szybciej"
+      ]
+    },
+    {
+      "id": "rst_p_39_rozmowa_praca",
+      "category": "przypal",
+      "prompt": "Co mówi {PLAYER} na rozmowie o pracę, że rekruter od razu zamyka laptopa:",
+      "botAnswers": [
+        "Czy w biurze ktoś liczy, ile rolek papieru można wziąć na weekend?",
+        "Moja główna wada to brak chęci do czegokolwiek przed trzynastą",
+        "Z poprzedniej roboty odeszliśmy razem z szefem, tylko on jeszcze nie wie czemu"
+      ]
+    },
+    {
+      "id": "rst_p_40_wiadomosc_szef",
+      "category": "przypal",
+      "prompt": "Co {PLAYER} przypadkowo wysyła na służbowego czata zamiast do znajomych w piątek po pracy:",
+      "botAnswers": [
+        "Głosówkę, że cały ten projekt to jebana strata czasu i niech szef sam go kończy",
+        "Zdjęcie kanapki o 11 z dopiskiem: pracuję ciężko, proszę nie przeszkadzać",
+        "Mema o tym, jak bardzo ma w dupie jutrzejsze spotkanie z zarządem"
+      ]
+    },
+    {
+      "id": "rst_p_41_playlista_domowka",
+      "category": "gust",
+      "prompt": "Co się dzieje, kiedy {PLAYER} w końcu dostaje telefon z kabelkiem na domówce:",
+      "botAnswers": [
+        "Impreza w trzy minuty zamienia się w stypę przy smutnym rapie z 2012",
+        "Lecą piosenki z reklam banków, bo ten refren niby dobrze wchodzi",
+        "Wszyscy nagle przypominają sobie, że jutro rano muszą wstać do urzędu"
+      ]
+    },
+    {
+      "id": "rst_p_42_ubior_styl",
+      "category": "gust",
+      "prompt": "Jak wygląda elegancki strój, w którym {PLAYER} wpada na specjalną okazję:",
+      "botAnswers": [
+        "Najczystsza bluza bez dużych plam i buty, które kiedyś były białe",
+        "Koszula wyprasowana od pasa w górę, bo resztę zasłania stół",
+        "Sportowy styl z miną kogoś, kto przyszedł tylko na darmowy bufet"
+      ]
+    },
+    {
+      "id": "rst_p_43_film_polecenie",
+      "category": "gust",
+      "prompt": "Tytuł filmu, który {PLAYER} poleca z tekstem: serio, najlepsze kino w historii:",
+      "botAnswers": [
+        "Tania komedia z oceną 3,2 i dubbingiem jak z kasety VHS",
+        "Trzygodzinny dokument o budowie mostu, przy którym zasypia się w dziesięć minut",
+        "Sensacja z 2005 roku, gdzie wybuch przeżywa się przez skok do wanny"
+      ]
+    },
+    {
+      "id": "rst_p_44_kuchnia_popis",
+      "category": "gust",
+      "prompt": "Popisowe danie, które {PLAYER} stawia przed gośćmi z miną Magdy Gessler:",
+      "botAnswers": [
+        "Makaron z keczupem i serem z mikrofali podpisany jako włoska klasyka",
+        "Parówki przekrojone na pół i przykryte liściem pietruszki dla estetyki",
+        "Przypalona zupa z proszku doprawiona pewnością siebie i pieprzem"
+      ]
+    },
+    {
+      "id": "rst_p_45_wystroj_mieszkania",
+      "category": "gust",
+      "prompt": "Co od razu zdradza brak gustu w mieszkaniu, gdy urządza je {PLAYER}:",
+      "botAnswers": [
+        "Napis LIVE, LAUGH, LOVE wiszący nad deską do prasowania i kartonami",
+        "Ciemnofioletowe ledy pod łóżkiem i zero działających żarówek w kuchni",
+        "Kolekcja pustych butelek po tanim alkoholu ustawiona jako dumna ozdoba"
+      ]
+    },
+    {
+      "id": "rst_p_46_tatuaz_pomysl",
+      "category": "gust",
+      "prompt": "Jaki tatuaż {PLAYER} zrobi po trzech piwach na wyjeździe:",
+      "botAnswers": [
+        "Chiński znak oznaczający w rzeczywistości mrożone pierogi na wagę",
+        "Data własnych urodzin rzymskimi cyframi z jednym przestawionym znakiem",
+        "Mały symbol nieskończoności zrobiony tak krzywo, że przypomina okulary"
+      ]
+    },
+    {
+      "id": "rst_p_47_prezent_urodziny",
+      "category": "gust",
+      "prompt": "Najgorszy prezent urodzinowy, jaki {PLAYER} wręcza z tekstem: od razu wpadło mi w oko:",
+      "botAnswers": [
+        "Zestaw żeli pod prysznic ze stacji benzynowej sprzed dwóch lat",
+        "Kubek z napisem Najlepsza ekipa i resztką metki promocyjnej z marketu",
+        "Kupon na darmowy obiad u siebie, który nigdy nie zostanie zrealizowany"
+      ]
+    },
+    {
+      "id": "rst_p_48_fryzura",
+      "category": "gust",
+      "prompt": "Dlaczego fryzjer wzdycha ciężko, gdy w drzwiach pojawia się {PLAYER}:",
+      "botAnswers": [
+        "Pokazuje zdjęcie gwiazdy filmowej i pyta, czy da się tak za czterdzieści złotych",
+        "Znowu trzeba ratować krzywy eksperyment nożyczkami kuchennymi o północy",
+        "Wiadomo, że przez pół godziny będzie wysłuchiwanie narzekań na pogodę i szefa"
+      ]
+    },
+    {
+      "id": "rst_p_49_zapach_dom",
+      "category": "gust",
+      "prompt": "Jakie połączenie zapachów czuć po wejściu, kiedy {PLAYER} zaprasza na kawę:",
+      "botAnswers": [
+        "Tania świeczka o nazwie Luksusowy Las i wczorajszy smażony czosnek",
+        "Rozpuszczalna kawa, mokra kurtka i lekka nuta przypalonego tosta",
+        "Choinka zapachowa do auta powieszona na klamce od 2022 roku"
+      ]
+    },
+    {
+      "id": "rst_p_50_muzyka_samochod",
+      "category": "gust",
+      "prompt": "Czego {PLAYER} słucha na pełny regulator w aucie, jak myśli, że nikt na światłach nie widzi:",
+      "botAnswers": [
+        "Największe hity disco polo z 2001 roku razem z fałszowaniem refrenów",
+        "Ścieżka dźwiękowa z bajki Disneya przeplatana audiobookiem o podatkach",
+        "Ta sama smutna ballada na pętli czternasty raz od wyjazdu z parkingu"
+      ]
+    }
+  ]
+}

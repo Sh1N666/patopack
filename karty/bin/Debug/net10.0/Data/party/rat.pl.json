@@ -1,0 +1,953 @@
+{
+  "locations": [
+    {
+      "id": "rat_l1_01_us_kwiecien",
+      "name": "Urząd Skarbowy 29 kwietnia",
+      "vibe": "urzad",
+      "roles": [
+        "Urzędniczka znikająca na pół godziny na kawę",
+        "Janusz z PIT-em na serwetce",
+        "Księgowa rycząca po cichu nad korektą PIT-u",
+        "Typ od jednego brakującego załącznika",
+        "Informatyk mówiący, że znów padło to gówno",
+        "Babcia z reklamówką faktur z 2004"
+      ]
+    },
+    {
+      "id": "rat_l1_02_word_egzamin",
+      "name": "Plac manewrowy WORD o świcie",
+      "vibe": "urzad",
+      "roles": [
+        "Egzaminator z palcem już na hamulcu",
+        "Kursant palący sprzęgło na łuku",
+        "Instruktor modlący się pod nosem",
+        "Ojciec nagrywający egzamin zza płotu",
+        "Dziewczyna na ósmym podejściu z rzędu",
+        "Portier stawiający pachołek za blisko"
+      ]
+    },
+    {
+      "id": "rat_l1_03_zus_orzecznik",
+      "name": "Poczekalnia u lekarza orzecznika ZUS",
+      "vibe": "urzad",
+      "roles": [
+        "Orzecznik cudownie uzdrawiający w minutę",
+        "Ciotka porównująca choroby ze wszystkimi w rzędzie",
+        "Facet z trzema teczkami prześwietleń od 1998 roku",
+        "Stażysta od wydawania zepsutych numerków",
+        "Typ zaczynający nagle kuleć przy wejściu do gabinetu",
+        "Sprzątaczka gasząca światło punkt piętnasta"
+      ]
+    },
+    {
+      "id": "rat_l1_04_sad_rejonowy",
+      "name": "Korytarz sądu rejonowego przed rozprawą",
+      "vibe": "urzad",
+      "roles": [
+        "Adwokat kserujący akta w locie",
+        "Świadek niepamiętający własnego nazwiska",
+        "Protokolantka waląca w klawiaturę jak w worek",
+        "Pozwany w za dużym garniturze po ojcu",
+        "Sędzia udający, że spóźnienie to wina korków",
+        "Powód kłócący się o trzysta złotych"
+      ]
+    },
+    {
+      "id": "rat_l1_05_urzad_pracy",
+      "name": "Pośredniak w dzień podpisywania listy",
+      "vibe": "urzad",
+      "roles": [
+        "Doradca zawodowy polecający kurs florystyki",
+        "Klient w dresach przychodzący po podpis",
+        "Dyrektor od unijnych prezentacji w PowerPoincie",
+        "Stażystka parząca piątą kawę, bo nie ma zadań",
+        "Spawacz po dziesięciu latach w Norwegii",
+        "Sąsiad krzyczący, że nie ma godnej roboty"
+      ]
+    },
+    {
+      "id": "rat_l1_06_poczta_awizo",
+      "name": "Poczta Polska po południu z awizo",
+      "vibe": "urzad",
+      "roles": [
+        "Pani z okienka wciskająca znicze i książkę",
+        "Listonosz wypisujący awizo przed wyjściem",
+        "Typ kłócący się o zaginiony kabel z Chin za osiem złotych",
+        "Emerytka płacąca dwudziestogroszówkami za gaz",
+        "Klient szukający działającego długopisu na sznurku",
+        "Kierownik szukający listu w syfie z tyłu"
+      ]
+    },
+    {
+      "id": "rat_l1_07_sor_noc",
+      "name": "Kolejka na SOR-ze o 2:00",
+      "vibe": "med",
+      "roles": [
+        "Rezydent pytający, czemu kurwa dopiero teraz",
+        "Budowlaniec z gwoździem w kolanie",
+        "Matka żądająca tomografii na katar",
+        "Ratownik po trzydziestu godzinach na kawie",
+        "Awanturnik ze złamanym nosem spod kebaba",
+        "Pielęgniarka od triażu niewzruszona nawet otwartym złamaniem"
+      ]
+    },
+    {
+      "id": "rat_l1_08_izba_wytrzezwien",
+      "name": "Izba wytrzeźwień po północy",
+      "vibe": "med",
+      "roles": [
+        "Pan śpiewający hymn w kajdankach",
+        "Policjant dopisujący pięćdziesiątą notatkę służbową",
+        "Salowy z wiadrem, który niejedno już stąd zmywał",
+        "Księgowy tłumaczący, że wydmuchał dwa promile od cukierków",
+        "Student w jednym bucie bez telefonu",
+        "Pielęgniarz walący w alkomat, bo chyba pobiłeś rekord gminy"
+      ]
+    },
+    {
+      "id": "rat_l1_09_sanatorium_ciechocinek",
+      "name": "Stołówka w sanatorium w Ciechocinku",
+      "vibe": "med",
+      "roles": [
+        "Kuracjuszka kradnąca bułki na kolację",
+        "Emeryt z kijkami zajmujący sześć krzeseł",
+        "Dietetyczka podająca wodnistą zupę mleczną",
+        "Kucharz wrzucający wczorajsze kotlety w bigos",
+        "Pan wyciągający z kieszeni własną solniczkę i maggi",
+        "Kelnerka uciekająca przed podrywem wujków po siedemdziesiątce"
+      ]
+    },
+    {
+      "id": "rat_l1_10_przychodnia_rano",
+      "name": "Rejestracja do przychodni o 6:30",
+      "vibe": "med",
+      "roles": [
+        "Rejestratorka podnosząca słuchawkę tylko po to, żeby ją odłożyć",
+        "Dziadek pilnujący kolejki od czwartej rano",
+        "Zdezorientowany trzydziestolatek szukający okienka numer dwa",
+        "Kobieta z reklamówką skierowań na NFZ",
+        "Sąsiadka pamiętająca wszystkich wchodzących bez kolejki",
+        "Laborantka niosąca kubek podejrzanego koloru"
+      ]
+    },
+    {
+      "id": "rat_l1_11_dentysta_nfz",
+      "name": "Gabinet dentysty na NFZ bez dopłat",
+      "vibe": "med",
+      "roles": [
+        "Stomatolog leczący próchnicę siłą woli",
+        "Pacjent błagający o znieczulenie za stówę",
+        "Asystentka szukająca wiertła z lat dziewięćdziesiątych",
+        "Przerażony uczeń z kartką od mamy",
+        "Emerytka negocjująca cenę plomby jak na targu",
+        "Starszy pan upierający się, żeby wyrwać od razu wszystkie"
+      ]
+    },
+    {
+      "id": "rat_l1_12_biedra_wigilia",
+      "name": "Zaplecze Biedronki dzień przed Wigilią",
+      "vibe": "handel",
+      "roles": [
+        "Kierownik zmiany drący się w słuchawkę o brak majonezu",
+        "Nowy pracownik nieumiejący zawrócić paleciakiem na zakręcie",
+        "Magazynier zaklinowany między skrzynkami z karpiem",
+        "Dostawca stojący z TIR-em w poprzek parkingu",
+        "Kasjerka jedząca drożdżówkę nad śmietnikiem",
+        "Serwisant tłumaczący przez telefon, żeby walnąć w wagę z boku"
+      ]
+    },
+    {
+      "id": "rat_l1_13_olx_odbior",
+      "name": "Spotkanie przy odbiorze osobistym z OLX",
+      "vibe": "handel",
+      "roles": [
+        "Cwaniak wciskający spaloną kartę graficzną",
+        "Kupujący pytający, czy dowieziesz gratis sześćdziesiąt kilometrów",
+        "Kuzyn, który podjechał busem jako ekspert",
+        "Facet z pięćsetką i bez drobnych",
+        "Sąsiad patrzący przez firankę na akcję",
+        "Kolega nagrywający wszystko na telefon dla policji"
+      ]
+    },
+    {
+      "id": "rat_l1_14_bazarek_sobota",
+      "name": "Sobotni bazarek między budkami z mięsem",
+      "vibe": "handel",
+      "roles": [
+        "Pani ze straganu kłócąca się o grosz",
+        "Rzeźnik wciskający szynkę z zeszłego wtorku",
+        "Typ w skórzanej kurtce handlujący ładowarkami",
+        "Babcia macająca każdą bułkę gołą ręką",
+        "Strażnik miejski udający, że nie widzi",
+        "Kucharz z pobliskiego baru biorący marchew z odzysku"
+      ]
+    },
+    {
+      "id": "rat_l1_15_lombard_osiedle",
+      "name": "Lombard na osiedlu przed pierwszym",
+      "vibe": "handel",
+      "roles": [
+        "Właściciel wyceniający laptopa na dwie stówy",
+        "Zdesperowany gracz oddający konsolę z kablami",
+        "Koleś w kapturze niosący dwie wiertarki",
+        "Kobieta pytająca, czy przyjmują stary dywan",
+        "Pracownik z lupą sprawdzający rysy na zegarku",
+        "Dziwak kupujący stare telefony z klapką na kilogramy"
+      ]
+    },
+    {
+      "id": "rat_l1_16_castorama_farby",
+      "name": "Dział farb w Castoramie przed zamknięciem",
+      "vibe": "handel",
+      "roles": [
+        "Konsultant chowający się w regale śrubek",
+        "Mąż kłócący się o odcień bieli",
+        "Żona wybierająca czterdziestą próbkę szarego",
+        "Majster pytający głośno, kto panu to tak spierdolił",
+        "Kasjerka wyganiająca wszystkich komunikatem z głośnika",
+        "Student kupujący klej do naprawy wszystkiego"
+      ]
+    },
+    {
+      "id": "rat_l1_17_wesele_kuchnia",
+      "name": "Kuchnia na weselu o 4:00 rano",
+      "vibe": "impreza",
+      "roles": [
+        "Szefowa kuchni drąca się, że znowu jest syf",
+        "Kelner dopijający resztki wódki z kieliszków za zmywakiem",
+        "DJ negocjujący ostatni kawałek disco polo",
+        "Kamerzysta pakujący sernik do reklamówki",
+        "Pijany wujek pytający o zimną wódkę",
+        "Pani ze zmywaka śpiąca na stojąco między półmiskami"
+      ]
+    },
+    {
+      "id": "rat_l1_18_kebab_noc",
+      "name": "Kebab przy rynku o 3:15",
+      "vibe": "impreza",
+      "roles": [
+        "Kucharz kręcący rollo z zamkniętymi oczami",
+        "Kumpel zamawiający najostrzejszy sos, a potem płaczący nad frytkami",
+        "Kierowca Ubera czekający na spóźnionych pasażerów",
+        "Typ zbierający z kałuży bułkę, bo jeszcze nie minęło pięć sekund",
+        "Typ w garniturze udowadniający, że mięsa jest za mało",
+        "Dziewczyna jedząca samego ogórka z pudełka, bo ma dietę"
+      ]
+    },
+    {
+      "id": "rat_l1_19_domowka_balkon",
+      "name": "Zimowy balkon na sylwestrowej domówce",
+      "vibe": "impreza",
+      "roles": [
+        "Filozof po pięciu piwach tłumaczący kryptowaluty",
+        "Gospodarz pilnujący, żeby nikt nie rzygał przez barierkę",
+        "Koleżanka zgubiona bez kurtki na mrozie",
+        "Sąsiad spod spodu walący miotłą w sufit",
+        "Typ odpalający chińską petardę z ręki",
+        "Dziewczyna sprawdzająca dziesięć minut, gdzie jest Bolt"
+      ]
+    },
+    {
+      "id": "rat_l1_20_grill_dzialka",
+      "name": "Rodzinny grill na działce ROD",
+      "vibe": "impreza",
+      "roles": [
+        "Wujek ekspert od podpalania brykietu denaturatem",
+        "Ciotka obrażona, że nikt nie zjadł sałatki",
+        "Kuzyn podlewający krzaki podejrzaną colą",
+        "Właściciel działki pilnujący równo przyciętej tui",
+        "Dziadek wyłączający radio na rzecz wiadomości",
+        "Szwagier chwalący swój nowy kociołek z promocji"
+      ]
+    },
+    {
+      "id": "rat_l1_21_bar_mleczny",
+      "name": "Bar mleczny tuż przed zamknięciem",
+      "vibe": "impreza",
+      "roles": [
+        "Kucharka warcząca, że już nie ma pierogów",
+        "Stary bywalec jedzący zupę w płaszczu",
+        "Student składający zamówienie z resztek bilonu",
+        "Korposzczur pytający, czy wejdzie Apple Pay",
+        "Malarz pokojowy z farbą za paznokciami",
+        "Inspektor sanepidu zapisujący coś cicho pod nosem"
+      ]
+    },
+    {
+      "id": "rat_l1_22_tlk_zima",
+      "name": "Pociąg TLK bez ogrzewania zimą",
+      "vibe": "transport",
+      "roles": [
+        "Konduktor sprzedający bilet na siedzenie widmo",
+        "Pasażer z termosem i kanapką z jajkiem",
+        "Typ śpiący na walizce przy drzwiach do kibla",
+        "Studentka owinięta w koc wyglądająca jak mumia z biletem ulgowym",
+        "Kibic wracający z wyjazdu bez głosu",
+        "Maszynista ogłaszający przez szum chuj wie co"
+      ]
+    },
+    {
+      "id": "rat_l1_23_bus_powiatowy",
+      "name": "Przeładowany bus na trasie powiatowej",
+      "vibe": "transport",
+      "roles": [
+        "Kierowca wyprzedzający tira na podwójnej ciągłej",
+        "Pani z kartonem jajek i dwoma kwiatkami w doniczce",
+        "Licealista wciśnięty na schodkach przy drzwiach",
+        "Facet z piwem w puszce po energetyku",
+        "Emeryt narzekający na przeciąg i ceny",
+        "Gaduła na głośnomówiącym omawiający wyniki badań"
+      ]
+    },
+    {
+      "id": "rat_l1_24_modlin_bramka",
+      "name": "Bramka do tanich linii w Modlinie",
+      "vibe": "transport",
+      "roles": [
+        "Obsługa wpychająca torbę do metalowego koszyka",
+        "Turysta w czterech bluzach i dwóch kurtkach",
+        "Mama pakująca kanapki z szynką do podręcznego",
+        "Pasażer z kartonem taniego piwa z wolnocłowego",
+        "Zestresowany typ z nieważnym dowodem osobistym",
+        "Ochroniarz sprawdzający, czy dezodorant nie jest bombą"
+      ]
+    },
+    {
+      "id": "rat_l1_25_warsztat_garaze",
+      "name": "Podejrzany warsztat mechaniczny za garażami",
+      "vibe": "transport",
+      "roles": [
+        "Mechanik kręcący głową: droga sprawa",
+        "Klient ze swoim olejem kupionym w necie",
+        "Praktykant drżący przed szefem, bo ukręcił śrubę",
+        "Handlarz cofający licznik na przerwie śniadaniowej",
+        "Właściciel BMW mówiący, że kontrolka silnika świeci od zawsze",
+        "Kumpel mechanika palący przy kanale i mówiący: ja bym to zespawał"
+      ]
+    },
+    {
+      "id": "rat_l1_26_nocny_autobus",
+      "name": "Nocny autobus podmiejski o 3:40",
+      "vibe": "transport",
+      "roles": [
+        "Kierowca omijający przystanek na żądanie",
+        "Kanar polujący na gapowicza z przesiadki",
+        "Zmęczony piekarz jadący na poranną zmianę",
+        "Śpiący imprezowicz przyklejony czołem do szyby",
+        "Typ z głośnikiem Bluetooth na pół autobusu",
+        "Facet wiozący przez pół miasta blat z IKEI"
+      ]
+    },
+    {
+      "id": "rat_l1_27_wspolnota_zebranie",
+      "name": "Zebranie wspólnoty mieszkaniowej w piwnicy",
+      "vibe": "mieszkanie",
+      "roles": [
+        "Prezeska broniąca rachunków za wymianę żarówek",
+        "Sąsiad drący się, po chuj płaci za windę",
+        "Społecznik z zeszytem źle zaparkowanych aut",
+        "Najemca nieznający numeru własnego mieszkania",
+        "Właściciel psa upierający się, że na trawniku leżą żołędzie",
+        "Administrator kręcący w sprawie funduszu remontowego"
+      ]
+    },
+    {
+      "id": "rat_l1_28_mikrokawalerka",
+      "name": "Oględziny mikrokawalerki dwanaście metrów kwadratowych",
+      "vibe": "mieszkanie",
+      "roles": [
+        "Pośrednik nazywający schowek klimatycznym apartamentem",
+        "Właściciel żądający dwóch kaucji i zakazu gotowania",
+        "Student mierzący, czy łóżko minie zlew",
+        "Ojciec szukający grzyba za regipsową ścianą",
+        "Poprzedni lokator kłócący się o zwrot kaucji mimo grzyba w łazience",
+        "Sąsiad kichający za cienką ścianą z kartonu"
+      ]
+    },
+    {
+      "id": "rat_l1_29_piwnica_zalana",
+      "name": "Zalana piwnica w wielkiej płycie",
+      "vibe": "mieszkanie",
+      "roles": [
+        "Hydraulik z kluczami po dziadku i papierosem",
+        "Dozorca siłujący się z zardzewiałą kłódką kombinerkami",
+        "Właściciel słoików z kompotem sprzed dekady",
+        "Lokator wynoszący z wody zimowe opony",
+        "Pani z parteru narzekająca na smród grzyba",
+        "Inspektor ze spółdzielni zapisujący, że to wina deszczu"
+      ]
+    },
+    {
+      "id": "rat_l1_30_remont_sobota",
+      "name": "Sobotni remont u sąsiada o 7:00",
+      "vibe": "mieszkanie",
+      "roles": [
+        "Ekipa wiercąca udarem w nośną ścianę",
+        "Programista w szlafroku pytający, czy ich pojebało",
+        "Inwestor flipujący mieszkanie na tanim panelu",
+        "Sąsiadka stukająca w kaloryfer łyżką od zupy",
+        "Kierownik budowy udający, że ma pozwolenie",
+        "Kurier zostawiający paczkę w worku z gruzem"
+      ]
+    },
+    {
+      "id": "rat_l1_31_odbior_deweloper",
+      "name": "Odbiór mieszkania od patodewelopera",
+      "vibe": "mieszkanie",
+      "roles": [
+        "Przedstawiciel dewelopera nazywający krzywą ścianę normą",
+        "Inżynier z poziomicą łapiący się za głowę",
+        "Nabywca ze łzami i kredytem na trzydzieści lat",
+        "Kierownik budowy poprawiający dziurę silikonem",
+        "Mama kupującego sprawdzająca widok na ścianę sąsiada",
+        "Malarz chowający pęknięcie pod białą farbą"
+      ]
+    },
+    {
+      "id": "rat_l1_32_altana_smietnikowa",
+      "name": "Altana śmietnikowa na zamkniętym osiedlu",
+      "vibe": "mieszkanie",
+      "roles": [
+        "Osiedlowy detektyw grzebiący w cudzych kartonach",
+        "Gospodarz domu pilnujący kłódki na plastiku",
+        "Typ wyrzucający starą kanapę po kryjomu",
+        "Sąsiadka krzycząca o niezgnieciony karton z Amazona",
+        "Zbieracz puszek szybszy od śmieciarki",
+        "Kierowca śmieciarki blokujący jedyny wyjazd z osiedla"
+      ]
+    },
+    {
+      "id": "rat_l2_izba_wytrzezwien",
+      "name": "Izba wytrzeźwień o 4 rano",
+      "vibe": "śmierdzi lizolem i niedotrawionym kebabem. każdy przysięga, że wypił tylko dwa piwa, a rachunek i tak przyjdzie jak za pobyt w spa.",
+      "roles": [
+        "Lekarz dyżurny pytający, czy naprawdę chciałeś walczyć ze znakiem drogowym",
+        "Kłótliwy typ w samych skarpetkach",
+        "Sanitariusz bez cierpliwości do filozofów",
+        "Panna młoda bez butów, ale dalej z bukietem w ręce",
+        "Typ twierdzący, że rower pożyczył od nieznajomego kolegi",
+        "Wkurwiony taksówkarz czekający na zwrot za tapicerkę"
+      ]
+    },
+    {
+      "id": "rat_l2_komisariat_nocna_zmiana",
+      "name": "Komisariat na nocnej zmianie",
+      "vibe": "jedyna drukarka nie działa od 2019 roku. wali mielonymi z termosu, a na ławeczce pod ścianą siedzi pół dzielnicy.",
+      "roles": [
+        "Dyżurny odcinający się szybą od ludzkości",
+        "Policjant odliczający tygodnie do emerytury",
+        "Sąsiad zgłaszający kradzież wycieraczki",
+        "Młody krawężnik nadal cytujący kodeks",
+        "Zatrzymany w szlafroku trzymający psa na smyczy",
+        "Kryminalny z wiecznie pustym kubkiem po kawie"
+      ]
+    },
+    {
+      "id": "rat_l2_wiezienna_stolowka",
+      "name": "Więzienna stołówka przed buntem",
+      "vibe": "zupa ma kolor mokrego betonu i konsystencję kleju do tapet. jedno krzywe spojrzenie na cudzą kromkę i robi się syf.",
+      "roles": [
+        "Recydywista pilnujący podziału kotletów",
+        "Kucharz omijający własne gary szerokim łukiem",
+        "Klawisz udający, że czyta gazetę",
+        "Księgowy od faktur VAT na pierwszym wyroku",
+        "Przemytnik cebuli z rodzinnych paczek",
+        "Świeżak bez pojęcia, przy którym stoliku wolno usiąść"
+      ]
+    },
+    {
+      "id": "rat_l2_sala_rozpraw_spadek",
+      "name": "Sala rozpraw o spadek po ciotce",
+      "vibe": "rodzina nie rozmawiała ze sobą dwanaście lat, a teraz skacze sobie do gardeł o meblościankę z płyty i działkę bez drogi.",
+      "roles": [
+        "Sędzia sprawdzająca na zegarku, kiedy koniec tego cyrku",
+        "Bratanek z teczką wyblakłych paragonów",
+        "Ciotka, która zeznała już trzy różne wersje",
+        "Adwokat liczący stawkę za każdą minutę kłótni",
+        "Protokolantka pisząca szybciej niż rodzina krzyczy",
+        "Świadek, który przyszedł głównie na darmowe ogrzewanie"
+      ]
+    },
+    {
+      "id": "rat_l2_studio_na_zywo_awaria",
+      "name": "Studio programu na żywo po awarii",
+      "vibe": "teleprompter zdechł, światło miga jak na dyskotece w remizie, a reżyser drze ryja do ucha, żeby dalej ciągnąć rozmowę o pogodzie.",
+      "roles": [
+        "Prezenterka z zamrożonym uśmiechem",
+        "Realizator na skraju drugiego zawału",
+        "Ekspert z łapanki bez znajomości tematu",
+        "Stażysta przytrzymujący kabel kolanem",
+        "Makijażystka wpadająca w kadr z pudrem",
+        "Kamerzysta kręcący krzywo z czystej złośliwości"
+      ]
+    },
+    {
+      "id": "rat_l2_plan_paradokumentu",
+      "name": "Plan paradokumentu za minimalną",
+      "vibe": "rekwizyty pamiętają rok 2004, a aktorzy odgrywają życiowe tragedie za sto pięćdziesiąt złotych do ręki i bułkę z serem.",
+      "roles": [
+        "Amator wygrzebany z ogłoszenia na OLX",
+        "Reżyser żądający Oscara za dwie stówki stawki",
+        "Dźwiękowiec wciskający tyczkę w każdy kadr",
+        "Pani z cateringu reglamentująca parówki",
+        "Statysta grający trupa na klatce schodowej",
+        "Kierownik planu żyjący na kawie i nerwach"
+      ]
+    },
+    {
+      "id": "rat_l2_wieczor_autorski_grafomana",
+      "name": "Wieczór autorski lokalnego grafomana",
+      "vibe": "dwadzieścia krzeseł w domu kultury, z czego dwanaście zajmuje rodzina autora. przy trzecim wierszu o jesieni ktoś z tyłu zaczyna chrapać.",
+      "roles": [
+        "Poeta recytujący własny tomik jak Ewangelię",
+        "Bibliotekarka uwięziona w roli prowadzącej",
+        "Wujek klaszczący w zupełnie złych momentach",
+        "Studentka zmuszona przez wykładowcę do przyjścia",
+        "Fotograf robiący trzydzieści zdjęć pustej sali",
+        "Słuchacz czekający wyłącznie na paluszki i sok"
+      ]
+    },
+    {
+      "id": "rat_l2_teatr_awangardowy",
+      "name": "Piwniczny teatr awangardowy",
+      "vibe": "dwóch facetów w czarnych golfach przez godzinę przesypuje żwir z wiadra do wiadra. bilet kosztował dziewięćdziesiąt złotych.",
+      "roles": [
+        "Reżyser obrażony na widownię przed spektaklem",
+        "Aktor udający szum wiatru przez pół godziny",
+        "Krytyczka kiwająca głową nad pustym krzesłem",
+        "Widz dyskretnie szukający wyjścia ewakuacyjnego",
+        "Technik puszczający dym w najgorszym momencie",
+        "Snob, który po wszystkim i tak nazwie to arcydziełem"
+      ]
+    },
+    {
+      "id": "rat_l2_koncert_disco_polo_bloto",
+      "name": "Koncert disco polo w błocie",
+      "vibe": "głośniki charczą jak stary traktor, leje od szóstej rano, a trzy tysiące ludzi tańczy w gumowcach po kostki w brei.",
+      "roles": [
+        "Wokalista zapominający otwierać usta do playbacku",
+        "Ochroniarz wielkości szafy trzydrzwiowej",
+        "Dziadek w pelerynie wywijający na środku kałuży",
+        "Sprzedawca świecących rogów za cztery dychy",
+        "Ratownik wyciągający kolejnego tancerza z błota",
+        "Akustyk ratujący wzmacniacz workiem na śmieci"
+      ]
+    },
+    {
+      "id": "rat_l2_gielda_ezoteryki",
+      "name": "Targi ezoteryki i kamieni na czakry",
+      "vibe": "kadzidło gryzie w oczy tak mocno, że łzawią nawet sceptycy. obok ktoś sprzedaje zwykły otoczak z rzeki jako tarczę przed ZUS-em.",
+      "roles": [
+        "Wróżka przyjmująca wyłącznie BLIK-iem",
+        "Sprzedawca ametystów z chińskiej hurtowni",
+        "Klientka pytająca, czy kryształ naprawi jej auto",
+        "Znudzony mąż pilnujący torebki i portfela",
+        "Organizator mierzący energię sali wahadełkiem",
+        "Coach od oddechu kasujący stówę za ziewnięcie"
+      ]
+    },
+    {
+      "id": "rat_l2_konkurs_jedzenia_golonki",
+      "name": "Mistrzostwa powiatu w jedzeniu golonki",
+      "vibe": "tłuszcz kapie na mikrofon, orkiestra dęta rąbie za głośno, a karetka stoi pod sceną z włączonym silnikiem.",
+      "roles": [
+        "Faworyt z własnym termosem ciepłej wody",
+        "Konferansjer drący się do przesterowanego mikrofonu",
+        "Burmistrz wręczający puchar z taniego plastiku",
+        "Żona zawodnika wymachująca stosem serwetek",
+        "Sędzia ważący obgryzione kości z miną chirurga",
+        "Pijany wujek obstawiający wynik za pięć dych"
+      ]
+    },
+    {
+      "id": "rat_l2_konwent_anime_szkola",
+      "name": "Konwent fanów anime w liceum",
+      "vibe": "sala gimnastyczna nie widziała otwartego okna od studniówki. w kolejce do jedynej toalety stoi smok, rycerz i czterech wojowników z kartonu.",
+      "roles": [
+        "Cosplayer w zbroi uniemożliwiającej siadanie",
+        "Woźny patrolujący korytarz z pękiem kluczy",
+        "Ojciec czekający przy wyjściu i udający obcego",
+        "Juror biorący kartonowy miecz śmiertelnie poważnie",
+        "Handlarz plakatami za cenę połowy wypłaty",
+        "Organizator z krótkofalówką bez baterii"
+      ]
+    },
+    {
+      "id": "rat_l2_statek_bez_silnika",
+      "name": "Statek wycieczkowy bez silnika",
+      "vibe": "dryfujemy szesnaście godzin bez zasięgu. piana w basenie dawno padła, ale animatorzy dalej drą się przez głośnik o zumbie.",
+      "roles": [
+        "Kapitan kłamiący przez megafon, że to część programu",
+        "Mechanik walący kluczem w rurę od samego rana",
+        "Pasażer żądający zwrotu kasy za brak internetu",
+        "Animatorka tańcząca zumbę ze łzami w oczach",
+        "Barman racjonujący ostatni lód jak złoto",
+        "Emerytka fotografująca delfiny, których tu nie ma"
+      ]
+    },
+    {
+      "id": "rat_l2_all_inclusive_egipt",
+      "name": "Walka o leżaki w all inclusive",
+      "vibe": "jest 5:40 rano, a przy basenie trwa już wojna na ręczniki. alkohol w plastiku smakuje jak płyn do szyb o zapachu arbuza.",
+      "roles": [
+        "Typ rezerwujący sześć leżaków jednym klapkiem",
+        "Chłopak za barem wlewający wódkę na oko",
+        "Turysta w skarpetkach do sandałów broniący parasola",
+        "Matka krzycząca na syna z drugiego końca basenu",
+        "Manager hotelu udający, że nie rozumie po polsku",
+        "Wczasowicz wcinający frytki na czczo trzeci dzień"
+      ]
+    },
+    {
+      "id": "rat_l2_pielgrzymka_autokarowa",
+      "name": "Autokarowa pielgrzymka bez klimy",
+      "vibe": "na zewnątrz trzydzieści cztery stopnie, w środku pachnie jajkiem na twardo i maścią końską. kierowca słucha tego samego kazania czwartą godzinę.",
+      "roles": [
+        "Przewodniczka z mikrofonem wbitym prawie w usta",
+        "Ksiądz zbierający na drobne potrzeby w trasie",
+        "Emerytka wożąca całą aptekę w reklamówce",
+        "Kierowca nienawidzący pasażerów od trzystu kilometrów",
+        "Pan z ostatniego rzędu pociągający nalewkę z bidonu",
+        "Młody zmuszony przez babcię do wyjazdu za darmo"
+      ]
+    },
+    {
+      "id": "rat_l2_turnus_sanatorium",
+      "name": "Turnus w sanatorium z NFZ",
+      "vibe": "pokój wygląda jak z PRL-u, na obiad znowu buraczki, a o dwudziestej drugiej w świetlicy leci grubsza impreza niż na sylwestra.",
+      "roles": [
+        "Kuracjusz robiący awanturę o temperaturę borowiny",
+        "Pielęgniarka zamykająca korytarz na klucz o 22:00",
+        "Król parkietu tańczący przy każdym disco",
+        "Rehabilitant scrollujący TikToka i rzucający na ślepo: jeszcze trzy",
+        "Kucharka wydzielająca po jednej kosteczce masła jak w więzieniu",
+        "Gość czekający na to skierowanie cztery lata"
+      ]
+    },
+    {
+      "id": "rat_l2_oboz_przetrwania_menedzerow",
+      "name": "Obóz przetrwania dla menedżerów",
+      "vibe": "ludzie w kurtkach za dwa tysiące złotych mają rozpalić ognisko bez zapalniczki i gadać o synergii. połowa po cichu zamawia Ubera do lasu.",
+      "roles": [
+        "Coach wojskowy drący się jak na kasecie VHS",
+        "Dyrektor od strategii, który zgubił kompas",
+        "HR-ówka notująca kryzysy do ankiety satysfakcji",
+        "Programista udający skręconą kostkę od startu",
+        "Junior dźwigający sześć termosów zespołu",
+        "Prezes oburzony brakiem espresso w szałasie"
+      ]
+    },
+    {
+      "id": "rat_l2_open_space_awaria_produkcji",
+      "name": "Open space podczas awarii produkcji",
+      "vibe": "wszystko świeci na czerwono, Slack wyje jak syrena, a management właśnie wcisnął dodatkowe spotkanie o statusie, żeby zapytać, czemu jeszcze nie działa.",
+      "roles": [
+        "Senior, który wrzucił ten kod w piątek o 16:55",
+        "Scrum master pytający płonący zespół o nastroje",
+        "Product manager wmawiający klientowi nową funkcję",
+        "DevOps modlący się nad bazą bez kopii zapasowej",
+        "Stażysta siedzący cicho, żeby nikt go nie zauważył",
+        "Dyrektor żądający wykresu mimo martwych serwerów"
+      ]
+    },
+    {
+      "id": "rat_l2_wigilia_firmowa",
+      "name": "Wigilia firmowa w wynajętej sali",
+      "vibe": "śledź pływa w majonezie trzecią godzinę, szef gada o rodzinie na dzień przed cięciem premii, a dział sprzedaży okupuje mikrofon.",
+      "roles": [
+        "CEO gadający o jedności przed redukcją etatów",
+        "Pracownik pakujący krokiety w serwetki do plecaka",
+        "Księgowa po trzecim winie ujawniająca, kto ile zarabia",
+        "Gość z marketingu robiący selfie z każdym po kolei",
+        "Portier czekający z miotłą przy wyjściu",
+        "Nowy z IT niemający pojęcia, kto jest szefem, więc kiwa wszystkim"
+      ]
+    },
+    {
+      "id": "rat_l2_rozmowa_rekrutacyjna_januszex",
+      "name": "Rozmowa o pracę w januszexie",
+      "vibe": "ogłoszenie obiecywało młody zespół i owocowe czwartki. na miejscu czeka krzesło bez kółka, zleceniówka i trzy jabłka na dwanaście osób.",
+      "roles": [
+        "Właściciel pytający o plany na kolejne dziesięć lat",
+        "Kandydat kłamiący, że uwielbia pracę pod presją",
+        "Siostrzenica szefa spisująca odpowiedzi w zeszycie",
+        "Pracownik dający oczami znak, żeby stąd uciekać",
+        "Sekretarka niosąca jedną herbatę do podziału",
+        "Synek prezesa rozjeżdżający korytarz na hulajnodze"
+      ]
+    },
+    {
+      "id": "rat_l2_silownia_styczen",
+      "name": "Siłownia 2 stycznia wieczorem",
+      "vibe": "do każdej maszyny stoi kolejka jak po karpia. ktoś robi biceps w klatce do przysiadów, a w szatni śmierdzi tanim dezodorantem.",
+      "roles": [
+        "Noworoczny amator z metką na nowej koszulce",
+        "Koks wrzeszczący przy podnoszeniu dziesięciu kilo",
+        "Trener nagrywający rolki zamiast patrzeć na klienta",
+        "Typ siedzący na ławeczce pół godziny w telefonie",
+        "Recepcjonistka sprzedająca wodę za dziewięć złotych",
+        "Stary bywalec gotowy zjebać każdego za brak ręcznika"
+      ]
+    },
+    {
+      "id": "rat_l2_szatnia_b_klasa",
+      "name": "Szatnia B-klasy w przerwie meczu",
+      "vibe": "przegrywamy 0:5 na boisku pełnym kretowisk. trener już pierdolnął tacą z wodą o ścianę, a bramkarz dalej pachnie wczorajszym grillem.",
+      "roles": [
+        "Trener z czerwoną twarzą krzyczący o ambicji",
+        "Bramkarz z brzuchem broniący wyłącznie na stojąco",
+        "Napastnik zwalający pudło na kępę trawy",
+        "Działacz trzymający w bagażniku kratę piwa na pocieszenie",
+        "Kontuzjowany gracz z bandażem na złej nodze",
+        "Rezerwowy chowający papierosa za ręcznikiem"
+      ]
+    },
+    {
+      "id": "rat_l2_basen_osiedlowy",
+      "name": "Osiedlowy basen w godzinach szczytu",
+      "vibe": "chlor wyżera oczy już przy szafkach. na szybkim torze dryfuje obok siebie trzech emerytów, a ratownik liczy minuty do końca zmiany.",
+      "roles": [
+        "Ratownik wpatrzony w telefon zamiast w wodę",
+        "Pływak w czepku chlapiący jak silnik motorówki",
+        "Seniorka plotkująca na samym środku szybkiego toru",
+        "Dzieciak stojący podejrzanie cicho przy drabince",
+        "Kobieta z recepcji oceniająca klapki jak na odprawie celnej",
+        "Facet w zwykłych szortach kłócący się z regulaminem"
+      ]
+    },
+    {
+      "id": "rat_l2_gala_freak_fight",
+      "name": "Zaplecze gali freak fightów",
+      "vibe": "przed kamerą wszyscy krzyczą o honorze, choć pół godziny temu żarli makaron w tym samym korytarzu. ochrona ma już dość.",
+      "roles": [
+        "Zawodnik odgrażający się wszystkim, choć kondycję ma na minutę",
+        "Influencer odpalający live podczas rozgrzewki",
+        "Kark z ochrony udający, że ledwo ich trzyma",
+        "Cutman łatający wszystko jednym plastrem",
+        "Sponsor szukający miejsca na wlepienie logo",
+        "Sędzia modlący się, żeby nie oberwać krzesłem"
+      ]
+    },
+    {
+      "id": "rat_l2_warsztat_pana_mietka",
+      "name": "Warsztat u pana Mietka",
+      "vibe": "każda diagnoza zaczyna się od ciężkiego westchnięcia. po złożeniu silnika na szmatce zawsze zostaje garść zbędnych śrub.",
+      "roles": [
+        "Pan Mietek łatający wszystko trytytką i młotkiem",
+        "Klient modlący się, żeby padł tylko bezpiecznik",
+        "Praktykant wysłany po wiadro kompresji",
+        "Sąsiad z garażu obok dający darmowe rady",
+        "Właściciel rozwalonego Passata bez katalizatora",
+        "Kundel śpiący pod podnośnikiem mimo ostrzeżeń"
+      ]
+    },
+    {
+      "id": "rat_l2_budowa_bez_kierownika",
+      "name": "Budowa osiedla bez kierownika",
+      "vibe": "ściany uciekają od pionu cztery centymetry, ale chuj, płytkarz zgubi na kleju. po dziesiątej nikt już nie wie, gdzie leży projekt.",
+      "roles": [
+        "Majster przekładający każdą robotę na jutro",
+        "Elektryk pchający kable tam, gdzie akurat weszły",
+        "Deweloper robiący ładne zdjęcia pod reklamę",
+        "Inwestor chodzący z poziomicą i szukający numeru do prawnika",
+        "Pomocnik mieszający zaprawę na oko w wiadrze",
+        "Inspektor udający ślepotę przy krzywym suficie"
+      ]
+    },
+    {
+      "id": "rat_l2_wymiana_opon_pierwszy_snieg",
+      "name": "Wulkanizacja w pierwszy dzień śniegu",
+      "vibe": "kolejka blokuje pół ulicy, bo wszyscy przypomnieli sobie o zimówkach jednego ranka. klucz pneumatyczny wyje jak syrena nad miastem.",
+      "roles": [
+        "Wulkanizator w smarze po łokcie i z zerową cierpliwością",
+        "Kierowca wpychający się bez kolejki, bo ma bardzo pilny wyjazd",
+        "Właściciel opon z 2009 roku podobno jeszcze nowych",
+        "Zdziwiony klient wyjmujący z bagażnika same opony letnie",
+        "Handlarz wciskający chińskie opony na parkingu",
+        "Pomocnik, który właśnie zgubił śrubę od koła"
+      ]
+    },
+    {
+      "id": "rat_l2_montaz_mebli_ikea",
+      "name": "Salon po zakupie szafy w paczkach",
+      "vibe": "instrukcja ma siedemnaście stron bez jednego słowa. na dywanie leży sto śrubek, jedna deska do góry nogami i drzwi, których nic już nie uratuje.",
+      "roles": [
+        "Inżynier domowy wyrzucający instrukcję na starcie",
+        "Dziewczyna czytająca obrazki z rosnącą paniką",
+        "Szwagier z własną wkrętarką bez naładowanej baterii",
+        "Kot siedzący dokładnie w kartonie z kołkami",
+        "Kumpel mówiący: te trzy śrubki to pewnie zapasowe",
+        "Dzieciak chowający do buzi ostatni drewniany kołek"
+      ]
+    },
+    {
+      "id": "rat_l2_bunkier_foliarza",
+      "name": "Bunkier sąsiada foliarza",
+      "vibe": "dwie tony kaszy, radio na korbkę i ściany obklejone folią przed nadajnikami. z piwnicy niesie lekką paranoją i stęchlizną.",
+      "roles": [
+        "Gospodarz w czapce z folii aluminiowej",
+        "Szwagier zaproszony na herbatę i uwięziony do odwołania",
+        "Technik od licznika po wejściu w złe drzwi",
+        "Sąsiadka szukająca wyłącznie słoika ogórków",
+        "Paranoik układający konserwy pod datę 2041",
+        "Teoretyk z forum bez własnej latarki"
+      ]
+    },
+    {
+      "id": "rat_l2_zabka_po_apokalipsie",
+      "name": "Ostatnia Żabka po końcu świata",
+      "vibe": "za oknem dymi horyzont i zamilkły syreny, ale terminal dalej próbuje połączyć się z siecią, a przed kasą ktoś szuka aplikacji.",
+      "roles": [
+        "Kasjer w zielonym polarze pytający o hot doga",
+        "Łowca żappsów mimo braku prądu w mieście",
+        "Saper z plecakiem wypchanym zupkami chińskimi",
+        "Klient kłócący się o cenę z półki przy pustej ulicy",
+        "Typ pilnujący całego wózka papieru toaletowego jak życia",
+        "Pijany sąsiad nieświadomy końca świata"
+      ]
+    },
+    {
+      "id": "rat_l2_dzialka_rod_blackout",
+      "name": "Działka ROD podczas blackoutu",
+      "vibe": "w całym mieście padł prąd, ale w altance pali się świeczka z cmentarza i grzeje kuchenka na butlę. kiszonki uratują pół powiatu.",
+      "roles": [
+        "Prezes ROD sprawdzający, kto kopci z pieca",
+        "Dziadek pilnujący agregatu jak relikwii",
+        "Sąsiad płacący połową słoika smalcu",
+        "Wnuk panikujący przez pięć procent baterii",
+        "Babcia rozdająca latarki z zapasów z 1998 roku",
+        "Facet w folii malarskiej zbierający resztki chrustu"
+      ]
+    },
+    {
+      "id": "rat_l2_schron_blok_prl",
+      "name": "Zalany schron pod blokiem z PRL",
+      "vibe": "z sufitu kapie, jedna żarówka wisi na gołym kablu, a lokatorzy dalej kłócą się głównie o mycie klatki schodowej.",
+      "roles": [
+        "Dozorca z pękiem zardzewiałych kluczy od wszystkiego",
+        "Pani z parteru robiąca listę nieobecnych sąsiadów",
+        "Zbieracz targający stare opony z piwnicy do środka",
+        "Informatyk łapiący zasięg na jednej nodze przy rurze",
+        "Wujek z termosem żurku i planem naprawy rządu",
+        "Biegacz w krótkich spodenkach twierdzący, że to tylko deszcz"
+      ]
+    }
+  ],
+  "interrogationQuestions": [
+    "Czym tu wali najsilniej, jak tylko zamkną się drzwi?",
+    "Jaki dźwięk potrafi tu człowieka najszybciej doprowadzić do szału?",
+    "Czego pod żadnym pozorem nie wolno tu dotykać gołą ręką?",
+    "Co tu lepi się do butów i lepiej nie zgadywać, co to jest?",
+    "Gdybyś miał tu zjeść coś z podłogi za tysiąc złotych, co by to było?",
+    "Po czym od razu poznasz na klatce schodowej, że ktoś właśnie stąd wrócił?",
+    "Na co tu lepiej patrzeć tylko kątem oka?",
+    "Co tu zawsze wygląda na brudne nawet minutę po sprzątaniu?",
+    "Czego tu lepiej nigdy nie sprawdzać w ostrym świetle latarki?",
+    "Co byś tu natychmiast wyrzucił przez okno albo w krzaki?",
+    "Jaka rzecz stąd już dawno powinna zostać spalona dla dobra ludzkości?",
+    "Co tu zawsze wygląda, jakby miało zaraz pierdolnąć?",
+    "Jaki detal wygląda tu tak, jakby przeżył już trzy zmiany właściciela?",
+    "Po jakim dźwięku wiesz od razu, że zaraz zacznie się tu grubsza akcja?",
+    "Od jakiej pamiątki stąd dostałbyś najszybciej wysypki?",
+    "Ile godności da się stąd wynieść, kiedy już wszystko się skończy?",
+    "Za co tu najszybciej można dostać po łbie od stałych bywalców?",
+    "Jaką najbardziej żenującą rzecz można tu odpierdolić przy wszystkich?",
+    "Czego tu absolutnie nie wolno powiedzieć na głos, bo zrobi się syf?",
+    "Jaki obciach będzie się tu za tobą ciągnął przez następny rok?",
+    "Kto tu pierwszy dostaje po ryju, kiedy nerwy puszczają?",
+    "Za jakie głupie pytanie wyrzucą cię stąd bez dyskusji?",
+    "Co musisz tu zrobić, żeby ludzie omijali cię później szerokim łukiem?",
+    "Po jakiej wtopie nie miałbyś tu już po co wracać?",
+    "Jakiej rzeczy nigdy nie chciałbyś tu usłyszeć na swój temat?",
+    "Co tu musi się wydarzyć, żeby ktoś wezwał policję?",
+    "Za jaki błąd człowiek nie wypłaci się tu do emerytury?",
+    "Kiedy dokładnie wiesz, że przestało być śmiesznie i trzeba spierdalać?",
+    "Jak zareagowałby tłum, gdybyś tu nagle parsknął śmiechem?",
+    "Jaką karę dostaniesz tu za kompletne olanie zasad?",
+    "Ile kielonów trzeba tu strzelić, żeby przestało cię wszystko wkurwiać?",
+    "Jaką rzecz trzeba tu mieć w kieszeni, żeby nie zwariować na trzeźwo?",
+    "Co byś stąd zajebał, gdyby przez minutę nikt nie patrzył?",
+    "Po ilu minutach tutaj masz ochotę zostawić wszystko i iść do domu?",
+    "Co trzeba tu ze sobą przynieść, żeby przeżyć pierwsze dziesięć minut?",
+    "O której godzinie robi się tu największy cyrk?",
+    "Który moment tygodnia omijałbyś tu szerokim łukiem?",
+    "Przy czym tu najszybciej idzie usnąć na stojąco z nudów?",
+    "Jaką wymówkę wymyśliłbyś od razu, żeby zniknąć po pięciu minutach?",
+    "Co byś zrobił, gdyby zamknęli cię tu samego na całą dobę?",
+    "W którym kącie dałoby się tu jeszcze w miarę bezpiecznie zdrzemnąć?",
+    "Jaki pech życiowy najczęściej przywiewa tu ludzi?",
+    "Co tu zawsze kończy się w momencie, gdy jest najbardziej potrzebne?",
+    "Kiedy tu wpaść, żeby załatwić swoje i nie osiwieć?",
+    "Co tu w pierwszych trzech minutach mówi ci, że trzeba było zostać w łóżku?",
+    "Kto tu naprawdę pociąga za sznurki, kiedy wszyscy udają ważnych?",
+    "Kogo tu wszyscy nienawidzą, choć nikt nie mówi tego wprost?",
+    "Komu tu najlepiej wsunąć stówę w kieszeń, żeby mieć święty spokój?",
+    "Kto tu zawsze zgarnia całą śmietankę, mimo że gówno robi?",
+    "Komu tu trzeba najwięcej kłamać, żeby uniknąć problemów?",
+    "Kto tu jest największym frajerem w całym towarzystwie?",
+    "Kto tu najbardziej się puszy, a pierwszy by uciekł, jakby coś walnęło?",
+    "Po czym tu najlepiej poznać nowego, który zaraz coś spierdoli?",
+    "Kto tu pierwszy zaczyna drzeć ryja, kiedy coś nie działa?",
+    "Komu tu za nic w świecie nie powierzyłbyś swoich pieniędzy?",
+    "Kto tu wygląda, jakby przyszedł prosto z kłótni u teściowej?",
+    "Jaki typ człowieka przyłazi tu dopiero, jak już naprawdę nie ma wyboru?",
+    "Na kogo tu najwygodniej zwalić winę, jak wszystko się posypie?",
+    "Jaki czyścioszek wymiękłby tu już na progu?",
+    "Kogo tu najbardziej wkurwia widok uśmiechniętej twarzy?",
+    "Kto tu zna najwięcej cudzych brudów?",
+    "Ile musiałbyś dostać do ręki, żeby spędzić tu cały weekend?",
+    "Na czym tu najłatwiej przekręcić człowieka na kasę?",
+    "Co tu kosztuje zdecydowanie za dużo jak na taki syf?",
+    "Za co tu dopłacasz, chociaż w ogóle tego nie chcesz?",
+    "Co tu jest warte najmniej, a wszyscy traktują to jak złoto?",
+    "Za jaką akcję nikt ci tu potem nie uwierzy, jeśli jej nie nagrasz?",
+    "Co lepiej spakować tu z domu, żeby nie przepłacić albo się nie otruć?",
+    "Jaki najbardziej bezczelny przekręt uchodzi tu ludziom na sucho?",
+    "Co stąd najlepiej sprzedałoby się na czarnym rynku?",
+    "Za co dokładnie wystawiliby ci tu rachunek, gdyby liczyli każdy stracony nerw?",
+    "Gdzie tu najbardziej widać, że ktoś ciął koszty po całości?",
+    "Który sprzęt rozpadnie się tu pierwszy, jak wpadnie za dużo ludzi?",
+    "Za jaką darmową rzecz ludzie tu prawie się pozabijają?",
+    "Kogo tu trzeba znać, żeby załatwić wszystko od ręki?",
+    "Co by się tu odjebało, gdyby wszyscy nagle musieli mówić samą prawdę?",
+    "Kto pierwszy zacząłby tu płakać podczas pożaru?",
+    "Co byś tu zrobił w pierwszej sekundzie, gdyby wparowała kontrola?",
+    "Jakie szczere hasło powinno wisieć tu na wielkim banerze?",
+    "Gdyby kręcili tu horror, co załatwiłoby bohaterów jako pierwsze?",
+    "Jaką zasadę złamałbyś tu od razu, gdyby nikt nie patrzył?",
+    "Co byś tu przyniósł, gdybyś chciał celowo zepsuć wszystkim dzień?",
+    "Co by się tu stało, gdyby z głośników nagle poszło ostre techno?",
+    "Co złapałbyś tu pod ręką, gdyby trzeba było się bronić?",
+    "Gdybyś miał tu ukryć coś nielegalnego, gdzie byś to wcisnął?",
+    "Co musiałoby spaść z nieba, żeby tutejsi nawet nie podnieśli głowy?",
+    "Co krzyknąłbyś na środku, żeby wywołać największą panikę?",
+    "Gdzie byś się tu schował przed bardzo wkurwionym człowiekiem?",
+    "Gdyby to miejsce było piosenką, co wyłoby w refrenie?",
+    "Co tu wygląda jak pułapka zaprojektowana przez psychopatę?",
+    "W czym tu absolutnie nie powinno się przychodzić, chyba że lubisz cierpieć?",
+    "Jak zareagowałaby twoja babcia, gdybyś ją tu zabrał bez uprzedzenia?",
+    "Czego tu za Chiny nie wypuścisz z ręki, póki nie wyjdziesz?",
+    "Z kim z rodziny najbardziej nie chcesz się tu przypadkiem spotkać?",
+    "Co sprawdzasz tu jako pierwsze zaraz po przyjściu?",
+    "Co robisz natychmiast po powrocie stąd do domu?",
+    "Czego tu absolutnie nie robić z przyzwyczajenia, bo wszyscy się na ciebie gapią?",
+    "Czym tu ludzie zabijają czas, jak wszystko znów stoi w miejscu?",
+    "Gdzie uciekasz wzrokiem, kiedy widzisz, co się tu właśnie odpierdala?",
+    "Jakie kłamstwo ludzie tu najczęściej sprzedają jeszcze przed wejściem?",
+    "Po co tu ludzie przychodzą, mimo że dobrze wiedzą, jak to się skończy?",
+    "Co tu zawsze psuje się na złość w najgorszym możliwym momencie?",
+    "O co musiałbyś tu w ostateczności poprosić zupełnie obcą osobę?",
+    "Czego nie zostawiłbyś tu bez opieki choćby na sekundę?",
+    "Jaka przekąska stąd to pewny bilet na nocną przygodę w kiblu?",
+    "W którym miejscu jest tu zawsze najgorszy ścisk?",
+    "Co byś tu zmienił jako pierwsze, żeby przestało wyglądać jak mem?",
+    "Co trzeba sobie w głowie powtarzać, żeby tu kogoś nie rozszarpać?",
+    "Po czym poznajesz, że ktoś tu właśnie przegrał cały dzień?",
+    "Jakie zdanie rzucasz kumplom na wyjściu, jak już masz wszystkiego dość?",
+    "Kto projektował to miejsce i czemu chyba nigdy w nim nie był?",
+    "Jaką radę dałbyś naiwniakowi, który przychodzi tu pierwszy raz?",
+    "Które nawyki tutejszych stałych bywalców najbardziej działają ci na nerwy?",
+    "Co tu jest najtrudniej wytłumaczyć komuś, kto nigdy tu nie był?",
+    "Kogo z obecnych tu graczy nie powinno się nigdy wpuszczać w takie miejsce?"
+  ]
+}

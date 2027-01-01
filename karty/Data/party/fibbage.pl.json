@@ -1,0 +1,2041 @@
+{
+  "questions": [
+    {
+      "id": "fib_pl_01_czolg_t34_pruszkow",
+      "category": "kryminal",
+      "prompt": "W 2004 roku z łąki na Mazurach ktoś zajumał 30-tonowy czołg T-34. Policja w końcu znalazła maszynę bez wieżyczki i lufy ____.",
+      "answer": "w skupie złomu",
+      "alternateAnswers": [
+        "na złomie",
+        "na skupie zlomu"
+      ],
+      "decoys": [
+        "w prywatnym sadzie",
+        "za domem sołtysa",
+        "w garażu u szwagra"
+      ],
+      "factNote": "Czołg zniknął spod Szczuczyna koło Pisza i wylądował w Pruszkowie, gdzie złodzieje zaczęli go ciąć na złom za niewiele ponad 6 tysięcy złotych."
+    },
+    {
+      "id": "fib_pl_02_most_15_tirow",
+      "category": "kryminal",
+      "prompt": "W 2004 roku w Gdańsku złodzieje wynieśli z chronionego placu cały 360-tonowy most wart ponad 1,8 mln zł. Do wywózki na złom potrzebowali aż ____.",
+      "answer": "15 tirów",
+      "alternateAnswers": [
+        "15 tirow",
+        "piętnastu tirów"
+      ],
+      "decoys": [
+        "8 tirów",
+        "27 tirów",
+        "40 tirów"
+      ],
+      "factNote": "Całą konstrukcję pocięli w gdańskim porcie na metrowe kawałki i opchnęli za około 80 tysięcy złotych, bo szef pilnującej spółki miał długi."
+    },
+    {
+      "id": "fib_pl_03_most_bogatynia",
+      "category": "kryminal",
+      "prompt": "Dwóch geniuszy spod Bogatyni pocięło palnikami 5-tonowy most i wywoziło go po kawałku na złom. Wpadli na ostatnim kursie, bo ____.",
+      "answer": "zepsuła im się ciężarówka",
+      "alternateAnswers": [
+        "padła im ciężarówka",
+        "zepsulo im sie auto"
+      ],
+      "decoys": [
+        "skończył im się gaz",
+        "zabrakło gotówki na paliwo",
+        "utknęli na przejeździe"
+      ],
+      "factNote": "W lutym 2012 roku rozkręcili most na terenie kopalni, ale padnięty samochód na poboczu zwrócił uwagę ochrony i cała logistyka poszła się jebać."
+    },
+    {
+      "id": "fib_pl_04_szyny_wlasny_skup",
+      "category": "kryminal",
+      "prompt": "Dziewięciu typów z Lubuskiego ukradło prawie 2 kilometry szyn kolejowych za milion złotych. Żeby opchnąć towar bez przypału, najpierw założyli ____.",
+      "answer": "własny skup złomu",
+      "alternateAnswers": [
+        "wlasny skup zlomu",
+        "swój skup złomu"
+      ],
+      "decoys": [
+        "fikcyjną spółkę drogową",
+        "stowarzyszenie miłośników kolei",
+        "małą hutę aluminium"
+      ],
+      "factNote": "Biznes kręcił się elegancko, dopóki policjanci z Międzyrzecza nie przyłapali ich na torach z dostawczakiem pełnym palników i pociętej stali."
+    },
+    {
+      "id": "fib_pl_05_tramwaj_linia_33",
+      "category": "kolej",
+      "prompt": "W październiku 2022 roku 25-latek włamał się do zajezdni w Katowicach, ukradł tramwaj za 7 mln zł i woził nieświadomych ludzi jako nieistniejąca ____.",
+      "answer": "linia 33",
+      "alternateAnswers": [
+        "33",
+        "linia nr 33"
+      ],
+      "decoys": [
+        "linia 99",
+        "linia 47",
+        "linia 13"
+      ],
+      "factNote": "Trzeźwy syn motorniczego stawał grzecznie na przystankach w stronę Chorzowa, dopóki inny motorniczy nie zgłosił dziwnego numeru i zajezdnia nie odcięła prądu."
+    },
+    {
+      "id": "fib_pl_06_falszywy_konsul",
+      "category": "przekret",
+      "prompt": "W 1969 roku recydywista Czesław Śliwa wynajął apartament we wrocławskim hotelu Monopol, zrobił sobie pieczątki i przez prawie trzy miesiące udawał konsula ____.",
+      "answer": "Austrii",
+      "alternateAnswers": [
+        "austriackiego",
+        "Republiki Austrii"
+      ],
+      "decoys": [
+        "Szwecji",
+        "Szwajcarii",
+        "Holandii"
+      ],
+      "factNote": "Zatrudnił nawet na fikcyjne etaty taksówkarza i fryzjerkę, którzy sami mu pożyczali kasę; wpadł, jak hotel zapytał prawdziwą ambasadę, kiedy w końcu dostanie przelew."
+    },
+    {
+      "id": "fib_pl_07_najmrodzki_ucieczki",
+      "category": "kryminal",
+      "prompt": "Zdzisław Najmrodzki zrobił z peerelowskiej milicji kompletnych idiotów. Z konwojów, sądów i aresztów zwiał im rekordowe ____.",
+      "answer": "29 razy",
+      "alternateAnswers": [
+        "dwadzieścia dziewięć razy"
+      ],
+      "decoys": [
+        "14 razy",
+        "37 razy",
+        "19 razy"
+      ],
+      "factNote": "Skakał z pędzącego pociągu, piłował kraty w gliwickim sądzie, a we wrześniu 1989 roku uciekł ze spacerniaka podkopem, który pomogła mu zrobić rodzina."
+    },
+    {
+      "id": "fib_pl_08_art_b_oscylator",
+      "category": "przekret",
+      "prompt": "Były stroiciel fortepianów i lekarz wymyślili w 1989 roku sposób, jak zgarniać odsetki od tej samej kasy w kilku bankach naraz, czyli słynny ____.",
+      "answer": "oscylator",
+      "alternateAnswers": [
+        "oscylator ekonomiczny"
+      ],
+      "decoys": [
+        "akcelerator bankowy",
+        "multiplikator czekowy",
+        "wir finansowy"
+      ],
+      "factNote": "Przelewy szły wtedy pocztą, więc Bagsik i Gąsiorowski kręcili czekami w spółce Art-B na biliony starych złotych, zanim w 1991 roku prysnęli do Izraela."
+    },
+    {
+      "id": "fib_pl_09_schnapsgate_spirytus",
+      "category": "przekret",
+      "prompt": "Na przełomie 1989 i 1990 roku przez dziurawe przepisy wjechało do Polski praktycznie bez kontroli około ____ czystego spirytusu.",
+      "answer": "31 mln litrów",
+      "alternateAnswers": [
+        "31 milionów litrów",
+        "31 mln litrow"
+      ],
+      "decoys": [
+        "8 mln litrów",
+        "74 mln litrów",
+        "14 mln litrów"
+      ],
+      "factNote": "Ta afera, zwana Schnapsgate, kosztowała budżet według NIK ponad 2 biliony starych złotych."
+    },
+    {
+      "id": "fib_pl_10_afera_zelatynowa",
+      "category": "przekret",
+      "prompt": "W 1998 roku w Polsce wybuchła wielka afera, bo jeden biznesmen tak skutecznie lobbował w rządzie, że zmonopolizował cały krajowy rynek ____.",
+      "answer": "żelatyny",
+      "alternateAnswers": [
+        "zelatyny",
+        "żelatyny wieprzowej"
+      ],
+      "decoys": [
+        "drożdży",
+        "margaryny",
+        "słodu"
+      ],
+      "factNote": "Kazimierz Grabek, zwany królem żelatyny, załatwił sobie nawet zakaz importu z zagranicy, zanim sprawę opisała prasa i rząd wycofał rozporządzenia."
+    },
+    {
+      "id": "fib_pl_11_afera_solna",
+      "category": "przekret",
+      "prompt": "W 2012 roku dziennikarze ujawnili, że polskie masarnie i piekarnie latami sypały do żarcia odpad przemysłowy sprzedawany jako spożywczy, czyli ____.",
+      "answer": "sól drogową",
+      "alternateAnswers": [
+        "sol drogowa",
+        "sól wypadową"
+      ],
+      "decoys": [
+        "sodę techniczną",
+        "kredę budowlaną",
+        "chlorek wapnia"
+      ],
+      "factNote": "Główny wątek o narażeniu zdrowia prokuratura umorzyła po opiniach biegłych, więc aferę o sypanie syfu do wędlin zamknęły głównie grzywny i kary skarbowe."
+    },
+    {
+      "id": "fib_pl_12_afera_rywina",
+      "category": "przekret",
+      "prompt": "Cała Polska poznała w 2002 roku siłę drobnych poprawek w Sejmie, kiedy z projektu ustawy medialnej po cichu wykreślono dwa słowa: ____.",
+      "answer": "lub czasopisma",
+      "alternateAnswers": [
+        "czasopisma"
+      ],
+      "decoys": [
+        "lub radia",
+        "i wydawców",
+        "albo tygodniki"
+      ],
+      "factNote": "Lew Rywin zażądał od Agory 17,5 mln dolarów łapówki za przywrócenie tej frazy i tak odpaliła się pierwsza w Polsce sejmowa komisja śledcza."
+    },
+    {
+      "id": "fib_pl_13_amber_gold_olt",
+      "category": "przekret",
+      "prompt": "Marcin Plichta naciągnął w Amber Gold prawie 19 tysięcy ludzi na jakieś 851 mln zł, a z tej kasy rozkręcił na chwilę linie lotnicze ____.",
+      "answer": "OLT Express",
+      "alternateAnswers": [
+        "olt express",
+        "OLT"
+      ],
+      "decoys": [
+        "Baltic Jet",
+        "Amber Air",
+        "Gdańsk Wings"
+      ],
+      "factNote": "Piramida wpompowała w te linie dziesiątki milionów i w lipcu 2012 roku wszystko jebło z hukiem."
+    },
+    {
+      "id": "fib_pl_14_bratko_kolekcjonerskie",
+      "category": "przekret",
+      "prompt": "Łódzki biznesmen Dawid Bratko omijał w 2010 roku ustawę antynarkotykową, opychając dopalacze w 127 sklepach jako ____.",
+      "answer": "produkty kolekcjonerskie",
+      "alternateAnswers": [
+        "towary kolekcjonerskie"
+      ],
+      "decoys": [
+        "odświeżacze do obuwia",
+        "solne wkłady zapachowe",
+        "dodatki do prania"
+      ],
+      "factNote": "Na opakowaniach pisał bezczelnie, że towar nie nadaje się do spożycia przez ludzi, a po plombowaniu sklepów przez sanepid sam zrywał plomby przed kamerami."
+    },
+    {
+      "id": "fib_pl_15_arbeit_macht_frei",
+      "category": "kryminal",
+      "prompt": "W grudniu 2009 roku złodzieje ukradli napis znad bramy Auschwitz na zlecenie szwedzkiego neonazisty. Żeby łatwiej go wywieźć, pocięli metal na ____.",
+      "answer": "trzy części",
+      "alternateAnswers": [
+        "trzy czesci",
+        "3 części"
+      ],
+      "decoys": [
+        "dwie części",
+        "pięć części",
+        "drobne pręty"
+      ],
+      "factNote": "Rozcięli osobno każde słowo i ukryli w lesie pod Toruniem; policja namierzyła całość po niecałych 70 godzinach, a nad bramą wisi dziś kopia."
+    },
+    {
+      "id": "fib_pl_16_prl_zwis_meski",
+      "category": "prl",
+      "prompt": "Peerelowska nowomowa w cennikach i dokumentach handlowych przerobiła zwykły krawat na ____.",
+      "answer": "zwis męski ozdobny",
+      "alternateAnswers": [
+        "zwis meski ozdobny"
+      ],
+      "decoys": [
+        "pasek kołnierzowy reprezentacyjny",
+        "szal szyjny roboczy",
+        "podwiąz szyjny wizytowy"
+      ],
+      "factNote": "Nikt w sklepie tak normalnie nie mówił, ale urzędowe przemianowanie produktu pozwalało w PRL-u bezczelnie podnosić ceny jako niby nowy towar."
+    },
+    {
+      "id": "fib_pl_17_prl_dzien_bez_miesa",
+      "category": "prl",
+      "prompt": "W 1959 roku władze PRL zarządziły urzędowy dzień bez mięsa, ale celowo nie wybrano piątku, żeby nie kojarzył się z postem. Wypadło na ____.",
+      "answer": "poniedziałek",
+      "alternateAnswers": [
+        "poniedzialek"
+      ],
+      "decoys": [
+        "wtorek",
+        "czwartek",
+        "sobotę"
+      ],
+      "factNote": "Minister handlu wewnętrznego uznał, że po niedzielnym obiedzie ludzie łatwiej przełkną pusty talerz, choć słonina i salceson nadal były legalne."
+    },
+    {
+      "id": "fib_pl_18_prl_groszki_bimber",
+      "category": "prl",
+      "prompt": "Gdy w latach 80. cukier dawali wyłącznie na kartki, zaradni polscy bimbrownicy wykupywali w sklepach kolorowe cukierki ____ i rozpuszczali je w garach.",
+      "answer": "Groszki",
+      "alternateAnswers": [
+        "groszki"
+      ],
+      "decoys": [
+        "Raczki",
+        "Kukułki",
+        "Irysy"
+      ],
+      "factNote": "Nikt tego twardego gówna nie chciał jeść na trzeźwo, ale po wrzuceniu do wrzątku świetnie napędzało narodową produkcję samogonu."
+    },
+    {
+      "id": "fib_pl_19_prl_alkohol_13",
+      "category": "prl",
+      "prompt": "W 1982 roku władze PRL postanowiły zwalczyć pijaństwo genialnym dekretem: mocniejszy alkohol można było kupować w sklepie dopiero od ____.",
+      "answer": "13:00",
+      "alternateAnswers": [
+        "trzynastej",
+        "13"
+      ],
+      "decoys": [
+        "10:00",
+        "15:00",
+        "16:00"
+      ],
+      "factNote": "Liczbę monopolowych ścięto z 46 do 19 tysięcy, więc pod sklepami przed pierwszą po południu stały wściekłe kolejki z zegarkami w ręku."
+    },
+    {
+      "id": "fib_pl_20_prl_maluch_bak",
+      "category": "prl",
+      "prompt": "Gdy po latach czekania na talon odbierałeś wymarzonego Fiata 126p z Polmozbytu, nowe auto wydawano z reguły z prawie ____.",
+      "answer": "pustym bakiem",
+      "alternateAnswers": [
+        "pustym zbiornikiem"
+      ],
+      "decoys": [
+        "krzywą felgą",
+        "urwaną klamką",
+        "brakiem lusterek"
+      ],
+      "factNote": "W zbiorniku chlupało czasem parę kropel benzyny, więc szczęśliwi właściciele musieli wypychać świeżutki samochód za bramę salonu."
+    },
+    {
+      "id": "fib_pl_21_prl_buty_relaks",
+      "category": "prl",
+      "prompt": "Toporne, śliskie zimówki Relaks z PRL-u reklamowano bajką, że wzorowano je na butach ____.",
+      "answer": "Neila Armstronga",
+      "alternateAnswers": [
+        "astronautów Apollo",
+        "Armstronga"
+      ],
+      "decoys": [
+        "Jurija Gagarina",
+        "szwedzkich narciarzy",
+        "ratowników alpejskich"
+      ],
+      "factNote": "Stopa pociła się w nich jak w worku foliowym, a na lodzie można było wywinąć orła w sekundę. Mimo to dziś osiągają chore ceny na aukcjach retro."
+    },
+    {
+      "id": "fib_pl_22_prl_swidnik_tv",
+      "category": "prl",
+      "prompt": "W lutym 1982 roku mieszkańcy Świdnika codziennie o 19:30 wychodzili na masowe spacery podczas Dziennika Telewizyjnego, a w oknach wystawiali przodem do szyby ____.",
+      "answer": "telewizory",
+      "alternateAnswers": [
+        "odbiorniki telewizyjne",
+        "telewizor"
+      ],
+      "decoys": [
+        "puste garnki",
+        "stare żelazka",
+        "budziki"
+      ],
+      "factNote": "Władza wkurzyła się na ten happening tak bardzo, że wyłączała latarnie uliczne i przesunęła w mieście godzinę milicyjną na 19:00."
+    },
+    {
+      "id": "fib_pl_23_prl_saturator",
+      "category": "prl",
+      "prompt": "Uliczną wodę sodową z wózka w PRL-u lali do wspólnej szklanki, płukanej krótkim sikiem zimnej wody. Wdzięczny naród ochrzcił ją ____.",
+      "answer": "gruźliczanką",
+      "alternateAnswers": [
+        "gruzliczanka",
+        "gruźliczanka"
+      ],
+      "decoys": [
+        "tyfusówką",
+        "anginówką",
+        "szkorbutówką"
+      ],
+      "factNote": "Myjka w saturatorze rzadko sięgała brzegów grubego szkła, ale w upały ludzie i tak ustawiali się po ten napój za złotówkę w długich kolejkach."
+    },
+    {
+      "id": "fib_pl_24_prl_cenzura_szwecja",
+      "category": "prl",
+      "prompt": "Krakowski cenzor Tomasz Strzyżewski podczas nocnych dyżurów ręcznie przepisywał tajne instrukcje GUKPPiW, a w 1977 roku wywiózł Czarną księgę cenzury do ____.",
+      "answer": "Szwecji",
+      "alternateAnswers": [
+        "Szwecja"
+      ],
+      "decoys": [
+        "Kanady",
+        "Szwajcarii",
+        "Austrii"
+      ],
+      "factNote": "Wyjechał jak zwykły turysta. Po publikacji na emigracji wyszły między innymi zakazy pisania o katastrofach ekologicznych i wybranych pisarzach."
+    },
+    {
+      "id": "fib_pl_25_prl_urban_wyzywi",
+      "category": "prl",
+      "prompt": "Kiedy po wprowadzeniu stanu wojennego USA dowaliły PRL-owi sankcje gospodarcze, rzecznik rządu Jerzy Urban rzucił bezczelne hasło, że ____.",
+      "answer": "rząd się sam wyżywi",
+      "alternateAnswers": [
+        "rzad sie sam wyzywi"
+      ],
+      "decoys": [
+        "partia ma własne magazyny",
+        "komitet przejdzie na chleb",
+        "naród nie zje hamburgerów"
+      ],
+      "factNote": "Powiedział to, gdy półki w sklepach świeciły pustkami."
+    },
+    {
+      "id": "fib_pl_26_prl_afera_miesna",
+      "category": "przekret",
+      "prompt": "W 1965 roku dyrektor Stanisław Wawrzecki został jako jedyny w historii PRL skazany na karę śmierci za przestępstwo gospodarcze, dokładnie za przekręty w ____.",
+      "answer": "handlu mięsem",
+      "alternateAnswers": [
+        "aferze mięsnej",
+        "handlu miesem"
+      ],
+      "decoys": [
+        "skupie zboża",
+        "sprzedaży węgla",
+        "produkcji obuwia"
+      ],
+      "factNote": "Zrobili pokazówkę w trybie doraźnym, bez prawa apelacji, żeby uspokoić wkurzonych ludzi. Sąd Najwyższy uchylił wyrok dopiero w 2004 roku."
+    },
+    {
+      "id": "fib_pl_27_krakow_lagun",
+      "category": "polska",
+      "prompt": "W kwietniu 2021 roku przerażona krakowianka wezwała inspektorów KTOZ do tajemniczego „laguna” na drzewie, przez którego ludzie bali się otwierać okna. Okazało się, że potwór to ____.",
+      "answer": "croissant",
+      "alternateAnswers": [
+        "francuski rogalik",
+        "rogalik"
+      ],
+      "decoys": [
+        "zdechły gołąb",
+        "mokra rękawiczka",
+        "kawałek gąbki"
+      ],
+      "factNote": "Rogalik prawdopodobnie wypadł z okna jako karma dla ptaków, a o polskim „lagunie” pisały potem BBC i CNN; na Twitterze zareagował nawet Stephen King."
+    },
+    {
+      "id": "fib_pl_28_czechy_kapliczka",
+      "category": "polska",
+      "prompt": "Podczas pandemii w 2020 roku polscy żołnierze przypadkiem rozbili posterunek 30 metrów za czeską granicą i przez kilka dni odganiali lokalsów od ____.",
+      "answer": "kapliczki",
+      "alternateAnswers": [
+        "zabytkowej kapliczki"
+      ],
+      "decoys": [
+        "gospody",
+        "wiejskiej piekarni",
+        "przystanku autobusowego"
+      ],
+      "factNote": "Komiczna miniinwazja zdarzyła się przy wsi Pielgrzymów nad strumieniem Troja, a po interwencji czeskiego MSZ nasi grzecznie cofnęli się za mostek."
+    },
+    {
+      "id": "fib_pl_29_swiebodzin_anteny",
+      "category": "polska",
+      "prompt": "W kwietniu 2018 roku ujęcia z drona zdradziły, że w pozłacanej koronie gigantycznego Chrystusa w Świebodzinie ktoś po cichu zamontował ____.",
+      "answer": "anteny internetowe",
+      "alternateAnswers": [
+        "nadajniki internetu",
+        "anteny wifi"
+      ],
+      "decoys": [
+        "czujniki smogu",
+        "kamery drogowe",
+        "syrenę alarmową"
+      ],
+      "factNote": "Proboszcz wymienił darmowe miejsce na wysokości za internet i monitoring dla parafii; po medialnym dymie biskup kazał cały sprzęt zdemontować."
+    },
+    {
+      "id": "fib_pl_30_san_escobar",
+      "category": "polska",
+      "prompt": "W styczniu 2017 roku szef MSZ Witold Waszczykowski pochwalił się po wizycie w ONZ, że rozmawiał z dyplomatami nieistniejącego kraju ____.",
+      "answer": "San Escobar",
+      "alternateAnswers": [
+        "san escobar"
+      ],
+      "decoys": [
+        "Santa Maria",
+        "Costa Verde",
+        "San Pedro"
+      ],
+      "factNote": "Minister pomylił państwo Saint Kitts i Nevis ze skojarzeniem z serialem Narcos, a internet w dobę wymyślił temu krajowi flagę, mapę i własne MSZ."
+    },
+    {
+      "id": "fib_pl_31_pppp_16_mandatow",
+      "category": "polska",
+      "prompt": "W 1991 roku w wyborach do Sejmu nie było jeszcze progu wyborczego, więc Polska Partia Przyjaciół Piwa Janusza Rewińskiego zgarnęła aż ____.",
+      "answer": "16 mandatów",
+      "alternateAnswers": [
+        "szesnaście mandatów",
+        "16 mandatow"
+      ],
+      "decoys": [
+        "7 mandatów",
+        "28 mandatów",
+        "40 mandatów"
+      ],
+      "factNote": "Klub szybko pękł na frakcję Duże Piwo oraz Małe Piwo, do którego należał młody Krzysztof Ibisz."
+    },
+    {
+      "id": "fib_pl_32_tyminski_teczka",
+      "category": "polska",
+      "prompt": "W 1990 roku nikomu wcześniej nieznany biznesmen z Peru wszedł do drugiej tury wyborów prezydenckich w Polsce, machając przed Lechem Wałęsą tajemniczą ____.",
+      "answer": "czarną teczką",
+      "alternateAnswers": [
+        "czarna teczka"
+      ],
+      "decoys": [
+        "żółtą kopertą",
+        "stalową kasetką",
+        "skórzaną walizką"
+      ],
+      "factNote": "Stanisław Tymiński wyprzedził w pierwszej turze Tadeusza Mazowieckiego, ale nigdy w pełni nie ujawnił, jakie papiery rzekomo woził w środku."
+    },
+    {
+      "id": "fib_pl_33_siwiec_ziemia",
+      "category": "polska",
+      "prompt": "We wrześniu 1997 roku szef BBN Marek Siwiec wysiadł z helikoptera pod Kaliszem, zrobił znak krzyża i podpuszczony przez prezydenta Kwaśniewskiego ____.",
+      "answer": "pocałował ziemię",
+      "alternateAnswers": [
+        "ucałował ziemię",
+        "pocalowal ziemie"
+      ],
+      "decoys": [
+        "zjadł źdźbło trawy",
+        "odśpiewał hymn",
+        "padł na kolana przed kamerą"
+      ],
+      "factNote": "Nagranie z parodią papieskiego gestu opozycja puściła w kampanii trzy lata później, a sprawy w prokuraturze ciągnęły się aż do umorzeń i przedawnienia."
+    },
+    {
+      "id": "fib_pl_34_achimescu_smog",
+      "category": "prawo",
+      "prompt": "Profesor krakowskiej ASP Bogdan Achimescu wygrał w sądzie z Zakopanem i obalił opłatę klimatyczną, bo w tym kurorcie klimat psuje ____.",
+      "answer": "smog",
+      "alternateAnswers": [
+        "zbyt duży smog",
+        "zanieczyszczenie powietrza"
+      ],
+      "decoys": [
+        "hałas z Krupówek",
+        "zapach spalin z kolejki",
+        "pył budowlany"
+      ],
+      "factNote": "Sąd administracyjny i NSA potwierdziły, że miasto łamie normy PM10 i bezprawnie kasuje turystów za walory klimatyczne, których w powietrzu nie ma."
+    },
+    {
+      "id": "fib_pl_35_drzymala_woz",
+      "category": "prawo",
+      "prompt": "W 1904 roku pruski urząd zabronił Michałowi Drzymale postawić dom na własnej działce. Chłop kupił wóz cyrkowy i obszedł przepis tak, że ____.",
+      "answer": "codziennie go przesuwał",
+      "alternateAnswers": [
+        "przesuwał go codziennie",
+        "przesuwal woz"
+      ],
+      "decoys": [
+        "zdejmował na noc koła",
+        "pisał na nim, że to stodoła",
+        "przypinał do niego krowę"
+      ],
+      "factNote": "Skoro pojazd nie stał w jednym miejscu ponad dobę, urzędowo nie był budynkiem; wieś Podgradowice nazywa się dziś na jego cześć Drzymałowo."
+    },
+    {
+      "id": "fib_pl_36_tecza_7_razy",
+      "category": "polska",
+      "prompt": "Kolorowa instalacja „Tęcza” na warszawskim placu Zbawiciela przetrwała raptem kilka lat i zanim ją rozebrano w 2015 roku, płonęła łącznie aż ____.",
+      "answer": "7 razy",
+      "alternateAnswers": [
+        "siedem razy"
+      ],
+      "decoys": [
+        "3 razy",
+        "12 razy",
+        "19 razy"
+      ],
+      "factNote": "Miała być zwykłą dekoracją ze sztucznych kwiatów, a skończyła jako najdroższe ognisko polityczne w stolicy, nawet ze specjalnym systemem zraszania."
+    },
+    {
+      "id": "fib_pl_37_wloszczowa_polnoc",
+      "category": "kolej",
+      "prompt": "W październiku 2006 roku minister Przemysław Gosiewski przepchnął otwarcie nowego peronu za 909 tys. zł, żeby ekspresy na CMK stawały w szczerym polu na stacji ____.",
+      "answer": "Włoszczowa Północ",
+      "alternateAnswers": [
+        "Wloszczowa Polnoc",
+        "Włoszczowa"
+      ],
+      "decoys": [
+        "Pisz Południe",
+        "Mława Wschód",
+        "Suwałki Zachód"
+      ],
+      "factNote": "Media latami miały z tego niezłą bekę, ale peron przeżył i w 2022 roku dostał nawet bezpośrednie połączenie z Kielcami."
+    },
+    {
+      "id": "fib_pl_38_pkp_18_godzin",
+      "category": "kolej",
+      "prompt": "W styczniu 2014 roku, przy marznącym deszczu, pociąg TLK „Wiking” z Katowic do Szczecina dobił na miejsce spóźniony o ponad ____.",
+      "answer": "18 godzin",
+      "alternateAnswers": [
+        "osiemnaście godzin",
+        "18h"
+      ],
+      "decoys": [
+        "9 godzin",
+        "27 godzin",
+        "36 godzin"
+      ],
+      "factNote": "Przyjechał 18 godzin i 9 minut po czasie, bo dwa razy najechał na powalone drzewa i trafił na przepaloną sieć."
+    },
+    {
+      "id": "fib_pl_39_babinska_klamstwo",
+      "category": "historia",
+      "prompt": "W XVI wieku polska szlachta założyła satyryczną Rzeczpospolitą Babińską, gdzie zaszczytne urzędy hetmana czy lekarza rozdawało się za ____.",
+      "answer": "najlepsze kłamstwo",
+      "alternateAnswers": [
+        "najlepsze lgarstwo",
+        "zmyśloną historię"
+      ],
+      "decoys": [
+        "najdłuższe pijaństwo",
+        "najgorszy wiersz",
+        "największy dług"
+      ],
+      "factNote": "Mottem towarzystwa było „każdy człowiek jest kłamcą”, a do wspólnej beki wpadali tam nawet Jan Kochanowski i Mikołaj Rej."
+    },
+    {
+      "id": "fib_pl_40_bezdany_4_premierow",
+      "category": "historia",
+      "prompt": "Słynny napad na rosyjski pociąg pocztowy pod Bezdanami w 1908 roku dowodzony przez Józefa Piłsudskiego był wyjątkowy, bo w akcji wzięło udział ____.",
+      "answer": "czterech przyszłych premierów",
+      "alternateAnswers": [
+        "4 przyszłych premierów",
+        "czterech premierow"
+      ],
+      "decoys": [
+        "dwóch przyszłych papieży",
+        "sześciu noblistów",
+        "trzech dyrektorów banku"
+      ],
+      "factNote": "Oprócz Piłsudskiego w skoku brali udział Walery Sławek, Aleksander Prystor i Tomasz Arciszewski, czyli w sumie pół gabinetu."
+    },
+    {
+      "id": "fib_pl_41_poniatowski_mlyn",
+      "category": "historia",
+      "prompt": "W 1771 roku konfederaci barscy porwali króla Stanisława Augusta Poniatowskiego z Warszawy. Reszta ekipy się pogubiła, więc król przegadał ostatniego porywacza i przespał noc w ____.",
+      "answer": "młynie na Marymoncie",
+      "alternateAnswers": [
+        "mlynie na Marymoncie",
+        "młynie"
+      ],
+      "decoys": [
+        "stajni na Pradze",
+        "karczmie pod Łowiczem",
+        "szopie w Wilanowie"
+      ],
+      "factNote": "Nawrócony porywacz Jan Kuźma wysłał rano list po gwardię królewską, za co król darował mu życie i odpalił pensję na wygnaniu."
+    },
+    {
+      "id": "fib_pl_42_kasztanka_mole",
+      "category": "historia",
+      "prompt": "Po śmierci ukochanej klaczy marszałka Piłsudskiego jej skórę wypchano dla Belwederu, ale w czasie wojny w nieogrzewanym magazynie zeżarły ją ____.",
+      "answer": "mole",
+      "alternateAnswers": [
+        "zwykle mole"
+      ],
+      "decoys": [
+        "szczury",
+        "korniki",
+        "karaluchy"
+      ],
+      "factNote": "Kiedy we wrześniu 1945 roku marszałek Rola-Żymierski wszedł na kontrolę do Muzeum Wojska Polskiego, ze słynnej Kasztanki zostały już tylko wygryzione resztki bez sierści."
+    },
+    {
+      "id": "fib_pl_43_wojtek_kapral",
+      "category": "historia",
+      "prompt": "Syryjski niedźwiedź brunatny Wojtek nosił w armii Andersa skrzynie z amunicją pod Monte Cassino, więc po bitwie oficjalnie awansowano go na ____.",
+      "answer": "kaprala",
+      "alternateAnswers": [
+        "kapral",
+        "stopień kaprala"
+      ],
+      "decoys": [
+        "sierżanta",
+        "plutonowego",
+        "porucznika"
+      ],
+      "factNote": "Zaczynał z własną książeczką wojskową jako szeregowy 22 Kompanii Zaopatrywania Artylerii i dostawał normalne racje żarcia."
+    },
+    {
+      "id": "fib_pl_44_jarecki_bornholm",
+      "category": "historia",
+      "prompt": "Dokładnie w dniu śmierci Stalina, 5 marca 1953 roku, polski pilot Franciszek Jarecki uciekł najnowszym radzieckim odrzutowcem MiG-15 na bałtycką wyspę ____.",
+      "answer": "Bornholm",
+      "alternateAnswers": [
+        "bornholm"
+      ],
+      "decoys": [
+        "Gotlandię",
+        "Rugię",
+        "Olandię"
+      ],
+      "factNote": "Zeszedł nisko nad Bałtyk, żeby zgubić radary, i wylądował na trawiastym lotnisku w Danii, oddając NATO pierwszą nietkniętą sztukę tego myśliwca."
+    },
+    {
+      "id": "fib_pl_45_kosciuszko_niewolnicy",
+      "category": "historia",
+      "prompt": "Tadeusz Kościuszko w amerykańskim testamencie z 1798 roku nakazał Thomasowi Jeffersonowi wydać cały swój tamtejszy majątek na ____.",
+      "answer": "wykupienie niewolników",
+      "alternateAnswers": [
+        "wolność niewolników",
+        "wykupienie i edukację niewolników"
+      ],
+      "decoys": [
+        "budowę twierdzy w Filadelfii",
+        "szkołę dla polskich oficerów",
+        "spłatę długów Kongresu"
+      ],
+      "factNote": "Autor Deklaracji Niepodległości sam miał setki niewolników, więc kręcił nosem latami i ostatecznie w 1821 roku zrzekł się wykonania testamentu."
+    },
+    {
+      "id": "fib_pl_46_szczepanik_hiszpania",
+      "category": "historia",
+      "prompt": "Jedwabna tkanina kuloodporna Jana Szczepanika uratowała w 1902 roku przed bombą w powozie króla ____.",
+      "answer": "Hiszpanii",
+      "alternateAnswers": [
+        "Alfonsa XIII",
+        "hiszpańskiego"
+      ],
+      "decoys": [
+        "Belgii",
+        "Włoch",
+        "Szwecji"
+      ],
+      "factNote": "Alfons XIII wyszedł z zamachu bez zadrapania i odznaczył polskiego wynalazcę wysokim Orderem Izabeli Katolickiej."
+    },
+    {
+      "id": "fib_pl_47_morskie_oko_1902",
+      "category": "historia",
+      "prompt": "O to, czy Morskie Oko w ogóle zostanie po polskiej stronie Tatr, toczyliśmy głośny proces międzynarodowy w Grazu, który wygraliśmy w 1902 roku z ____.",
+      "answer": "Węgrami",
+      "alternateAnswers": [
+        "Wegrami",
+        "stroną węgierską"
+      ],
+      "decoys": [
+        "Prusami",
+        "Szwajcarią",
+        "Rumunią"
+      ],
+      "factNote": "Profesor Oswald Balzer tak rozjechał przeciwników starymi mapami i papierami, że dziś jego imieniem nazywa się szosa nad jeziorem."
+    },
+    {
+      "id": "fib_pl_48_krasnale_zomo",
+      "category": "historia",
+      "prompt": "Zanim Wrocław zalały brązowe figurki, w latach 80. Pomarańczowa Alternatywa domalowywała na plamach po zamazanych hasłach antyrządowych ____.",
+      "answer": "krasnoludki",
+      "alternateAnswers": [
+        "krasnale"
+      ],
+      "decoys": [
+        "pomarańczowe kaczki",
+        "zielone ogórki",
+        "różowe czołgi"
+      ],
+      "factNote": "Gdy ZOMO musiało potem spisywać ludzi w czapkach za malowanie bajkowych stworków na murach, cała powaga reżimu leciała na ryj."
+    },
+    {
+      "id": "fib_pl_49_paprykarz_chop_chop",
+      "category": "jedzenie",
+      "prompt": "Legendarny paprykarz szczeciński jest polską podróbką pikantnej ryby z ryżem, którą nasi rybacy podpatrzyli w portach Afryki Zachodniej pod nazwą ____.",
+      "answer": "chop-chop",
+      "alternateAnswers": [
+        "czop-czop",
+        "chop chop"
+      ],
+      "decoys": [
+        "piki-piki",
+        "banga-banga",
+        "koko-moko"
+      ],
+      "factNote": "Rybacy ze szczecińskiego Gryfa przywieźli przepis z portów, a nasi technolodzy odtworzyli go ze ścinków rybnych bloków."
+    },
+    {
+      "id": "fib_pl_50_pizzeria_slupsk",
+      "category": "jedzenie",
+      "prompt": "Pierwszą pizzerię w powojennej Polsce otwarto 8 marca 1975 roku przy barze mlecznym „Poranek” w ____.",
+      "answer": "Słupsku",
+      "alternateAnswers": [
+        "Slupsku",
+        "Słupsk"
+      ],
+      "decoys": [
+        "Gdyni",
+        "Łodzi",
+        "Toruniu"
+      ],
+      "factNote": "Włosi pewnie by płakali nad grubym drożdżowym plackiem z kiełbasą albo pieczarkami, ale lokal w Słupsku działa bez przerwy do dziś."
+    },
+    {
+      "id": "fib_pl_51_mcdonalds_13304",
+      "category": "jedzenie",
+      "prompt": "W dniu otwarcia pierwszego McDonald’sa w Warszawie w czerwcu 1992 roku ludzie przychodzili w garniturach i pobili rekord świata z wynikiem ____ transakcji.",
+      "answer": "13 304",
+      "alternateAnswers": [
+        "13304",
+        "13 300"
+      ],
+      "decoys": [
+        "6 820",
+        "21 450",
+        "9 112"
+      ],
+      "factNote": "Wstęgę przecinał Jacek Kuroń, a warszawski wynik pobiło kilka miesięcy później otwarcie w Katowicach (13 600 zamówień)."
+    },
+    {
+      "id": "fib_pl_52_zubrowka_kumaryna",
+      "category": "jedzenie",
+      "prompt": "Tradycyjna polska Żubrówka przez dekady miała zakaz sprzedaży w USA z powodu zawartej w źdźble trawy ____.",
+      "answer": "kumaryny",
+      "alternateAnswers": [
+        "kumaryna"
+      ],
+      "decoys": [
+        "nikotyny",
+        "kofeiny",
+        "teobrominy"
+      ],
+      "factNote": "Amerykańska FDA zbanowała ją jeszcze w 1954 roku po badaniach na zwierzętach, więc na tamten rynek zrobiono potem specjalną, grzeczną wersję pod amerykańskie normy."
+    },
+    {
+      "id": "fib_pl_53_zle_mieso",
+      "category": "polska",
+      "prompt": "Wieś Złe Mięso na Pomorzu ma legendę o karczmarzu, który karmił podróżnych ludzkim mięsem, ale naprawdę nazwa wzięła się z ____.",
+      "answer": "niemieckiego nazwiska",
+      "alternateAnswers": [
+        "nazwiska Bösenfleisch",
+        "nazwiska Bosenfleisch"
+      ],
+      "decoys": [
+        "zepsutego transportu kiełbasy",
+        "kwaśnej wody w studni",
+        "zarazy wśród świń"
+      ],
+      "factNote": "To dosłowne spolszczenie nazwiska dawnego właściciela, Bösenfleisch, co psuje całą legendę o karczmarzu mordercy."
+    },
+    {
+      "id": "fib_pl_54_radom_9700",
+      "category": "polska",
+      "prompt": "Zanim postawiono nowy terminal, lotnisko w Radomiu zamknęło cały 2016 rok z wynikiem raptem około ____ pasażerów.",
+      "answer": "9700",
+      "alternateAnswers": [
+        "9713",
+        "9 700"
+      ],
+      "decoys": [
+        "2400",
+        "48 000",
+        "1800"
+      ],
+      "factNote": "Rok później SprintAir zwijał już połączenia, a w 2018 roku miasto pchnęło spółkę w upadłość i oddało teren państwowemu PPL pod kolejną budowę."
+    },
+    {
+      "id": "fib_pl_55_mazur_ges",
+      "category": "nauka",
+      "prompt": "W lwowskiej Kawiarni Szkockiej w 1936 roku matematyk Stanisław Mazur wpisał do słynnego zeszytu nagrodę za rozwiązanie problemu nr 153. Była to ____.",
+      "answer": "żywa gęś",
+      "alternateAnswers": [
+        "zywa ges",
+        "gęś"
+      ],
+      "decoys": [
+        "beczka wina",
+        "złota papierośnica",
+        "mleczna krowa"
+      ],
+      "factNote": "Na rozwiązanie czekano 36 lat; dopiero w 1972 roku Szwed Per Enflo rozgryzł równanie i Mazur naprawdę wręczył mu w Warszawie żywego ptaka w koszu."
+    },
+    {
+      "id": "fib_pl_56_banach_wszy",
+      "category": "nauka",
+      "prompt": "Żeby przeżyć niemiecką okupację Lwowa i dostać papier chroniący przed wywózką, matematyk Stefan Banach i poeta Zbigniew Herbert pracowali w instytucie Weigla jako ____.",
+      "answer": "karmiciele wszy",
+      "alternateAnswers": [
+        "karmiciele"
+      ],
+      "decoys": [
+        "czyściciele klatek",
+        "palacze w kotłowni",
+        "hodowcy pijawek"
+      ],
+      "factNote": "Przez cały dzień nosili na łydkach pudełeczka z wszami pijącymi ich krew pod szczepionkę na tyfus, co uratowało życie ponad dwóm tysiącom osób."
+    },
+    {
+      "id": "fib_pl_57_czochralski_cyna",
+      "category": "nauka",
+      "prompt": "Dzisiejsze procesory powstają dzięki metodzie Jana Czochralskiego z 1916 roku. Odkrył ją przypadkiem, kiedy zamoczył stalówkę w tyglu z ____.",
+      "answer": "roztopioną cyną",
+      "alternateAnswers": [
+        "ciekłą cyną",
+        "roztopiona cyna"
+      ],
+      "decoys": [
+        "wrzącym olejem",
+        "ciekłą rtęcią",
+        "płynnym szkłem"
+      ],
+      "factNote": "Zamiast w kałamarzu trafił piórem w metal, a wyciągnięta lśniąca nitka okazała się pojedynczym kryształem i dała początek mikroelektronice."
+    },
+    {
+      "id": "fib_pl_58_karpinski_swinie",
+      "category": "nauka",
+      "prompt": "Po tym, jak partyjna biurokracja udupiła genialny polski komputer K-202, jego konstruktor Jacek Karpiński wyjechał na wieś i zaczął hodować ____.",
+      "answer": "świnie",
+      "alternateAnswers": [
+        "swinie",
+        "trzode chlewna"
+      ],
+      "decoys": [
+        "kozy",
+        "pszczoły",
+        "króliki"
+      ],
+      "factNote": "Wolał ponoć towarzystwo zwierząt na czterech nogach niż aparatczyków z ministerstwa."
+    },
+    {
+      "id": "fib_pl_59_kononowicz_1676",
+      "category": "popkultura",
+      "prompt": "W 2006 roku Krzysztof Kononowicz wystartował na prezydenta Białegostoku z programem „żeby nie było niczego” i oficjalnie zebrał ____.",
+      "answer": "1676 głosów",
+      "alternateAnswers": [
+        "1676 glosow",
+        "1676"
+      ],
+      "decoys": [
+        "312 głosów",
+        "4210 głosów",
+        "89 głosów"
+      ],
+      "factNote": "Dało mu to 1,89 procent poparcia i przedostatnie miejsce, co w praktyce oznaczało, że pokonał kandydata Samoobrony."
+    },
+    {
+      "id": "fib_pl_60_kozakiewicz_skurcz",
+      "category": "sport",
+      "prompt": "Gdy Władysław Kozakiewicz pokazał na igrzyskach w Moskwie słynnego wała gwiżdżącej widowni, polskie władze tłumaczyły wkurzonemu ambasadorowi ZSRR, że to był ____.",
+      "answer": "skurcz mięśnia",
+      "alternateAnswers": [
+        "skurcz miesnia",
+        "skurcz"
+      ],
+      "decoys": [
+        "błąd kamery",
+        "ukąszenie osy",
+        "uraz łokcia"
+      ],
+      "factNote": "Ambasador chciał mu odebrać złoto i rekord świata, a komuniści wciskali bajkę o przemęczonej ręce skoczka."
+    },
+    {
+      "id": "fib_pl_61_furtok_reka",
+      "category": "sport",
+      "prompt": "W kwietniu 1993 roku Polska tak żenująco męczyła się u siebie z amatorami z San Marino, że jedynego gola na 1:0 Jan Furtok wbił ____.",
+      "answer": "lewą ręką",
+      "alternateAnswers": [
+        "ręką",
+        "reka"
+      ],
+      "decoys": [
+        "brzuchem z dobitki",
+        "poślizgiem plecami",
+        "udem z metra"
+      ],
+      "factNote": "Szkocki sędzia kompletnie nie zauważył podręcznikowej ręki w 75. minucie i cały kraj udawał, że mamy piękne trzy punkty."
+    },
+    {
+      "id": "fib_pl_62_legia_celtic_87",
+      "category": "sport",
+      "prompt": "W 2014 roku Legia zdemolowała Celtic w dwumeczu 6:1, ale dostała walkower i wyleciała z eliminacji Ligi Mistrzów, bo nieuprawniony Bartosz Bereszyński wszedł na boisko w ____.",
+      "answer": "87. minucie",
+      "alternateAnswers": [
+        "87 minucie",
+        "87"
+      ],
+      "decoys": [
+        "64. minucie",
+        "79. minucie",
+        "92. minucie"
+      ],
+      "factNote": "Z powodu błędu papierkowego w klubie nie zdążył odbyć kary zawieszenia, więc całe boiskowe rozjechanie Szkotów poszło w pizdu w gabinecie UEFA."
+    },
+    {
+      "id": "fib_pl_63_sapkowski_35tys",
+      "category": "popkultura",
+      "prompt": "W 2002 roku Andrzej Sapkowski olał procent od zysków i sprzedał CD Projektowi prawa do gier o Wiedźminie z góry za śmieszne ____.",
+      "answer": "35 tys. zł",
+      "alternateAnswers": [
+        "35000 zl",
+        "35 tysięcy złotych"
+      ],
+      "decoys": [
+        "120 tys. zł",
+        "8 tys. zł",
+        "250 tys. zł"
+      ],
+      "factNote": "Po globalnym hicie sam nazwał decyzję głupią, w 2018 roku zażądał 60 milionów dopłaty, a rok później strony zawarły tajną ugodę."
+    },
+    {
+      "id": "fib_pl_64_nowak_woda",
+      "category": "media",
+      "prompt": "W latach 90. w Polsacie bioenergoterapeuta Zbigniew Nowak kazał ludziom stawiać przed telewizorem ____ do naładowania energią z ekranu.",
+      "answer": "butelkę z wodą",
+      "alternateAnswers": [
+        "wodę w butelce",
+        "butelke z woda"
+      ],
+      "decoys": [
+        "doniczkę z aloesem",
+        "talerz z solą",
+        "termos z herbatą"
+      ],
+      "factNote": "Miliony Polaków klaskały w salonach i strzepywały ręce przed kineskopem podczas „Rąk, które leczą”, bo woda z ekranu miała wszystko naprawiać."
+    },
+    {
+      "id": "fib_pl_65_kazik_trojka_1998",
+      "category": "media",
+      "prompt": "W maju 2020 roku, gdy piosenka Kazika „Twój ból jest lepszy niż mój” wygrała w radiowej Trójce, dyrekcja unieważniła notowanie Listy Przebojów o numerze ____.",
+      "answer": "1998",
+      "alternateAnswers": [],
+      "decoys": [
+        "1984",
+        "2000",
+        "1968"
+      ],
+      "factNote": "Kierownictwo oskarżyło własny program o manipulację, po czym z radia uciekł Marek Niedźwiecki z połową redakcji."
+    },
+    {
+      "id": "fib_w_01_emu_war",
+      "category": "historia",
+      "prompt": "W 1932 roku australijskie wojsko ruszyło z karabinami maszynowymi na wojnę z ____ i musiało się wycofać.",
+      "answer": "emu",
+      "alternateAnswers": [
+        "stadem emu",
+        "ptakami emu"
+      ],
+      "decoys": [
+        "kangurami",
+        "królikami",
+        "dzikimi wielbłądami"
+      ],
+      "factNote": "Żołnierze wystrzelili 9860 naboi i zaraportowali równo 986 trafień, co brzmi jak bezczelne zaokrąglenie."
+    },
+    {
+      "id": "fib_w_02_boston_molasses",
+      "category": "historia",
+      "prompt": "W 1919 roku pękł gigantyczny zbiornik w Bostonie i ulice zalała fala ____ wysoka nawet na 12 metrów.",
+      "answer": "melasy",
+      "alternateAnswers": [
+        "gęstej melasy"
+      ],
+      "decoys": [
+        "gorącego asfaltu",
+        "sosu sojowego",
+        "taniego rumu"
+      ],
+      "factNote": "Lepka breja pędziła ponad 50 km/h, zabiła 21 osób i jeszcze przez lata śmierdziało nią latem."
+    },
+    {
+      "id": "fib_w_03_liechtenstein_81",
+      "category": "historia",
+      "prompt": "Armia Liechtensteinu wysłała w 1866 roku na wojnę 80 żołnierzy, a do domu wróciło ____.",
+      "answer": "81",
+      "alternateAnswers": [
+        "osiemdziesiąt jeden",
+        "81 osób"
+      ],
+      "decoys": [
+        "94",
+        "79",
+        "105"
+      ],
+      "factNote": "Zero ofiar, bo nie trafili na żadną bitwę, a jako bonus przywieźli austriackiego oficera łącznikowego."
+    },
+    {
+      "id": "fib_w_04_marathon_1904",
+      "category": "historia",
+      "prompt": "Zwycięzca maratonu olimpijskiego w 1904 roku dostał od trenerów w trakcie biegu brandy, surowe białko jajka i ____.",
+      "answer": "strychninę",
+      "alternateAnswers": [
+        "trutkę na szczury"
+      ],
+      "decoys": [
+        "gorącą rtęć",
+        "wywar z muchomora",
+        "czysty eter"
+      ],
+      "factNote": "Thomas Hicks doczłapał się do mety na haju z trutki na szczury i omal przy tym nie wykitował."
+    },
+    {
+      "id": "fib_w_05_cadaver_synod",
+      "category": "historia",
+      "prompt": "W 897 roku papież Stefan VI wkurwił się na tyle, że wykopał z grobu i postawił przed sądem ____.",
+      "answer": "zwłoki poprzedniego papieża",
+      "alternateAnswers": [
+        "trupa poprzedniego papieża",
+        "martwego papieża"
+      ],
+      "decoys": [
+        "szczątki własnego brata",
+        "zmumifikowanego kardynała",
+        "trupa cesarza"
+      ],
+      "factNote": "Trupa Formozusa ubrali w szaty, skazali za krzywoprzysięstwo i dla pełnego szyku wrzucili do Tybru."
+    },
+    {
+      "id": "fib_w_06_harold_holt_pool",
+      "category": "historia",
+      "prompt": "Gdy premier Australii Harold Holt utonął w oceanie w 1967 roku, wdzięczni rodacy nazwali jego imieniem ____.",
+      "answer": "basen",
+      "alternateAnswers": [
+        "pływalnię",
+        "miejski basen"
+      ],
+      "decoys": [
+        "szkołę nurkowania",
+        "prom pasażerski",
+        "markę kamizelek ratunkowych"
+      ],
+      "factNote": "Pływalnia w Melbourne działa od 1969 roku i do dziś nikt w Australii nie widzi w tym problemu."
+    },
+    {
+      "id": "fib_w_07_tarrare_courier",
+      "category": "historia",
+      "prompt": "Francuska armia kazała wiecznie głodnemu żołnierzowi Tarrare'owi połknąć ____ z tajnym rozkazem, żeby przemycił go przez front.",
+      "answer": "drewnianą skrzynkę",
+      "alternateAnswers": [
+        "małe drewniane pudełko",
+        "pudełko z drewna"
+      ],
+      "decoys": [
+        "ołowianą tubę",
+        "zaszytą żabę",
+        "szklaną buteleczkę"
+      ],
+      "factNote": "Prusacy złapali go od razu i przywiązali przy latrynie, żeby poczekać na rozkaz. W środku było tylko pytanie, czy dotarł."
+    },
+    {
+      "id": "fib_w_08_tycho_brahe_moose",
+      "category": "historia",
+      "prompt": "Słynny astronom Tycho Brahe trzymał w domu oswojonego ____, który nachlał się piwa na uczcie i spadł ze schodów.",
+      "answer": "łosia",
+      "alternateAnswers": [
+        "młodego łosia"
+      ],
+      "decoys": [
+        "niedźwiedzia brunatnego",
+        "dzika",
+        "daniela"
+      ],
+      "factNote": "Zwierzak nie przeżył upadku, więc bankiet skończył się jak typowa impreza na Starym Mieście."
+    },
+    {
+      "id": "fib_w_09_bat_bomb",
+      "category": "historia",
+      "prompt": "Amerykanie w 1943 roku przyczepiali minibomby zapalające do ____ i w ramach testu spalili własną bazę.",
+      "answer": "nietoperzy",
+      "alternateAnswers": [
+        "żywych nietoperzy"
+      ],
+      "decoys": [
+        "mew",
+        "albatrosów",
+        "bezdomnych psów"
+      ],
+      "factNote": "Zwierzaki uciekły, schowały się pod dachem hangaru i przy aucie generała, po czym wszystko poszło z dymem."
+    },
+    {
+      "id": "fib_w_10_london_beer_flood",
+      "category": "historia",
+      "prompt": "Kiedy w 1814 roku w londyńskim browarze pękła wielka kadź, biedną dzielnicę zmyła fala ____.",
+      "answer": "piwa",
+      "alternateAnswers": [
+        "porteru",
+        "ciemnego piwa"
+      ],
+      "decoys": [
+        "dżinu",
+        "wrzącej brzeczki",
+        "taniego wina"
+      ],
+      "factNote": "Zginęło 8 osób, w tym żałobnicy na stypie w piwnicy, którzy przyszli się napić za zmarłego."
+    },
+    {
+      "id": "fib_w_11_cosmonaut_shotgun",
+      "category": "historia",
+      "prompt": "Radzieccy kosmonauci pakowali do kapsuły trójlufową broń z maczetą, żeby na Syberii obronić się przed ____.",
+      "answer": "niedźwiedziami",
+      "alternateAnswers": [
+        "wilkami i niedźwiedziami",
+        "dzikimi zwierzętami"
+      ],
+      "decoys": [
+        "szpiegami CIA",
+        "przemytnikami",
+        "kłusownikami"
+      ],
+      "factNote": "Strzelba TP-82 leżała w zestawie przetrwania na wypadek lądowania daleko od bazy, w samym środku tajgi."
+    },
+    {
+      "id": "fib_w_12_krikalev_stranded",
+      "category": "historia",
+      "prompt": "Siergiej Krikaliow utknął w 1991 roku na stacji Mir, bo podczas jego misji przestał istnieć ____.",
+      "answer": "ZSRR",
+      "alternateAnswers": [
+        "Związek Radziecki",
+        "jego kraj"
+      ],
+      "decoys": [
+        "kosmodrom Bajkonur",
+        "resort obrony",
+        "program kosmiczny"
+      ],
+      "factNote": "Przesiedział na orbicie 311 dni, bo po rozpadzie nikt nie miał kasy ani papierów na powrót."
+    },
+    {
+      "id": "fib_w_13_pineapple_rental",
+      "category": "historia",
+      "prompt": "W XVIII-wiecznej Europie bogacze wypożyczali na imprezy ____ tylko po to, żeby się przed gośćmi pokazać.",
+      "answer": "ananasa",
+      "alternateAnswers": [
+        "świeżego ananasa",
+        "owoc ananasa"
+      ],
+      "decoys": [
+        "kawałek lodu",
+        "żywą papugę",
+        "porcelanową wannę"
+      ],
+      "factNote": "Kosztował fortunę, więc mało kto go jadł: chodziło o noszenie go pod pachą jak drogiej torebki."
+    },
+    {
+      "id": "fib_w_14_uk_salmon_act",
+      "category": "prawo",
+      "prompt": "Brytyjska ustawa z 1986 roku zakazuje trzymania w podejrzanych okolicznościach ____.",
+      "answer": "łososia",
+      "alternateAnswers": [
+        "ryby łososia"
+      ],
+      "decoys": [
+        "bobra",
+        "martwego gołębia",
+        "karpia królewskiego"
+      ],
+      "factNote": "W Salmon Act chodziło o kłusowników, ale sformułowanie brzmi jak przepis na aresztowanie z rybą w kurtce."
+    },
+    {
+      "id": "fib_w_15_singapore_gum",
+      "category": "prawo",
+      "prompt": "Singapur w 1992 roku zakazał importu i sprzedaży ____, bo wkurwieni urzędnicy mieli dość sprzątania wagonów metra.",
+      "answer": "gumy do żucia",
+      "alternateAnswers": [
+        "gum do żucia"
+      ],
+      "decoys": [
+        "słonecznika w łupinach",
+        "białego cukru",
+        "wody gazowanej"
+      ],
+      "factNote": "Zaklejone czujniki drzwi w pociągach zatrzymywały całą linię, a wyjątki medyczne dodano dopiero w 2004 roku."
+    },
+    {
+      "id": "fib_w_16_swiss_guinea_pig",
+      "category": "prawo",
+      "prompt": "Od 2008 roku szwajcarskie prawo zabrania trzymania w domu pojedynczej ____, bo to znęcanie się nad zwierzęciem.",
+      "answer": "świnki morskiej",
+      "alternateAnswers": [
+        "kawii domowej"
+      ],
+      "decoys": [
+        "złotej rybki",
+        "mrówki w terrarium",
+        "szynszyli w klatce"
+      ],
+      "factNote": "Gdy jedna zdechnie, w Szwajcarii normalnie działają firmy wynajmujące drugą do towarzystwa."
+    },
+    {
+      "id": "fib_w_17_uk_parliament_armor",
+      "category": "prawo",
+      "prompt": "W Wielkiej Brytanii od 1313 roku nadal obowiązuje zakaz wchodzenia do parlamentu w ____.",
+      "answer": "zbroi",
+      "alternateAnswers": [
+        "zbroi rycerskiej",
+        "pancerzu"
+      ],
+      "decoys": [
+        "pelerynie z kapturem",
+        "kaloszach",
+        "peruce sędziowskiej"
+      ],
+      "factNote": "Król Edward II nie chciał zbrojnych baronów na sali, a przepis przetrwał siedem stuleci bez skreślenia."
+    },
+    {
+      "id": "fib_w_18_carmel_heels",
+      "category": "prawo",
+      "prompt": "W kalifornijskim miasteczku Carmel-by-the-Sea trzeba mieć pozwolenie z urzędu, żeby chodzić po ulicy w ____.",
+      "answer": "szpilkach",
+      "alternateAnswers": [
+        "butach na obcasie",
+        "wysokich obcasach"
+      ],
+      "decoys": [
+        "drewniakach",
+        "szortach kąpielowych",
+        "butach narciarskich"
+      ],
+      "factNote": "Obcasy powyżej dwóch cali groziły pozwami za nierówne chodniki, więc ratusz rozdaje darmowy kwit na pamiątkę."
+    },
+    {
+      "id": "fib_w_19_pink_margarine",
+      "category": "prawo",
+      "prompt": "Pod koniec XIX wieku kilka stanów USA kazało barwić margarynę na ____, żeby obrzydzić ją ludziom przy śniadaniu.",
+      "answer": "różowo",
+      "alternateAnswers": [
+        "kolor różowy",
+        "róż"
+      ],
+      "decoys": [
+        "zielono",
+        "fioletowo",
+        "czarno"
+      ],
+      "factNote": "Sąd Najwyższy obalił ten cyrk w 1898 roku, ale Wisconsin blokowało żółtą margarynę aż do 1967."
+    },
+    {
+      "id": "fib_w_20_swing_patent",
+      "category": "prawo",
+      "prompt": "W 2002 roku pięcioletni dzieciak dostał w USA oficjalny patent na ____.",
+      "answer": "huśtanie się na boki",
+      "alternateAnswers": [
+        "bujanie się na boki"
+      ],
+      "decoys": [
+        "skakanie na jednej nodze",
+        "zjazd z górki na tacy",
+        "gwizdanie na trawie"
+      ],
+      "factNote": "Ojciec prawnik zgłosił metodę Stevena Olsona w ramach lekcji, a urząd po roku ze wstydu unieważnił patent."
+    },
+    {
+      "id": "fib_w_21_lemon_juice_robber",
+      "category": "zbrodnia",
+      "prompt": "W 1995 roku McArthur Wheeler wysmarował twarz ____ przed napadem na bank, bo wierzył, że zniknie z kamer.",
+      "answer": "sokiem z cytryny",
+      "alternateAnswers": [
+        "cytryną"
+      ],
+      "decoys": [
+        "białkiem jajka",
+        "wazeliną",
+        "kremem z cynkiem"
+      ],
+      "factNote": "Geniusz uznał, że skoro działa to jak niewidzialny tusz na papierze, to oszuka monitoring."
+    },
+    {
+      "id": "fib_w_22_maple_syrup_heist",
+      "category": "zbrodnia",
+      "prompt": "Kanadyjscy złodzieje wynieśli z rezerw państwowych około 3000 ton ____, a beczki dla niepoznaki dopełnili wodą.",
+      "answer": "syropu klonowego",
+      "alternateAnswers": [
+        "syropu z klonu"
+      ],
+      "decoys": [
+        "miodu gryczanego",
+        "ropy naftowej",
+        "tłuszczu kaczego"
+      ],
+      "factNote": "Łup był wart prawie 19 milionów dolarów kanadyjskich, a wszystko wyszło, gdy inspektor trafił na pustą beczkę."
+    },
+    {
+      "id": "fib_w_23_one_dollar_robbery",
+      "category": "zbrodnia",
+      "prompt": "W 2011 roku bezrobotny Amerykanin napadł na bank, żądając dokładnie ____, żeby trafić do więzienia na leczenie.",
+      "answer": "jednego dolara",
+      "alternateAnswers": [
+        "1 dolara",
+        "dolara"
+      ],
+      "decoys": [
+        "pięciu centów",
+        "dwudziestu dolarów",
+        "biletu autobusowego"
+      ],
+      "factNote": "James Verone usiadł potem w holu i spokojnie poczekał na radiowóz, bo w celi lekarz przynajmniej jest w pakiecie."
+    },
+    {
+      "id": "fib_w_24_marker_disguise",
+      "category": "zbrodnia",
+      "prompt": "Dwóch typów z Iowy przed włamaniem w 2009 roku narysowało sobie maski na twarzy ____.",
+      "answer": "permanentnym markerem",
+      "alternateAnswers": [
+        "czarnym markerem",
+        "mazakiem"
+      ],
+      "decoys": [
+        "szminką z kuchni",
+        "sadzą z pieca",
+        "pastą do butów"
+      ],
+      "factNote": "Policja zgarnęła ich chwilę później w aucie, a zdjęcia z komisariatu przez lata krążyły po internecie."
+    },
+    {
+      "id": "fib_w_25_einstein_brain",
+      "category": "zbrodnia",
+      "prompt": "Patolog Thomas Harvey ukradł mózg Einsteina i trzymał słoiki w kartonie po cydrze wsuniętym pod ____.",
+      "answer": "lodówkę na piwo",
+      "alternateAnswers": [
+        "chłodziarkę na piwo",
+        "lodówkę z piwem"
+      ],
+      "decoys": [
+        "zlew w garażu",
+        "łóżko piętrowe",
+        "stół bilardowy"
+      ],
+      "factNote": "Pokroił go na 240 kawałków i woził po Ameryce, aż dziennikarz znalazł go w 1978 roku w Kansas."
+    },
+    {
+      "id": "fib_w_26_facebook_burglar",
+      "category": "zbrodnia",
+      "prompt": "Włamywacz Jonathan Parker okradł dom w 2009 roku, ale wpadł, bo wszedł u ofiary na ____ i się nie wylogował.",
+      "answer": "Facebooka",
+      "alternateAnswers": [
+        "konto na Facebooku",
+        "swój profil"
+      ],
+      "decoys": [
+        "skrzynkę mailową",
+        "konto na eBayu",
+        "czat banku"
+      ],
+      "factNote": "Właścicielka wróciła, zobaczyła otwarty profil typa na własnym monitorze i policja miała gotowy adres."
+    },
+    {
+      "id": "fib_w_27_levitating_frog",
+      "category": "nauka",
+      "prompt": "Fizyk Andre Geim dostał w 2000 roku Ig Nobla za lewitację w polu magnetycznym żywej ____.",
+      "answer": "żaby",
+      "alternateAnswers": [
+        "żabki"
+      ],
+      "decoys": [
+        "myszy",
+        "krewetki",
+        "ćmy"
+      ],
+      "factNote": "Dziesięć lat później zgarnął już prawdziwego Nobla za grafen, więc jako jedyny ma oba trofea."
+    },
+    {
+      "id": "fib_w_28_project_pigeon",
+      "category": "nauka",
+      "prompt": "Podczas II wojny światowej Amerykanie finansowali projekt pocisków naprowadzanych na cel przez ____.",
+      "answer": "gołębie",
+      "alternateAnswers": [
+        "wytresowane gołębie"
+      ],
+      "decoys": [
+        "wrony",
+        "chomiki",
+        "szczury"
+      ],
+      "factNote": "Ptaki siedziały w dziobie bomby i dziobały w ekran z sylwetką statku, za co dostawały ziarno."
+    },
+    {
+      "id": "fib_w_29_thomas_midgley",
+      "category": "nauka",
+      "prompt": "Twórca benzyny ołowiowej i freonu po paraliżu zaplątał się we własny ____ przy łóżku i się udusił.",
+      "answer": "system lin i bloczków",
+      "alternateAnswers": [
+        "mechanizm linowy",
+        "wyciąg z lin"
+      ],
+      "decoys": [
+        "pas magnetyczny",
+        "wózek z silnikiem",
+        "hamak elektryczny"
+      ],
+      "factNote": "Thomas Midgley Jr. najpierw zasyfił pół planety spalinami, a w 1944 roku koroner wpisał mu samobójstwo, choć wszyscy powtarzają wersję o wypadku."
+    },
+    {
+      "id": "fib_w_30_pitch_drop",
+      "category": "nauka",
+      "prompt": "Na uczelni w Australii od 1927 roku trwa eksperyment z kapaniem ____ i przez 86 lat nikt nie zobaczył na żywo, jak spada kropla.",
+      "answer": "smoły",
+      "alternateAnswers": [
+        "paku",
+        "asfaltu"
+      ],
+      "decoys": [
+        "gliceryny",
+        "syropu sosnowego",
+        "żywicy epoksydowej"
+      ],
+      "factNote": "Jedna kropla spada mniej więcej raz na dekadę, a profesor przegapił ją nawet wtedy, gdy poszedł po kawę."
+    },
+    {
+      "id": "fib_w_31_acoustic_kitty",
+      "category": "nauka",
+      "prompt": "CIA wydało w latach 60. miliony na wszczepienie mikrofonu i anteny ____, po czym zwinęło cały ten cyrk.",
+      "answer": "kotu",
+      "alternateAnswers": [
+        "żywemu kotu"
+      ],
+      "decoys": [
+        "borsukowi",
+        "szopowi",
+        "bocianowi"
+      ],
+      "factNote": "Okazało się, że kot kompletnie olewa rozkazy wywiadu i idzie, gdzie chce, więc sprzęt wyjęli."
+    },
+    {
+      "id": "fib_w_32_forssmann_catheter",
+      "category": "nauka",
+      "prompt": "W 1929 roku lekarz Werner Forssmann wsunął sobie do serca ____ przez żyłę w ręce i poszedł na rentgen.",
+      "answer": "cewnik",
+      "alternateAnswers": [
+        "gumową rurkę",
+        "sondę"
+      ],
+      "decoys": [
+        "miedziany drut",
+        "igłę krawiecką",
+        "szklaną rurkę"
+      ],
+      "factNote": "Szpital wywalił go na zbity pysk za brak zgody, a w 1956 roku dostał za to Nobla."
+    },
+    {
+      "id": "fib_w_33_barry_marshall",
+      "category": "nauka",
+      "prompt": "W 1984 roku australijski naukowiec wypił szklankę ____, żeby udowodnić kolegom, co wywołuje wrzody żołądka.",
+      "answer": "bakterii",
+      "alternateAnswers": [
+        "hodowli bakterii",
+        "Helicobacter pylori"
+      ],
+      "decoys": [
+        "kwasu solnego",
+        "zgniłego mleka",
+        "zarodników pleśni"
+      ],
+      "factNote": "Barry Marshall dostał zapalenia żołądka w kilka dni, wyleczył się antybiotykiem i w 2005 roku odebrał Nobla."
+    },
+    {
+      "id": "fib_w_34_eben_byers_jaw",
+      "category": "nauka",
+      "prompt": "Milioner Eben Byers wypił około 1400 butelek wody z radem na zdrowie i w 1932 roku dosłownie rozpadła mu się ____.",
+      "answer": "szczęka",
+      "alternateAnswers": [
+        "żuchwa",
+        "kość szczęki"
+      ],
+      "decoys": [
+        "miednica",
+        "tarczyca",
+        "chrząstka nosa"
+      ],
+      "factNote": "Reklamowali ten syf jako eliksir energii, a gościa trzeba było pochować w trumnie wyłożonej ołowiem."
+    },
+    {
+      "id": "fib_w_35_charles_osborne",
+      "category": "nauka",
+      "prompt": "Charles Osborne zaczął w 1922 roku bez przerwy czkać, gdy podczas ważenia spadła na niego ____.",
+      "answer": "świnia",
+      "alternateAnswers": [
+        "maciora",
+        "locha"
+      ],
+      "decoys": [
+        "krowa",
+        "bela siana",
+        "skrzynia jabłek"
+      ],
+      "factNote": "Czkał przez 68 lat, ponoć jakieś 430 milionów razy, aż w 1990 roku nagle mu przeszło."
+    },
+    {
+      "id": "fib_w_36_stubbins_ffirth",
+      "category": "nauka",
+      "prompt": "Student medycyny w 1804 roku wcierał w rany i pił ____ chorych na żółtą febrę, żeby dowieść, że choroba nie zaraża przez dotyk.",
+      "answer": "wymiociny",
+      "alternateAnswers": [
+        "czarne wymiociny",
+        "rzygi"
+      ],
+      "decoys": [
+        "ropę z czyraków",
+        "zimny pot",
+        "zakrzepłą ślinę"
+      ],
+      "factNote": "Na swoje szczęście nie zachorował, bo żółtą febrę przenoszą komary, a nie rzygi."
+    },
+    {
+      "id": "fib_w_37_mars_climate_orbiter",
+      "category": "nauka",
+      "prompt": "NASA straciła w 1999 roku sondę za 125 milionów dolarów, bo podwykonawca podał ciąg silników w ____ zamiast niutonach.",
+      "answer": "funtach",
+      "alternateAnswers": [
+        "funtach siły",
+        "jednostkach imperialnych"
+      ],
+      "decoys": [
+        "atmosferach",
+        "barach",
+        "galonach"
+      ],
+      "factNote": "Sonda wbiła się w atmosferę Marsa i spłonęła przez jedną tabelkę bez przelicznika."
+    },
+    {
+      "id": "fib_w_38_trojan_coffee_pot",
+      "category": "nauka",
+      "prompt": "Pierwsza kamera w laboratorium w Cambridge, podpięta później do internetu, powstała tylko po to, żeby sprawdzać ____.",
+      "answer": "dzbanek z kawą",
+      "alternateAnswers": [
+        "ekspres do kawy",
+        "kawę"
+      ],
+      "decoys": [
+        "kolejkę do toalety",
+        "zapas pączków",
+        "temperaturę serwera"
+      ],
+      "factNote": "Informatykom nie chciało się biegać piętro wyżej do pustego dzbanka, więc od 1991 roku streamowali kawiarkę."
+    },
+    {
+      "id": "fib_w_39_bubble_wrap",
+      "category": "biznes",
+      "prompt": "Folia bąbelkowa w 1957 roku powstała z myślą o wnętrzach, a wynalazcy próbowali ją opchnąć jako ____.",
+      "answer": "tapetę",
+      "alternateAnswers": [
+        "tapetę na ścianę",
+        "trójwymiarową tapetę"
+      ],
+      "decoys": [
+        "wykładzinę na balkon",
+        "ocieplenie namiotu",
+        "matę do jogi"
+      ],
+      "factNote": "Nikt nie chciał mieć w salonie ścian z plastiku, więc ratunek przyszedł dopiero z IBM i transportem komputerów."
+    },
+    {
+      "id": "fib_w_40_walkie_talkie_jaguar",
+      "category": "biznes",
+      "prompt": "Wklęsła szklana fasada wieżowca Walkie-Talkie w Londynie w 2013 roku skupiła słońce i stopiła zaparkowanego ____.",
+      "answer": "Jaguara",
+      "alternateAnswers": [
+        "Jaguara XJ"
+      ],
+      "decoys": [
+        "Mercedesa",
+        "Bentleya",
+        "Volkswagena"
+      ],
+      "factNote": "Promień wygiął karoserię i lusterko, więc deweloper zapłacił za naprawę i przykręcił żaluzje na fasadę."
+    },
+    {
+      "id": "fib_w_41_google_domain_12",
+      "category": "biznes",
+      "prompt": "W 2015 roku były pracownik Google kupił przez błąd systemu domenę google.com na minutę za ____.",
+      "answer": "12 dolarów",
+      "alternateAnswers": [
+        "dwanaście dolarów",
+        "12 USD"
+      ],
+      "decoys": [
+        "1000 dolarów",
+        "99 centów",
+        "250 dolarów"
+      ],
+      "factNote": "Sanmay Ved od razu zgłosił dziurę, więc transakcję cofnęli i wypłacili mu nagrodę na cele charytatywne."
+    },
+    {
+      "id": "fib_w_42_pepsi_soviet_fleet",
+      "category": "biznes",
+      "prompt": "Związek Radziecki w 1989 roku rozliczył się z Pepsi za koncentrat siedemnastoma starymi ____.",
+      "answer": "okrętami podwodnymi",
+      "alternateAnswers": [
+        "łodziami podwodnymi",
+        "submarynami"
+      ],
+      "decoys": [
+        "czołgami T-72",
+        "helikopterami bojowymi",
+        "lodołamaczami"
+      ],
+      "factNote": "Zardzewiały sprzęt i trzy inne okręty poszły prosto na złom do Norwegii, bo rubel na świecie był gówno wart."
+    },
+    {
+      "id": "fib_w_43_pepsi_349",
+      "category": "biznes",
+      "prompt": "W 1992 roku na Filipinach Pepsi przez błąd wydrukowało ok. 800 tysięcy wygrywających kapsli z liczbą ____.",
+      "answer": "349",
+      "alternateAnswers": [
+        "numer 349"
+      ],
+      "decoys": [
+        "777",
+        "214",
+        "909"
+      ],
+      "factNote": "Zamiast dwóch zwycięzców wyszłoby 32 miliardy dolarów do wypłaty, więc skończyło się na zamieszkach i procesach."
+    },
+    {
+      "id": "fib_w_44_hoover_free_flights",
+      "category": "biznes",
+      "prompt": "Firma Hoover w 1992 roku obiecała dwa darmowe loty do USA każdemu, kto kupi ____ za 100 funtów.",
+      "answer": "odkurzacz",
+      "alternateAnswers": [
+        "sprzęt Hoovera",
+        "odkurzacz Hoovera"
+      ],
+      "decoys": [
+        "żelazko",
+        "mikser ręczny",
+        "suszarkę do włosów"
+      ],
+      "factNote": "Miało się zgłosić 50 tysięcy osób, zgłosiło prawie 300 tysięcy, a brytyjski Hoover popłynął na 48 milionów funtów."
+    },
+    {
+      "id": "fib_w_45_mcdonalds_1984",
+      "category": "biznes",
+      "prompt": "McDonald's obiecał w 1984 roku darmowe jedzenie za każdy medal USA, bo założył, że na igrzyskach będzie ____.",
+      "answer": "ZSRR",
+      "alternateAnswers": [
+        "Związek Radziecki",
+        "reprezentacja ZSRR"
+      ],
+      "decoys": [
+        "kontrola antydopingowa",
+        "strajk kucharzy",
+        "limit nagród"
+      ],
+      "factNote": "Sowieci zbojkotowali Los Angeles, Amerykanie zgarnęli 174 medale, a w knajpach brakowało bułek na Big Maca."
+    },
+    {
+      "id": "fib_w_46_aw_third_pound",
+      "category": "biznes",
+      "prompt": "Burger 1/3 funta sieci A&W poległ z ćwierćfunciakiem z Maka, bo klienci myśleli, że jest ____.",
+      "answer": "mniejszy",
+      "alternateAnswers": [
+        "lżejszy",
+        "słabszy"
+      ],
+      "decoys": [
+        "droższy",
+        "zbyt tłusty",
+        "zepsuty"
+      ],
+      "factNote": "Trójka jest mniejsza od czwórki, więc badania szybko pokazały, że ułamki przerosły klientów."
+    },
+    {
+      "id": "fib_w_47_pepsi_harrier_jet",
+      "category": "biznes",
+      "prompt": "Student John Leonard zebrał w 1996 roku kasę na 7 milionów punktów Pepsi i na podstawie reklamy zażądał ____.",
+      "answer": "myśliwca",
+      "alternateAnswers": [
+        "odrzutowca",
+        "myśliwca Harrier"
+      ],
+      "decoys": [
+        "jachtu motorowego",
+        "ciężarówki firmy",
+        "wyspy na Karaibach"
+      ],
+      "factNote": "Sprawa trafiła do sądu, ale sędzia uznała, że nastolatek lądujący pod szkołą samolotem wojskowym to oczywisty żart."
+    },
+    {
+      "id": "fib_w_48_pringles_vat",
+      "category": "biznes",
+      "prompt": "Żeby uniknąć brytyjskiego VAT-u, producent Pringles przekonywał w sądzie w 2008 roku, że to nie są ____.",
+      "answer": "chipsy",
+      "alternateAnswers": [
+        "chipsy ziemniaczane"
+      ],
+      "decoys": [
+        "chrupki kukurydziane",
+        "krakersy",
+        "herbatniki"
+      ],
+      "factNote": "Wskazywali na zaledwie 42 procent ziemniaka w składzie, wygrali w pierwszej instancji, a potem przegrali w apelacji."
+    },
+    {
+      "id": "fib_w_49_aairpass_rothstein",
+      "category": "biznes",
+      "prompt": "Steve Rothstein kupił w 1987 roku dożywotni bilet American Airlines i kosztował linię około ____ dolarów.",
+      "answer": "21 milionów",
+      "alternateAnswers": [
+        "21 mln",
+        "dwudziestu jeden milionów"
+      ],
+      "decoys": [
+        "4 milionów",
+        "800 tysięcy",
+        "95 milionów"
+      ],
+      "factNote": "Zrobił ponad 10 tysięcy lotów, czasem lecąc na lunch do innego miasta, aż linia skasowała mu kartę."
+    },
+    {
+      "id": "fib_w_50_mayor_stubbs",
+      "category": "swiat",
+      "prompt": "Przez 20 lat honorowym burmistrzem miasteczka Talkeetna na Alasce był ____.",
+      "answer": "kot",
+      "alternateAnswers": [
+        "rudy kot",
+        "kot Stubbs"
+      ],
+      "decoys": [
+        "pies zaprzęgowy",
+        "oswojony lis",
+        "koń pocztowy"
+      ],
+      "factNote": "Stubbs urzędował w sklepie wielobranżowym i codziennie pił wodę z kocimiętką z kieliszka do wina."
+    },
+    {
+      "id": "fib_w_51_mike_chicken",
+      "category": "swiat",
+      "prompt": "W 1945 roku kogut Mike z Kolorado przeżył nieudane cięcie siekierą i bez głowy chodził jeszcze ____.",
+      "answer": "18 miesięcy",
+      "alternateAnswers": [
+        "półtora roku",
+        "osiemnaście miesięcy"
+      ],
+      "decoys": [
+        "cztery tygodnie",
+        "dziewięć dni",
+        "pięć lat"
+      ],
+      "factNote": "Został mu kawałek pnia mózgu. Właściciel zamiast dokończyć robotę, woził koguta w trasie i jeszcze na nim zarabiał, karmiąc go kroplomierzem."
+    },
+    {
+      "id": "fib_w_52_wombat_poop",
+      "category": "swiat",
+      "prompt": "Wombaty są chyba jedynymi zwierzętami na świecie, które robią kupy w kształcie ____.",
+      "answer": "sześcianów",
+      "alternateAnswers": [
+        "kostek",
+        "sześcianu"
+      ],
+      "decoys": [
+        "piramidek",
+        "krążków",
+        "spiral"
+      ],
+      "factNote": "Układają je na kamieniach i pniach, żeby oznaczyć teren, a kanciasty kształt nie daje im się sturlać."
+    },
+    {
+      "id": "fib_w_53_exploding_whale",
+      "category": "swiat",
+      "prompt": "Urzędnicy w Oregonie wysadzili w 1970 roku gnijącego wieloryba pół toną dynamitu i kawał tłuszczu zmiażdżył ____.",
+      "answer": "zaparkowane auto",
+      "alternateAnswers": [
+        "samochód",
+        "auto widza"
+      ],
+      "decoys": [
+        "dach ratusza",
+        "budkę z hot dogami",
+        "łódź rybacką"
+      ],
+      "factNote": "Kto w ogóle uznał, że pół tony dynamitu na plaży to dobry pomysł, nie wiadomo, ale Oldsmobile'a sprasowało z ponad 400 metrów."
+    },
+    {
+      "id": "fib_w_54_fire_hydrant_patent",
+      "category": "swiat",
+      "prompt": "Nie wiadomo na sto procent, kto pierwszy opatentował hydrant, bo papiery przepadły w ____.",
+      "answer": "pożarze",
+      "alternateAnswers": [
+        "pożarze urzędu",
+        "ogniu"
+      ],
+      "decoys": [
+        "powodzi",
+        "kradzieży archiwum",
+        "przeprowadzce ministerstwa"
+      ],
+      "factNote": "W grudniu 1836 roku spłonął cały budynek urzędu patentowego USA razem z niemal dziesięcioma tysiącami dokumentów."
+    },
+    {
+      "id": "fib_w_55_pringles_ashes",
+      "category": "swiat",
+      "prompt": "Fredric Baur, projektant kultowej tuby na chipsy, kazał pochować część swoich prochów w ____.",
+      "answer": "puszce po Pringlesach",
+      "alternateAnswers": [
+        "tubie po Pringlesach",
+        "puszce Pringles"
+      ],
+      "decoys": [
+        "termosie na kawę",
+        "szklanym słoiku po ogórkach",
+        "kartonowym pudle"
+      ],
+      "factNote": "Rodzina uszanowała życzenie w 2008 roku i kupiła do tego klasyczny smak Original."
+    },
+    {
+      "id": "fib_w_56_tacoma_tubby",
+      "category": "swiat",
+      "prompt": "Gdy w 1940 roku rozleciał się na wietrze most Tacoma Narrows, jedyną ofiarą śmiertelną był ____.",
+      "answer": "pies",
+      "alternateAnswers": [
+        "cocker spaniel",
+        "pies Tubby"
+      ],
+      "decoys": [
+        "listonosz",
+        "operator kamery",
+        "kot w bagażniku"
+      ],
+      "factNote": "Trójnożny cocker spaniel Tubby w panice ugryzł ratownika i został w porzuconym aucie."
+    },
+    {
+      "id": "fib_w_57_hancock_plywood",
+      "category": "swiat",
+      "prompt": "Z nowego wieżowca Johna Hancocka w Bostonie wypadały szyby, więc przez lata dziury zatykano ____.",
+      "answer": "sklejką",
+      "alternateAnswers": [
+        "czarną sklejką",
+        "płytami ze sklejki"
+      ],
+      "decoys": [
+        "grubą folią",
+        "blachą falistą",
+        "płytami styropianu"
+      ],
+      "factNote": "Bostończycy mówili na niego Plywood Ranch, zanim w końcu wymienili ponad 10 tysięcy okien."
+    },
+    {
+      "id": "fib_w_58_gemini_corned_beef",
+      "category": "swiat",
+      "prompt": "W 1965 roku John Young przemycił na pokład statku Gemini 3 ____ i okruszki narobiły syfu w kabinie.",
+      "answer": "kanapkę z wołowiną",
+      "alternateAnswers": [
+        "kanapkę",
+        "kanapkę z chleba żytniego"
+      ],
+      "decoys": [
+        "paczkę chipsów",
+        "kawałek pizzy",
+        "słoik masła orzechowego"
+      ],
+      "factNote": "Przyniósł mu ją kumpel Wally Schirra, a potem kongresmeni robili NASA aferę o zwykłą kanapkę z delikatesów."
+    },
+    {
+      "id": "fib_w_59_apollo10_poop",
+      "category": "swiat",
+      "prompt": "W oficjalnym zapisie misji Apollo 10 z 1969 roku astronauci kłócą się na antenie, czyja ____ lata po kapsule.",
+      "answer": "kupa",
+      "alternateAnswers": [
+        "kupka"
+      ],
+      "decoys": [
+        "skarpeta",
+        "proteza zębowa",
+        "plomba"
+      ],
+      "factNote": "Każdy się wyparł, a woreczki na odpady w stanie nieważkości były wtedy totalną prowizorką."
+    },
+    {
+      "id": "fib_w_60_aldrin_expense_report",
+      "category": "swiat",
+      "prompt": "Po lądowaniu na Księżycu Buzz Aldrin musiał rozliczyć delegację i dostał z NASA zwrot ____.",
+      "answer": "33 dolarów",
+      "alternateAnswers": [
+        "33,31 dolara",
+        "33 dolarów 31 centów"
+      ],
+      "decoys": [
+        "1200 dolarów",
+        "7 dolarów",
+        "480 dolarów"
+      ],
+      "factNote": "Zwrócili mu za dojazd własnym autem do bazy, a na żartobliwej deklaracji celnej wpisał kamienie i pył z Księżyca."
+    },
+    {
+      "id": "fib_w_61_boaty_mcboatface",
+      "category": "swiat",
+      "prompt": "Brytyjczycy ogłosili w 2016 roku ankietę na nazwę statku polarnego za 200 milionów funtów i wygrało ____.",
+      "answer": "Boaty McBoatface",
+      "alternateAnswers": [],
+      "decoys": [
+        "Titanic Two",
+        "Big Wet Boy",
+        "Ice Ice Baby"
+      ],
+      "factNote": "Rząd spękał i nazwał statek po Davidzie Attenborough, ale memiczna nazwa trafiła na podwodnego robota."
+    },
+    {
+      "id": "fib_w_62_georgian_woman_shovel",
+      "category": "swiat",
+      "prompt": "W 2011 roku 75-letnia Gruzinka, szukając złomu, odcięła internet prawie całej Armenii za pomocą ____.",
+      "answer": "łopaty",
+      "alternateAnswers": [
+        "szpadla"
+      ],
+      "decoys": [
+        "piły spalinowej",
+        "ciągnika",
+        "starego kilofa"
+      ],
+      "factNote": "Jedno machnięcie przecięło światłowód biegnący pod ziemią i 90 procent kraju straciło sieć na parę godzin."
+    },
+    {
+      "id": "fib_w_63_pitbull_kodiak",
+      "category": "swiat",
+      "prompt": "Trolle z internetu ustawiły w 2012 roku konkurs Walmarta i wysłały rapera Pitbulla na koncert do ____.",
+      "answer": "Kodiak na Alasce",
+      "alternateAnswers": [
+        "miasteczka na Alasce",
+        "Kodiak"
+      ],
+      "decoys": [
+        "bazy na Grenlandii",
+        "kopalni w Montanie",
+        "sklepu na Hawajach"
+      ],
+      "factNote": "Raper miał do tego luz: przyleciał na Alaskę i jeszcze zaprosił na wycieczkę samego autora żartu."
+    },
+    {
+      "id": "fib_w_64_ketchup_pills",
+      "category": "swiat",
+      "prompt": "W 1834 roku amerykański lekarz sprzedawał w tabletkach ____ jako cudowny lek na biegunkę i żółtaczkę.",
+      "answer": "keczup",
+      "alternateAnswers": [
+        "sos pomidorowy",
+        "pomidory"
+      ],
+      "decoys": [
+        "majonez",
+        "chrzan",
+        "musztardę"
+      ],
+      "factNote": "Moda na pigułki pomidorowe dr. Johna Cooka Bennetta padła, bo konkurenci pchali do środka zwykłe środki przeczyszczające."
+    },
+    {
+      "id": "fib_w_65_casu_marzu",
+      "category": "swiat",
+      "prompt": "Na Sardynii robi się nielegalny ser casu marzu z żywymi ____, które skaczą na 15 centymetrów.",
+      "answer": "larwami much",
+      "alternateAnswers": [
+        "larwami",
+        "robakami"
+      ],
+      "decoys": [
+        "mrówkami leśnymi",
+        "kiełżami",
+        "chrząszczami mąki"
+      ],
+      "factNote": "Gdy je szturchniesz, strzelają prosto w oczy, więc lokalni twardziele zasłaniają twarz ręką przy jedzeniu."
+    }
+  ]
+}

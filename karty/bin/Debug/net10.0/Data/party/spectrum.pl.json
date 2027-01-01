@@ -1,0 +1,784 @@
+{
+  "scales": [
+    {
+      "id": "spc_1_01_klamstwo",
+      "left": "Białe kłamstwo",
+      "right": "Fałszowanie aktu zgonu",
+      "vibe": "moral"
+    },
+    {
+      "id": "spc_1_02_zlodziejstwo",
+      "left": "Długopis z recepcji",
+      "right": "Okraść własną babcię",
+      "vibe": "moral"
+    },
+    {
+      "id": "spc_1_03_empatia",
+      "left": "Ratuje tonącą osę",
+      "right": "Kradnie krzesło staruszce",
+      "vibe": "moral"
+    },
+    {
+      "id": "spc_1_04_zawisc",
+      "left": "Szczerze ci kibicuje",
+      "right": "Życzy ci kontroli skarbowej",
+      "vibe": "moral"
+    },
+    {
+      "id": "spc_1_05_konfident",
+      "left": "Milczy na przesłuchaniu",
+      "right": "Sprzedałby ekipę za kebaba",
+      "vibe": "moral"
+    },
+    {
+      "id": "spc_1_06_skapstwo",
+      "left": "Stawia wszystkim bez liczenia",
+      "right": "Wypisuje fakturę za tlen",
+      "vibe": "moral"
+    },
+    {
+      "id": "spc_1_07_kombinator",
+      "left": "Zbiera pieczątki w piekarni",
+      "right": "Wyłudzenie dotacji unijnych",
+      "vibe": "moral"
+    },
+    {
+      "id": "spc_1_08_spychologia",
+      "left": "Bierze winę na siebie",
+      "right": "Zrzuca na zmarłego dziadka",
+      "vibe": "moral"
+    },
+    {
+      "id": "spc_1_09_manipulacja",
+      "left": "Zwykła prośba",
+      "right": "Pranie mózgu na webinarze",
+      "vibe": "moral"
+    },
+    {
+      "id": "spc_1_10_tupet",
+      "left": "Przeprasza nawet meble",
+      "right": "Jeszcze ma kurwa pretensje",
+      "vibe": "moral"
+    },
+    {
+      "id": "spc_1_11_sumienie",
+      "left": "Święty za życia",
+      "right": "Paliłby się w kościele",
+      "vibe": "moral"
+    },
+    {
+      "id": "spc_1_12_nfz",
+      "left": "Lekarz od ręki",
+      "right": "SOR w piątek wieczorem",
+      "vibe": "polska"
+    },
+    {
+      "id": "spc_1_13_mieszkanie",
+      "left": "Luksusowy apartament",
+      "right": "Klitka za milion złotych",
+      "vibe": "polska"
+    },
+    {
+      "id": "spc_1_14_pkp",
+      "left": "Rozkład w Japonii",
+      "right": "PKP w pierwszy śnieg",
+      "vibe": "polska"
+    },
+    {
+      "id": "spc_1_15_januszex",
+      "left": "Cztery dni pracy",
+      "right": "Owocowe czwartki bez wypłaty",
+      "vibe": "polska"
+    },
+    {
+      "id": "spc_1_16_urzad",
+      "left": "Dwa kliknięcia w apce",
+      "right": "Pięć okienek i podanie",
+      "vibe": "polska"
+    },
+    {
+      "id": "spc_1_17_sasiad",
+      "left": "Niewidzialny sąsiad",
+      "right": "Wiertarka o szóstej rano",
+      "vibe": "polska"
+    },
+    {
+      "id": "spc_1_18_kierowca",
+      "left": "Kursant na jeździe",
+      "right": "Zjeb w białej Skodzie",
+      "vibe": "polska"
+    },
+    {
+      "id": "spc_1_19_finanse",
+      "left": "Obligacje skarbowe",
+      "right": "Chwilówka pod zastaw nerki",
+      "vibe": "polska"
+    },
+    {
+      "id": "spc_1_20_osiedle",
+      "left": "Cisza i park pod blokiem",
+      "right": "Betonoza i trzy Żabki",
+      "vibe": "polska"
+    },
+    {
+      "id": "spc_1_21_porzadek",
+      "left": "Szwajcarski porządek",
+      "right": "Jakoś to kurwa będzie",
+      "vibe": "polska"
+    },
+    {
+      "id": "spc_1_22_olx",
+      "left": "Uczciwy kupujący",
+      "right": "Daj za darmo, dowieź",
+      "vibe": "polska"
+    },
+    {
+      "id": "spc_1_23_irytacja",
+      "left": "Lekkie wzruszenie ramion",
+      "right": "Modlę się o meteor",
+      "vibe": "chaos"
+    },
+    {
+      "id": "spc_1_24_zla_decyzja",
+      "left": "Strzał w dziesiątkę",
+      "right": "Tatuaż na środku czoła",
+      "vibe": "chaos"
+    },
+    {
+      "id": "spc_1_25_katastrofa",
+      "left": "Spoko, ogarniemy",
+      "right": "Czarnobyl o trzeciej rano",
+      "vibe": "chaos"
+    },
+    {
+      "id": "spc_1_26_przesada",
+      "left": "Nic się nie stało",
+      "right": "Wzywam helikopter ratunkowy",
+      "vibe": "chaos"
+    },
+    {
+      "id": "spc_1_27_lenistwo",
+      "left": "Produktywny jak maszyna",
+      "right": "Zamawia wodę przez aplikację",
+      "vibe": "chaos"
+    },
+    {
+      "id": "spc_1_28_ryzyko",
+      "left": "Kask i trzy ubezpieczenia",
+      "right": "Potrzymaj mi kurwa piwo",
+      "vibe": "chaos"
+    },
+    {
+      "id": "spc_1_29_spoznienie",
+      "left": "Pół godziny przed czasem",
+      "right": "Na stypę zamiast wesela",
+      "vibe": "chaos"
+    },
+    {
+      "id": "spc_1_30_zmeczenie",
+      "left": "Rześki jak po spa",
+      "right": "Dusza opuściła ciało",
+      "vibe": "chaos"
+    },
+    {
+      "id": "spc_1_31_panika",
+      "left": "Pełen luz, zero stresu",
+      "right": "Pakuję paszport i dolary",
+      "vibe": "chaos"
+    },
+    {
+      "id": "spc_1_32_tryb_zycia",
+      "left": "Zielone smoothie o świcie",
+      "right": "Energol na pusty żołądek",
+      "vibe": "chaos"
+    },
+    {
+      "id": "spc_1_33_wkurwienie",
+      "left": "Cierpliwie tłumaczę drugi raz",
+      "right": "Wypierdolę komputer przez okno",
+      "vibe": "chaos"
+    },
+    {
+      "id": "spc_1_34_stan_kaca",
+      "left": "Wstaję jak młody bóg",
+      "right": "Umieram obok pralki",
+      "vibe": "kac"
+    },
+    {
+      "id": "spc_1_35_ilosc_alko",
+      "left": "Mała lampka wina",
+      "right": "Zgon pod wiatą śmietnikową",
+      "vibe": "kac"
+    },
+    {
+      "id": "spc_1_36_pijany_sms",
+      "left": "Już w domu, dobranoc",
+      "right": "Wyznanie miłości do szefa",
+      "vibe": "kac"
+    },
+    {
+      "id": "spc_1_37_urwany_film",
+      "left": "Pamięta każdą piosenkę",
+      "right": "Budzi się w Radomiu",
+      "vibe": "kac"
+    },
+    {
+      "id": "spc_1_38_czas_picia",
+      "left": "Tylko na jedno piwo",
+      "right": "We wtorek dalej siedzimy",
+      "vibe": "kac"
+    },
+    {
+      "id": "spc_1_39_jakosc_alko",
+      "left": "Degustacja w winnicy",
+      "right": "Ciepła wóda z kubeczka",
+      "vibe": "kac"
+    },
+    {
+      "id": "spc_1_40_zgubione",
+      "left": "Zgubiony szalik",
+      "right": "Zgubiony dowód i buty",
+      "vibe": "kac"
+    },
+    {
+      "id": "spc_1_41_leczenie_kaca",
+      "left": "Woda i elektrolity",
+      "right": "Klin z czystej setki",
+      "vibe": "kac"
+    },
+    {
+      "id": "spc_1_42_zakupy_pijak",
+      "left": "Kebab z dostawą",
+      "right": "Loty na drugi kontynent",
+      "vibe": "kac"
+    },
+    {
+      "id": "spc_1_43_zachowanie_melanz",
+      "left": "Spokojny gość w rogu",
+      "right": "Wszyscy go już trzymają",
+      "vibe": "kac"
+    },
+    {
+      "id": "spc_1_44_poranek_po",
+      "left": "Kawa i spacer",
+      "right": "Przerażony sprawdza przelewy",
+      "vibe": "kac"
+    },
+    {
+      "id": "spc_1_45_jakosc_miesa",
+      "left": "Polędwica jak masło",
+      "right": "Tajemniczy kebab z dworca",
+      "vibe": "jedzenie"
+    },
+    {
+      "id": "spc_1_46_gastro_faza",
+      "left": "Fine dining z pęsetą",
+      "right": "Zimny bigos z gara",
+      "vibe": "jedzenie"
+    },
+    {
+      "id": "spc_1_47_ostrosc",
+      "left": "Łagodny majonez",
+      "right": "Wypala dziurę w żołądku",
+      "vibe": "jedzenie"
+    },
+    {
+      "id": "spc_1_48_paragon",
+      "left": "Bar mleczny za drobne",
+      "right": "Paragon grozy w Zakopanem",
+      "vibe": "jedzenie"
+    },
+    {
+      "id": "spc_1_49_gotowanie",
+      "left": "Szef kuchni z telewizji",
+      "right": "Spalił wodę na herbatę",
+      "vibe": "jedzenie"
+    },
+    {
+      "id": "spc_1_50_trauma_smaku",
+      "left": "Pizza prosto z Neapolu",
+      "right": "Zupa mleczna z kożuchem",
+      "vibe": "jedzenie"
+    },
+    {
+      "id": "spc_1_51_higiena_knajpy",
+      "left": "Kuchnia jak sala operacyjna",
+      "right": "Sanepid mdleje w progu",
+      "vibe": "jedzenie"
+    },
+    {
+      "id": "spc_1_52_swiezosc",
+      "left": "Zerwane dzisiaj rano",
+      "right": "Ma już własną cywilizację",
+      "vibe": "jedzenie"
+    },
+    {
+      "id": "spc_1_53_pretensjonalnosc",
+      "left": "Bułka z pasztetem",
+      "right": "Kropla sosu za dwieście",
+      "vibe": "jedzenie"
+    },
+    {
+      "id": "spc_1_54_spor_smakowy",
+      "left": "Wszyscy biorą dokładkę",
+      "right": "Rozpęta wojnę przy stole",
+      "vibe": "jedzenie"
+    },
+    {
+      "id": "spc_1_55_wigilia",
+      "left": "Cicha noc, spokojna kolacja",
+      "right": "Przy stole leci polityka",
+      "vibe": "wstyd"
+    },
+    {
+      "id": "spc_1_56_pytanie_cioci",
+      "left": "Jak tam zdrówko?",
+      "right": "Kiedy ślub i wnuki?",
+      "vibe": "wstyd"
+    },
+    {
+      "id": "spc_1_57_zenada",
+      "left": "Nikt nie zauważył",
+      "right": "Zmieniam miasto i nazwisko",
+      "vibe": "wstyd"
+    },
+    {
+      "id": "spc_1_58_komplement_rodzina",
+      "left": "Naprawdę dobrze wyglądasz",
+      "right": "Ale ci się przytyło",
+      "vibe": "wstyd"
+    },
+    {
+      "id": "spc_1_59_prezent",
+      "left": "Kluczyki do nowego auta",
+      "right": "Dezodorant z Biedry",
+      "vibe": "wstyd"
+    },
+    {
+      "id": "spc_1_60_wesele",
+      "left": "Klasa na bankiecie",
+      "right": "Wujek bierze mikrofon",
+      "vibe": "wstyd"
+    },
+    {
+      "id": "spc_1_61_wspomnienie",
+      "left": "Powód do dumy",
+      "right": "Wstyd gryzie przed snem",
+      "vibe": "wstyd"
+    },
+    {
+      "id": "spc_1_62_korpo_belkot",
+      "left": "Gadka jak z kolegą",
+      "right": "Synergia i dynamiczny zespół",
+      "vibe": "wstyd"
+    },
+    {
+      "id": "spc_1_63_pasazer",
+      "left": "Siedzi cicho w słuchawkach",
+      "right": "Boso i głośnik Bluetooth",
+      "vibe": "wstyd"
+    },
+    {
+      "id": "spc_1_64_social_media",
+      "left": "Nie ma żadnego konta",
+      "right": "LinkedIn o śmierci psa",
+      "vibe": "wstyd"
+    },
+    {
+      "id": "spc_1_65_call_w_pracy",
+      "left": "Prezentacja bez jednej wpadki",
+      "right": "Mikrofon został kurwa włączony",
+      "vibe": "wstyd"
+    },
+    {
+      "id": "spc_2_01_reakcja_na_maila",
+      "left": "Zwykłe OK na Teams",
+      "right": "Otwarta wojna z zarządem",
+      "vibe": "korpo"
+    },
+    {
+      "id": "spc_2_02_biurowy_sabotaz",
+      "left": "Kawa na koszt firmy",
+      "right": "Lewe faktury na Cypr",
+      "vibe": "korpo"
+    },
+    {
+      "id": "spc_2_03_sens_spotkania",
+      "left": "Konkret na pięć minut",
+      "right": "Ja pierdolę, znowu slajdy",
+      "vibe": "korpo"
+    },
+    {
+      "id": "spc_2_04_benefit_korpo",
+      "left": "Realna kasa na konto",
+      "right": "Kubek z logo zamiast premii",
+      "vibe": "korpo"
+    },
+    {
+      "id": "spc_2_05_wymowka_l4",
+      "left": "Uczciwe L4 na grypę",
+      "right": "Pogrzeb piątej babci",
+      "vibe": "korpo"
+    },
+    {
+      "id": "spc_2_06_wiadomosc_od_hr",
+      "left": "Życzymy miłego piątku",
+      "right": "Oddaj dziś laptopa i kartę",
+      "vibe": "korpo"
+    },
+    {
+      "id": "spc_2_07_praca_na_etacie",
+      "left": "Nadgodziny bez zapłaty",
+      "right": "Skrypt na zieloną kropkę",
+      "vibe": "korpo"
+    },
+    {
+      "id": "spc_2_08_zaufanie_w_biurze",
+      "left": "Bezpieczna gadka na fajce",
+      "right": "Sprzeda cię za premię",
+      "vibe": "korpo"
+    },
+    {
+      "id": "spc_2_09_impreza_firmowa",
+      "left": "Jeden sok i taksówka",
+      "right": "Zakaz wstępu do hotelu",
+      "vibe": "korpo"
+    },
+    {
+      "id": "spc_2_10_korpomowa",
+      "left": "Mówi wprost po polsku",
+      "right": "Zróbmy deep dive w tym kejsie",
+      "vibe": "korpo"
+    },
+    {
+      "id": "spc_2_11_rozmowa_o_prace",
+      "left": "Uczciwe CV bez bajek",
+      "right": "Dyplom wyklejony w Paincie",
+      "vibe": "korpo"
+    },
+    {
+      "id": "spc_2_12_kradziez_w_sklepie",
+      "left": "Jedno winogrono z wagi",
+      "right": "Wyniesienie palety z Biedronki",
+      "vibe": "crime"
+    },
+    {
+      "id": "spc_2_13_oszustwo_podatkowe",
+      "left": "Sprzedaż kurtki bez rachunku",
+      "right": "Piramida finansowa na emerytów",
+      "vibe": "crime"
+    },
+    {
+      "id": "spc_2_14_cwaniactwo_drogowe",
+      "left": "Postój na światłach awaryjnych",
+      "right": "Pościg jak w GTA",
+      "vibe": "crime"
+    },
+    {
+      "id": "spc_2_15_kwalifikacja_czynu",
+      "left": "Niewinna złośliwość sąsiedzka",
+      "right": "Prokurator i dziesięć lat",
+      "vibe": "crime"
+    },
+    {
+      "id": "spc_2_16_alibi_i_wymowka",
+      "left": "Rozładowany telefon",
+      "right": "Opłaceni świadkowie w sądzie",
+      "vibe": "crime"
+    },
+    {
+      "id": "spc_2_17_oddawanie_dlugu",
+      "left": "Odda co do grosza",
+      "right": "Udaje własną śmierć",
+      "vibe": "crime"
+    },
+    {
+      "id": "spc_2_18_przekret_handlowy",
+      "left": "Lekkie podkolorowanie ogłoszenia",
+      "right": "Cegła zamiast telewizora",
+      "vibe": "crime"
+    },
+    {
+      "id": "spc_2_19_donos_i_konfident",
+      "left": "Trzyma język za zębami",
+      "right": "Dzwoni na psy odruchowo",
+      "vibe": "crime"
+    },
+    {
+      "id": "spc_2_20_skala_konfliktu",
+      "left": "Wystarczy zwykłe przepraszam",
+      "right": "Wchodzą antyterroryści o świcie",
+      "vibe": "crime"
+    },
+    {
+      "id": "spc_2_21_wojna_sasiedzka",
+      "left": "Śmieci wystawione na korytarz",
+      "right": "Klej wlany do zamka",
+      "vibe": "crime"
+    },
+    {
+      "id": "spc_2_22_sekret_przyjaciela",
+      "left": "Pożyczysz klucze do mieszkania",
+      "right": "Pomoże zakopać problem",
+      "vibe": "crime"
+    },
+    {
+      "id": "spc_2_23_kolacja_przetrwania",
+      "left": "Kolacja godna człowieka",
+      "right": "Psia karma z puszki",
+      "vibe": "survival"
+    },
+    {
+      "id": "spc_2_24_stan_lodowki",
+      "left": "Czysta i pełna żarcia",
+      "right": "Słoik z czymś, co oddycha",
+      "vibe": "survival"
+    },
+    {
+      "id": "spc_2_25_pierwszy_ginie",
+      "left": "Przeżyje nuklearną zimę",
+      "right": "Zginie jeszcze na napisach",
+      "vibe": "survival"
+    },
+    {
+      "id": "spc_2_26_reakcja_na_awarie",
+      "left": "Luz, zaraz to naprawią",
+      "right": "Kurwa, wracamy do jaskiń",
+      "vibe": "survival"
+    },
+    {
+      "id": "spc_2_27_kontuzja_i_zdrowie",
+      "left": "Plasterek i dalej żyjesz",
+      "right": "Dzwoń po ostatnie namaszczenie",
+      "vibe": "survival"
+    },
+    {
+      "id": "spc_2_28_przydatnosc_w_bunkrze",
+      "left": "Ratuje całą ekipę",
+      "right": "Zjadamy go jako pierwszego",
+      "vibe": "survival"
+    },
+    {
+      "id": "spc_2_29_plan_na_zombie",
+      "left": "Plan z podręcznika wojskowego",
+      "right": "Samobójczy pomysł z TikToka",
+      "vibe": "survival"
+    },
+    {
+      "id": "spc_2_30_pogoda_apokalipsa",
+      "left": "Lekki deszczyk na spacer",
+      "right": "Bóg chce nas wykasować",
+      "vibe": "survival"
+    },
+    {
+      "id": "spc_2_31_komfort_noclegu",
+      "left": "Pięć gwiazdek z basenem",
+      "right": "Karton pod mostem",
+      "vibe": "survival"
+    },
+    {
+      "id": "spc_2_32_zdolnosc_manualna",
+      "left": "Zbuduje szałas z niczego",
+      "right": "Nie otworzy słoika ogórków",
+      "vibe": "survival"
+    },
+    {
+      "id": "spc_2_33_wypadek_domowy",
+      "left": "Szmatka i po sprawie",
+      "right": "Trzeba spalić całą chatę",
+      "vibe": "survival"
+    },
+    {
+      "id": "spc_2_34_cyfrowy_wstyd",
+      "left": "Polubienie fotki sprzed lat",
+      "right": "Usunięcie konta i wyjazd",
+      "vibe": "internet"
+    },
+    {
+      "id": "spc_2_35_algorytm_cie_rozszyfrowal",
+      "left": "Niewinne przepisy na makaron",
+      "right": "Foliarska sekta na YouTube",
+      "vibe": "internet"
+    },
+    {
+      "id": "spc_2_36_wiadomosc_bez_odpowiedzi",
+      "left": "Pewnie siedzi w robocie",
+      "right": "Sprawdza już jego nekrologi",
+      "vibe": "internet"
+    },
+    {
+      "id": "spc_2_37_jakosc_komentarza",
+      "left": "Komentarz pisany z głową",
+      "right": "Ściek pod lokalnym artykułem",
+      "vibe": "internet"
+    },
+    {
+      "id": "spc_2_38_screen_z_messengera",
+      "left": "Zwykła wiadomość na Messengerze",
+      "right": "Screen kończący przyjaźń",
+      "vibe": "internet"
+    },
+    {
+      "id": "spc_2_39_poziom_atencji",
+      "left": "Zero zdjęć od dekady",
+      "right": "Relacja nawet z kibla",
+      "vibe": "internet"
+    },
+    {
+      "id": "spc_2_40_recenzja_w_sieci",
+      "left": "Kulturalna opinia",
+      "right": "Zmasowany lincz na grupie",
+      "vibe": "internet"
+    },
+    {
+      "id": "spc_2_41_oszustwo_cyfrowe",
+      "left": "Darmowy iPhone w reklamie",
+      "right": "Deepfake prezesa na żywo",
+      "vibe": "internet"
+    },
+    {
+      "id": "spc_2_42_status_na_grupce",
+      "left": "Przydatne info dla bloku",
+      "right": "Pojebana drama osiedlowa",
+      "vibe": "internet"
+    },
+    {
+      "id": "spc_2_43_bezpieczenstwo_hasel",
+      "left": "Dwuskładnikowe i menedżer haseł",
+      "right": "Imię psa plus 123",
+      "vibe": "internet"
+    },
+    {
+      "id": "spc_2_44_kultura_na_czacie",
+      "left": "Krótki, konkretny tekst",
+      "right": "Siedmiominutowa głosówka z ulicy",
+      "vibe": "internet"
+    },
+    {
+      "id": "spc_2_45_jakosc_flexu",
+      "left": "Konkretny sukces życiowy",
+      "right": "Fotka przy cudzym Porsche",
+      "vibe": "flex"
+    },
+    {
+      "id": "spc_2_46_szpan_na_dzielni",
+      "left": "Skromne ciuchy bez napisów",
+      "right": "Wielkie logo na czole",
+      "vibe": "flex"
+    },
+    {
+      "id": "spc_2_47_skala_zarobkow",
+      "left": "Głoduje do dziesiątego",
+      "right": "Leci helikopterem po bułki",
+      "vibe": "flex"
+    },
+    {
+      "id": "spc_2_48_talent_imprezowy",
+      "left": "Żenada na całe życie",
+      "right": "Legenda na dziesięć lat",
+      "vibe": "flex"
+    },
+    {
+      "id": "spc_2_49_dzieciece_osiagniecia",
+      "left": "Złoto na olimpiadzie",
+      "right": "Dyplom za obecność",
+      "vibe": "flex"
+    },
+    {
+      "id": "spc_2_50_wiedza_bezuzyteczna",
+      "left": "Wiedza za grube pieniądze",
+      "right": "Do niczego poza domówką",
+      "vibe": "flex"
+    },
+    {
+      "id": "spc_2_51_wakacyjny_szpan",
+      "left": "Normalny urlop bez telefonu",
+      "right": "Kredyt na fotkę z Dubaju",
+      "vibe": "flex"
+    },
+    {
+      "id": "spc_2_52_opowiesc_o_sukcesie",
+      "left": "Dostał hajs od taty",
+      "right": "Serio zaczynał w piwnicy",
+      "vibe": "flex"
+    },
+    {
+      "id": "spc_2_53_sportowy_flex",
+      "left": "Chwalenie się tysiącem kroków",
+      "right": "Ironman na kacu",
+      "vibe": "flex"
+    },
+    {
+      "id": "spc_2_54_dorosly_sukces",
+      "left": "Zmyte naczynia w zlewie",
+      "right": "Hipoteka spłacona w gotówce",
+      "vibe": "flex"
+    },
+    {
+      "id": "spc_2_55_zdrowie_psychiczne",
+      "left": "Spokojny mnich w górach",
+      "right": "Krzyczy na swój toster",
+      "vibe": "psycha"
+    },
+    {
+      "id": "spc_2_56_zemsta_na_kumplu",
+      "left": "Zwykłe machnięcie ręką",
+      "right": "Zemsta przez trzy pokolenia",
+      "vibe": "psycha"
+    },
+    {
+      "id": "spc_2_57_poziom_paranoi",
+      "left": "Drzwi zostawia na oścież",
+      "right": "Czapeczka z folii aluminiowej",
+      "vibe": "psycha"
+    },
+    {
+      "id": "spc_2_58_tolerancja_na_ludzi",
+      "left": "Przytuli nawet obcego pijaka",
+      "right": "Wkurwia go cudzy oddech",
+      "vibe": "psycha"
+    },
+    {
+      "id": "spc_2_59_cierpliwosc_do_glupoty",
+      "left": "Spokojnie tłumaczy piąty raz",
+      "right": "Zaraz rzuci w kogoś krzesłem",
+      "vibe": "psycha"
+    },
+    {
+      "id": "spc_2_60_poziom_optymizmu",
+      "left": "Wierzy, że będzie dobrze",
+      "right": "Wszystko i tak jebnie",
+      "vibe": "psycha"
+    },
+    {
+      "id": "spc_2_61_decyzja_zyciowa",
+      "left": "Rozpisana w arkuszu Excela",
+      "right": "Rzut monetą po pijaku",
+      "vibe": "psycha"
+    },
+    {
+      "id": "spc_2_62_zaufanie_do_wspollokatora",
+      "left": "Dzieli się ostatnim słoikiem",
+      "right": "Znika z twoją kaucją",
+      "vibe": "psycha"
+    },
+    {
+      "id": "spc_2_63_stopien_odklejenia",
+      "left": "Twardo stoi na ziemi",
+      "right": "Wyjebało go poza orbitę",
+      "vibe": "psycha"
+    },
+    {
+      "id": "spc_2_64_spokoj_na_urlopie",
+      "left": "Piwko i zero zasięgu",
+      "right": "Załamanie nerwowe na lotnisku",
+      "vibe": "psycha"
+    },
+    {
+      "id": "spc_2_65_ciezkosc_wybaczenia",
+      "left": "Zapomina po pięciu minutach",
+      "right": "Pamięta nawet na pogrzebie",
+      "vibe": "psycha"
+    }
+  ]
+}

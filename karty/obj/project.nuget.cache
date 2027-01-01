@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "4mcnOZTlxAo=",
+  "success": true,
+  "projectFilePath": "/home/milosz/RiderProjects/karty/karty/karty.csproj",
+  "expectedPackageFiles": [
+    "/home/milosz/.nuget/packages/net.codecrete.qrcodegenerator/3.2.1/net.codecrete.qrcodegenerator.3.2.1.nupkg.sha512",
+    "/home/milosz/.nuget/packages/microsoft.netcore.app.ref/10.0.14/microsoft.netcore.app.ref.10.0.14.nupkg.sha512",
+    "/home/milosz/.nuget/packages/microsoft.aspnetcore.app.ref/10.0.14/microsoft.aspnetcore.app.ref.10.0.14.nupkg.sha512",
+    "/home/milosz/.nuget/packages/microsoft.netcore.app.host.linux-x64/10.0.14/microsoft.netcore.app.host.linux-x64.10.0.14.nupkg.sha512"
+  ],
+  "logs": []
+}
